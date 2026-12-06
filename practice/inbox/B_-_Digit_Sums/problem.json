@@ -1,0 +1,39 @@
+{
+  "name": "B - Digit Sums",
+  "group": "AtCoder - AtCoder Beginner Contest 101",
+  "url": "https://atcoder.jp/contests/abc101/tasks/abc101_b",
+  "interactive": false,
+  "memoryLimit": 1024,
+  "timeLimit": 2000,
+  "tests": [
+    {
+      "input": "12\n",
+      "output": "Yes\n"
+    },
+    {
+      "input": "101\n",
+      "output": "No\n"
+    },
+    {
+      "input": "999999999\n",
+      "output": "Yes\n"
+    }
+  ],
+  "testType": "single",
+  "input": {
+    "type": "stdin"
+  },
+  "output": {
+    "type": "stdout"
+  },
+  "languages": {
+    "java": {
+      "mainClass": "Main",
+      "taskClass": "BDigitSums"
+    }
+  },
+  "batch": {
+    "id": "4a5b25c5-036f-4b59-9ef6-7f531b491516",
+    "size": 1
+  }
+}

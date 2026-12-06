@@ -53,6 +53,7 @@ Links are generated from catalog associations; classifications do not establish 
 
 | Implementation | Category | Classification |
 | --- | --- | --- |
+| [A - Multiple of 2 and N (cpp)](../../solutions/math/number-theory/A_-_Multiple_of_2_and_N.cpp) | math/number-theory | reviewed |
 | [A Fox and Number Game (cpp)](../../solutions/math/number-theory/A_Fox_and_Number_Game.cpp) | math/number-theory | reviewed |
 | [C Earning on Bets (cpp)](../../solutions/math/number-theory/C_Earning_on_Bets.cpp) | math/number-theory | reviewed |
 | [C Frosted Highway (cpp)](../../solutions/prefix-sums/C_Frosted_Highway.cpp) | prefix-sums | reviewed |

@@ -1,33 +1,33 @@
 {
-  "total_entries": 1236,
+  "total_entries": 1257,
   "roles": {
-    "solution": 1231,
+    "solution": 1252,
     "reference": 1,
     "algorithm": 4
   },
   "categories": {
-    "sorting-and-searching": 61,
-    "simulation": 82,
-    "arrays-and-counting": 91,
+    "sorting-and-searching": 62,
+    "simulation": 84,
+    "arrays-and-counting": 92,
     "bit-manipulation": 29,
-    "math/arithmetic": 118,
+    "math/arithmetic": 122,
     "math/combinatorics": 22,
-    "binary-search": 81,
+    "binary-search": 82,
     "brute-force-and-backtracking": 59,
     "prefix-sums": 65,
-    "constructive": 55,
+    "constructive": 56,
     "two-pointers-and-sliding-window": 60,
-    "strings": 57,
-    "math/number-theory": 70,
-    "greedy": 156,
+    "strings": 58,
+    "math/number-theory": 71,
+    "greedy": 159,
     "dynamic-programming/knapsack": 19,
     "geometry": 35,
     "dynamic-programming/kadane": 8,
     "intervals": 10,
-    "dynamic-programming/general": 32,
+    "dynamic-programming/general": 36,
     "data-structures/disjoint-set": 14,
-    "data-structures/ordered-sets": 12,
-    "graphs/traversal": 14,
+    "data-structures/ordered-sets": 13,
+    "graphs/traversal": 15,
     "games": 9,
     "trees": 9,
     "graphs/spanning-trees": 6,
@@ -45,11 +45,11 @@
     "data-structures/heaps": 1
   },
   "classifications": {
-    "reviewed": 1224,
+    "reviewed": 1245,
     "needs-review": 12
   },
   "implementations": {
-    "not-verified": 1226,
+    "not-verified": 1247,
     "empty-or-template": 10
   },
   "sources_changed_since_classification": 0

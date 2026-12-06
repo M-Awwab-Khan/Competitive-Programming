@@ -15,30 +15,30 @@ Recognition clues, invariants, pitfalls, and examples from this repository.
 | [Two-pointer window over a monotone condition](two-pointer-window.md) | 61 |
 | [Queue with an aggregate built from two stacks](two-stack-aggregate-queue.md) | 3 |
 | [Disjoint set union and its variants](dsu-variants.md) | 14 |
-| [Closed-form arithmetic and casework](closed-form-arithmetic.md) | 127 |
+| [Closed-form arithmetic and casework](closed-form-arithmetic.md) | 130 |
 | [Frequency tables and distinct-value counting](frequency-table.md) | 95 |
-| [Sort then greedy](sort-then-greedy.md) | 80 |
-| [Prefix sums and difference arrays](prefix-sums-and-difference-arrays.md) | 71 |
+| [Sort then greedy](sort-then-greedy.md) | 81 |
+| [Prefix sums and difference arrays](prefix-sums-and-difference-arrays.md) | 74 |
 | [Parity and operation invariants](parity-and-invariants.md) | 54 |
 | [Constructive answers from small cases](constructive-small-cases.md) | 38 |
-| [Sorted lookup with binary search](sorted-lookup.md) | 39 |
+| [Sorted lookup with binary search](sorted-lookup.md) | 40 |
 | [Modular arithmetic](modular-arithmetic.md) | 33 |
-| [Digit manipulation](digit-manipulation.md) | 28 |
-| [Linear DP over positions](linear-dp.md) | 25 |
-| [Ordered-set queries](ordered-set-queries.md) | 27 |
-| [GCD and LCM](gcd-lcm.md) | 22 |
+| [Digit manipulation](digit-manipulation.md) | 29 |
+| [Linear DP over positions](linear-dp.md) | 27 |
+| [Ordered-set queries](ordered-set-queries.md) | 30 |
+| [GCD and LCM](gcd-lcm.md) | 23 |
 | [Geometry predicates](geometry-predicates.md) | 20 |
 | [Per-bit reasoning](per-bit-reasoning.md) | 20 |
 | [Primes, sieves, and factorization](primes-sieve-and-factorization.md) | 19 |
-| [Knapsack and coin-change DP](knapsack-dp.md) | 19 |
+| [Knapsack and coin-change DP](knapsack-dp.md) | 20 |
 | [Interval scheduling and event sweep](interval-scheduling-and-sweep.md) | 21 |
 | [Subset and permutation enumeration](subset-enumeration.md) | 16 |
 | [Divisor enumeration and harmonic multiples](divisor-enumeration.md) | 14 |
 | [XOR properties and cancellation](xor-properties.md) | 13 |
 | [Simulation with cycle detection](simulation-with-cycle.md) | 14 |
 | [Backtracking and exhaustive recursion](backtracking-recursion.md) | 12 |
-| [Graph traversal with BFS and DFS](graph-bfs-dfs.md) | 11 |
-| [Grid traversal and neighbourhood scans](grid-traversal.md) | 9 |
+| [Graph traversal with BFS and DFS](graph-bfs-dfs.md) | 12 |
+| [Grid traversal and neighbourhood scans](grid-traversal.md) | 10 |
 | [Kadane maximum subarray](kadane-max-subarray.md) | 10 |
 | [Contribution technique](contribution-technique.md) | 8 |
 | [Tree DFS, subtree aggregates, and binary lifting](tree-dfs.md) | 8 |

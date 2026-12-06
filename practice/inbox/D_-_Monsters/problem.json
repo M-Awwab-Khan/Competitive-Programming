@@ -1,0 +1,35 @@
+{
+  "name": "D - Monsters",
+  "group": "AtCoder - AtCoder Beginner Contest 486",
+  "url": "https://atcoder.jp/contests/abc486/tasks/abc486_d",
+  "interactive": false,
+  "memoryLimit": 1024,
+  "timeLimit": 2000,
+  "tests": [
+    {
+      "input": "5\n1 1000\n9 100\n2 10\n1 1\n3 10000\n",
+      "output": "11001\n"
+    },
+    {
+      "input": "3\n10 1\n10 1\n2 1\n",
+      "output": "-1\n"
+    }
+  ],
+  "testType": "single",
+  "input": {
+    "type": "stdin"
+  },
+  "output": {
+    "type": "stdout"
+  },
+  "languages": {
+    "java": {
+      "mainClass": "Main",
+      "taskClass": "DMonsters"
+    }
+  },
+  "batch": {
+    "id": "699d52c0-0b51-48e3-ab0f-bbf24f1b339d",
+    "size": 1
+  }
+}

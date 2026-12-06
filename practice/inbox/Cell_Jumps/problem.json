@@ -1,0 +1,31 @@
+{
+  "name": "O. Cell Jumps",
+  "group": "Codeforces - 1. Prefix Sums and Difference Arrays",
+  "url": "https://codeforces.com/group/vhYDNJe7qM/contest/728587/problem/O",
+  "interactive": false,
+  "memoryLimit": 256,
+  "timeLimit": 2000,
+  "tests": [
+    {
+      "input": "7 3\n..#....\n",
+      "output": "10\n"
+    }
+  ],
+  "testType": "single",
+  "input": {
+    "type": "stdin"
+  },
+  "output": {
+    "type": "stdout"
+  },
+  "languages": {
+    "java": {
+      "mainClass": "Main",
+      "taskClass": "OCellJumps"
+    }
+  },
+  "batch": {
+    "id": "29535d20-0e4f-42c6-9d8e-b487aab4d2e6",
+    "size": 1
+  }
+}

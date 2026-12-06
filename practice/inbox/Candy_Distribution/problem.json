@@ -1,0 +1,31 @@
+{
+  "name": "P. Candy Distribution",
+  "group": "Codeforces - 1. Prefix Sums and Difference Arrays",
+  "url": "https://codeforces.com/group/vhYDNJe7qM/contest/728587/problem/P",
+  "interactive": false,
+  "memoryLimit": 512,
+  "timeLimit": 3000,
+  "tests": [
+    {
+      "input": "3 5\n0 2\n1 3\n1 4\n",
+      "output": "8\n"
+    }
+  ],
+  "testType": "single",
+  "input": {
+    "type": "stdin"
+  },
+  "output": {
+    "type": "stdout"
+  },
+  "languages": {
+    "java": {
+      "mainClass": "Main",
+      "taskClass": "PCandyDistribution"
+    }
+  },
+  "batch": {
+    "id": "2f70923e-e7af-4ecd-897b-6d6789c07737",
+    "size": 1
+  }
+}

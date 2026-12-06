@@ -4,6 +4,114 @@ Repository organization events, newest first. Source code is never copied into t
 
 [Guide](README.md)
 
+## 2026-12-06T13:08:21+00:00 — REVIEW
+
+- solutions/dynamic-programming/general/E_-_Increasing_Walk.cpp → solutions/dynamic-programming/general/E_-_Increasing_Walk.cpp: Sorts edges by weight and processes equal weights in one batch, collecting all updates before applying them so the walk stays strictly increasing, with dp[node] the best total ending there.. Category: dynamic-programming/general; status: reviewed.
+
+## 2026-12-06T13:08:20+00:00 — REVIEW
+
+- solutions/needs-review/D_-_X_to_Y.cpp → solutions/greedy/D_-_X_to_Y.cpp: Repeatedly swaps so x is the larger value and divides it by k, counting divisions until x equals y. Limitation: k = 1 would loop forever.. Category: greedy; status: reviewed.
+
+## 2026-12-06T13:08:19+00:00 — REVIEW
+
+- solutions/dynamic-programming/general/D_-_Monsters.cpp → solutions/dynamic-programming/general/D_-_Monsters.cpp: dp[i][k] is the minimum stamina to defeat k of the first i monsters, with a take-or-skip transition that requires k + 1 >= L[i]; the last monster is handled in the final scan.. Category: dynamic-programming/general; status: reviewed.
+
+## 2026-12-06T13:08:19+00:00 — REVIEW
+
+- solutions/binary-search/D_-_Equal_Cut.cpp → solutions/binary-search/D_-_Equal_Cut.cpp: Fixes the middle cut, then binary searches the prefix-sum array on each side for the cut nearest to half, trying the two neighbouring indices to minimise max minus min of the four parts.. Category: binary-search; status: reviewed.
+
+## 2026-12-06T13:08:18+00:00 — REVIEW
+
+- solutions/dynamic-programming/general/Cell_Jumps.cpp → solutions/dynamic-programming/general/Cell_Jumps.cpp: dp[i] counts paths ending at cell i by summing the previous k dp values through a prefix-sum array h, modulo 1e9+7, with blocked cells left at zero.. Category: dynamic-programming/general; status: reviewed.
+
+## 2026-12-06T13:08:17+00:00 — REVIEW
+
+- solutions/dynamic-programming/general/Candy_Distribution.cpp → solutions/dynamic-programming/general/Candy_Distribution.cpp: dp[i][j] counts ways to give j candies to the first i children, using a prefix sum of the previous row to add the range of allowed amounts in constant time. Limitation: no modulo is applied, so large counts overflow int.. Category: dynamic-programming/general; status: reviewed.
+
+## 2026-12-06T13:08:16+00:00 — REVIEW
+
+- solutions/needs-review/C_-_Skip_Lighting.cpp → solutions/greedy/C_-_Skip_Lighting.cpp: Keeps the unlit positions in a std::set, repeatedly starts from the smallest and lights every k-th position while it stays a target, counting the starts.. Category: greedy; status: reviewed.
+
+## 2026-12-06T13:08:16+00:00 — REVIEW
+
+- solutions/constructive/C_-_Reverse_Permutation.cpp → solutions/constructive/C_-_Reverse_Permutation.cpp: Fills the permutation from n down to 1 using two pointers at the left and right ends, choosing the end from the matching character of the string.. Category: constructive; status: reviewed.
+
+## 2026-12-06T13:08:15+00:00 — REVIEW
+
+- solutions/needs-review/C_-_Minimization.cpp → solutions/math/arithmetic/C_-_Minimization.cpp: Counts operations by repeatedly extending coverage by k - 1 until it reaches n, i.e. a ceiling division. Limitation: k = 1 would loop forever and the array values are unused.. Category: math/arithmetic; status: reviewed.
+
+## 2026-12-06T13:08:14+00:00 — REVIEW
+
+- solutions/needs-review/C_-_Melonpan.cpp → solutions/graphs/traversal/C_-_Melonpan.cpp: BFS over the grid whose steps must alternately go to larger and smaller values depending on the parity of the path length. Limitation: visited is per cell rather than per cell and parity, and the start is never marked visited.. Category: graphs/traversal; status: reviewed.
+
+## 2026-12-06T13:08:13+00:00 — REVIEW
+
+- solutions/sorting-and-searching/C_-_Linear_Approximation.cpp → solutions/sorting-and-searching/C_-_Linear_Approximation.cpp: Subtracts the index from each element, sorts, and evaluates the total absolute deviation at the median (and mean) candidates, since the median minimises a sum of absolute differences. Limitation: the mean candidates are unnecessary.. Category: sorting-and-searching; status: reviewed.
+
+## 2026-12-06T13:08:12+00:00 — REVIEW
+
+- solutions/binary-search/C_-_2D_Plane_2N_Points.cpp → solutions/greedy/C_-_2D_Plane_2N_Points.cpp: Sorts both point sets by x, sweeps the second set while inserting the first set's y values with smaller x into a multiset, and matches each point with the largest available y below its own via lower_bound and prev.. Category: greedy; status: reviewed.
+
+## 2026-12-06T13:08:12+00:00 — REVIEW
+
+- solutions/needs-review/B_-_Player_Substitution.cpp → solutions/data-structures/ordered-sets/B_-_Player_Substitution.cpp: Keeps the squad in a std::set, replacing x with y by erase(find(x)) then insert(y), and prints the sorted set. Limitation: find(x) is assumed to succeed.. Category: data-structures/ordered-sets; status: reviewed.
+
+## 2026-12-06T13:08:11+00:00 — REVIEW
+
+- solutions/needs-review/B_-_Parking_2.cpp → solutions/math/arithmetic/B_-_Parking_2.cpp: Computes the overlap of [l, r] and [a, b] as max(0, min(r,b) - max(l,a)), charging x per overlapping unit and y per remaining unit of [a, b].. Category: math/arithmetic; status: reviewed.
+
+## 2026-12-06T13:08:10+00:00 — REVIEW
+
+- solutions/needs-review/B_-_Maximum_Difference.cpp → solutions/arrays-and-counting/B_-_Maximum_Difference.cpp: Prints max_element minus min_element of the array.. Category: arrays-and-counting; status: reviewed.
+
+## 2026-12-06T13:08:09+00:00 — REVIEW
+
+- solutions/strings/B_-_Digit_Sums.cpp → solutions/math/arithmetic/B_-_Digit_Sums.cpp: Sums the decimal digits of n through to_string and prints Yes when n is divisible by that digit sum.. Category: math/arithmetic; status: reviewed.
+
+## 2026-12-06T13:08:08+00:00 — REVIEW
+
+- solutions/needs-review/B_-_D_vided_by_2.cpp → solutions/simulation/B_-_D_vided_by_2.cpp: Handles a >= b (answer 1) and b >= 2a (answer -1) directly, then simulates adding a/2, a/4, ... with long double until the total reaches b, counting the steps.. Category: simulation; status: reviewed.
+
+## 2026-12-06T13:08:07+00:00 — REVIEW
+
+- solutions/needs-review/A_-_Phonetic_Alphabet.cpp → solutions/strings/A_-_Phonetic_Alphabet.cpp: Maps each of the letters A, B, C to its spelling word with an if chain and prints them separated by spaces. Limitation: any other letter is silently skipped.. Category: strings; status: reviewed.
+
+## 2026-12-06T13:08:06+00:00 — REVIEW
+
+- solutions/math/number-theory/A_-_Multiple_of_2_and_N.cpp → solutions/math/number-theory/A_-_Multiple_of_2_and_N.cpp: Prints std::lcm(2, n), the smallest number divisible by both 2 and n.. Category: math/number-theory; status: reviewed.
+
+## 2026-12-06T13:08:05+00:00 — REVIEW
+
+- solutions/needs-review/A_-_Inch.cpp → solutions/math/arithmetic/A_-_Inch.cpp: Converts inches to centimetres by multiplying by 2.54 and compares with the other value as doubles, printing A or B.. Category: math/arithmetic; status: reviewed.
+
+## 2026-12-06T13:08:05+00:00 — REVIEW
+
+- solutions/needs-review/A_-_Eating_Symbols_Easy.cpp → solutions/simulation/A_-_Eating_Symbols_Easy.cpp: Single pass adding one for each plus and subtracting one for every other character. Limitation: any non-plus character counts as a minus.. Category: simulation; status: reviewed.
+
+## 2026-12-06T13:08:04+00:00 — INGEST
+
+- practice/inbox/A_-_Eating_Symbols_Easy/A_-_Eating_Symbols_Easy.cpp → solutions/needs-review/A_-_Eating_Symbols_Easy.cpp: Filed new source; classification remains a suggestion. Category: needs-review; status: needs-review.
+- practice/inbox/A_-_Inch/A_-_Inch.cpp → solutions/needs-review/A_-_Inch.cpp: Filed new source; classification remains a suggestion. Category: needs-review; status: needs-review.
+- practice/inbox/A_-_Multiple_of_2_and_N/A_-_Multiple_of_2_and_N.cpp → solutions/math/number-theory/A_-_Multiple_of_2_and_N.cpp: Filed new source; classification remains a suggestion. Category: math/number-theory; status: suggested.
+- practice/inbox/A_-_Phonetic_Alphabet/A_-_Phonetic_Alphabet.cpp → solutions/needs-review/A_-_Phonetic_Alphabet.cpp: Filed new source; classification remains a suggestion. Category: needs-review; status: needs-review.
+- practice/inbox/B_-_D_vided_by_2/B_-_D_vided_by_2.cpp → solutions/needs-review/B_-_D_vided_by_2.cpp: Filed new source; classification remains a suggestion. Category: needs-review; status: needs-review.
+- practice/inbox/B_-_Digit_Sums/B_-_Digit_Sums.cpp → solutions/strings/B_-_Digit_Sums.cpp: Filed new source; classification remains a suggestion. Category: strings; status: suggested.
+- practice/inbox/B_-_Maximum_Difference/B_-_Maximum_Difference.cpp → solutions/needs-review/B_-_Maximum_Difference.cpp: Filed new source; classification remains a suggestion. Category: needs-review; status: needs-review.
+- practice/inbox/B_-_Parking_2/B_-_Parking_2.cpp → solutions/needs-review/B_-_Parking_2.cpp: Filed new source; classification remains a suggestion. Category: needs-review; status: needs-review.
+- practice/inbox/B_-_Player_Substitution/B_-_Player_Substitution.cpp → solutions/needs-review/B_-_Player_Substitution.cpp: Filed new source; classification remains a suggestion. Category: needs-review; status: needs-review.
+- practice/inbox/C_-_2D_Plane_2N_Points/C_-_2D_Plane_2N_Points.cpp → solutions/binary-search/C_-_2D_Plane_2N_Points.cpp: Filed new source; classification remains a suggestion. Category: binary-search; status: suggested.
+- practice/inbox/C_-_Linear_Approximation/C_-_Linear_Approximation.cpp → solutions/sorting-and-searching/C_-_Linear_Approximation.cpp: Filed new source; classification remains a suggestion. Category: sorting-and-searching; status: suggested.
+- practice/inbox/C_-_Melonpan/C_-_Melonpan.cpp → solutions/needs-review/C_-_Melonpan.cpp: Filed new source; classification remains a suggestion. Category: needs-review; status: needs-review.
+- practice/inbox/C_-_Minimization/C_-_Minimization.cpp → solutions/needs-review/C_-_Minimization.cpp: Filed new source; classification remains a suggestion. Category: needs-review; status: needs-review.
+- practice/inbox/C_-_Reverse_Permutation/C_-_Reverse_Permutation.cpp → solutions/constructive/C_-_Reverse_Permutation.cpp: Filed new source; classification remains a suggestion. Category: constructive; status: suggested.
+- practice/inbox/C_-_Skip_Lighting/C_-_Skip_Lighting.cpp → solutions/needs-review/C_-_Skip_Lighting.cpp: Filed new source; classification remains a suggestion. Category: needs-review; status: needs-review.
+- practice/inbox/Candy_Distribution/Candy_Distribution.cpp → solutions/dynamic-programming/general/Candy_Distribution.cpp: Filed new source; classification remains a suggestion. Category: dynamic-programming/general; status: suggested.
+- practice/inbox/Cell_Jumps/Cell_Jumps.cpp → solutions/dynamic-programming/general/Cell_Jumps.cpp: Filed new source; classification remains a suggestion. Category: dynamic-programming/general; status: suggested.
+- practice/inbox/D_-_Equal_Cut/D_-_Equal_Cut.cpp → solutions/binary-search/D_-_Equal_Cut.cpp: Filed new source; classification remains a suggestion. Category: binary-search; status: suggested.
+- practice/inbox/D_-_Monsters/D_-_Monsters.cpp → solutions/dynamic-programming/general/D_-_Monsters.cpp: Filed new source; classification remains a suggestion. Category: dynamic-programming/general; status: suggested.
+- practice/inbox/D_-_X_to_Y/D_-_X_to_Y.cpp → solutions/needs-review/D_-_X_to_Y.cpp: Filed new source; classification remains a suggestion. Category: needs-review; status: needs-review.
+- practice/inbox/E_-_Increasing_Walk/E_-_Increasing_Walk.cpp → solutions/dynamic-programming/general/E_-_Increasing_Walk.cpp: Filed new source; classification remains a suggestion. Category: dynamic-programming/general; status: suggested.
+
 ## 2026-11-28T16:38:14+00:00 — REVIEW
 
 - solutions/needs-review/Weighted_Range_Sum.cpp → solutions/prefix-sums/Weighted_Range_Sum.cpp: Keeps prefix sums of a[i] and i*a[i], and answers each query as pb[r] - pb[l-1] - (l-1) * (pa[r] - pa[l-1]).. Category: prefix-sums; status: reviewed.

@@ -6,7 +6,7 @@ A source may appear under several tags. Its primary category determines its fold
 
 ## arrays-and-counting
 
-134 files
+135 files
 
 - [11222 Only I did it (python)](../solutions/arrays-and-counting/11222_Only_I_did_it.py)
 - [a (cpp)](../solutions/arrays-and-counting/a.cpp)
@@ -36,6 +36,7 @@ A source may appear under several tags. Its primary category determines its fold
 - [amalgamated artichokes (cpp)](../solutions/arrays-and-counting/amalgamated_artichokes.cpp)
 - [at removeminedges (cpp)](../solutions/arrays-and-counting/at-removeminedges.cpp)
 - [atcoder pigeonhole query (cpp)](../solutions/arrays-and-counting/atcoder-pigeonhole-query.cpp)
+- [B - Maximum Difference (cpp)](../solutions/arrays-and-counting/B_-_Maximum_Difference.cpp)
 - [B - Perfect (cpp)](../solutions/arrays-and-counting/B_Perfect.cpp)
 - [B A and B and Compilation Errors (cpp)](../solutions/data-structures/ordered-sets/B_A_and_B_and_Compilation_Errors.cpp)
 - [B Amr and The Large Array (cpp)](../solutions/arrays-and-counting/B_Amr_and_The_Large_Array.cpp)
@@ -145,7 +146,7 @@ A source may appear under several tags. Its primary category determines its fold
 
 ## binary-search
 
-108 files
+109 files
 
 - [1 (python)](../solutions/sorting-and-searching/1.py)
 - [A Drink Accordingly (cpp)](../solutions/sorting-and-searching/A_Drink_Accordingly.cpp)
@@ -188,6 +189,7 @@ A source may appear under several tags. Its primary category determines its fold
 - [Cows in Stalls (cpp)](../solutions/binary-search/Cows_in_Stalls.cpp)
 - [cses lis (cpp)](../solutions/dynamic-programming/sequences/cses-lis.cpp)
 - [cses towers (cpp)](../solutions/data-structures/ordered-sets/cses-towers.cpp)
+- [D - Equal Cut (cpp)](../solutions/binary-search/D_-_Equal_Cut.cpp)
 - [D. Javed Nihari (cpp)](../solutions/binary-search/D_Javed_Nihari.cpp)
 - [D1. Magic Powder - 1 (cpp)](../solutions/binary-search/D_1_Magic_Powder_1.cpp)
 - [D2. Magic Powder - 2 (cpp)](../solutions/binary-search/D_2_Magic_Powder_2.cpp)
@@ -415,7 +417,7 @@ A source may appear under several tags. Its primary category determines its fold
 
 ## constructive
 
-78 files
+79 files
 
 - [A Array Divisibility (cpp)](../solutions/constructive/A_Array_Divisibility.cpp)
 - [A Boys and Girls (cpp)](../solutions/constructive/A_Boys_and_Girls.cpp)
@@ -456,6 +458,7 @@ A source may appear under several tags. Its primary category determines its fold
 - [B. Vera And LCS (python)](../solutions/constructive/B_Vera_And_LCS.py)
 - [Books on a Shelf (cpp)](../solutions/constructive/Books_on_a_Shelf.cpp)
 - [Breach of Faith (cpp)](../solutions/constructive/Breach_of_Faith.cpp)
+- [C - Reverse Permutation (cpp)](../solutions/constructive/C_-_Reverse_Permutation.cpp)
 - [C Creating Keys for StORages Has Become My Main Skill (cpp)](../solutions/constructive/C_Creating_Keys_for_StORages_Has_Become_My_Main_Skill.cpp)
 - [C Differential Sorting (cpp)](../solutions/constructive/C_Differential_Sorting.cpp)
 - [C Earning on Bets (cpp)](../solutions/math/number-theory/C_Earning_on_Bets.cpp)
@@ -531,7 +534,7 @@ A source may appear under several tags. Its primary category determines its fold
 
 ## data-structures/ordered-sets
 
-36 files
+37 files
 
 - [A Diverse Game (cpp)](../solutions/constructive/A_Diverse_Game.cpp)
 - [A The Rizzler (cpp)](../solutions/data-structures/ordered-sets/A_The_Rizzler.cpp)
@@ -539,6 +542,7 @@ A source may appear under several tags. Its primary category determines its fold
 - [AG - Powers Of Two (cpp)](../solutions/bit-manipulation/AG_Powers_Of_Two.cpp)
 - [ashar (cpp)](../solutions/strings/ashar.cpp)
 - [Associative Array (cpp)](../solutions/data-structures/ordered-sets/Associative_Array.cpp)
+- [B - Player Substitution (cpp)](../solutions/data-structures/ordered-sets/B_-_Player_Substitution.cpp)
 - [B - Sliding Window Cost (cpp)](../solutions/data-structures/ordered-sets/B_Sliding_Window_Cost.cpp)
 - [B A and B and Compilation Errors (cpp)](../solutions/data-structures/ordered-sets/B_A_and_B_and_Compilation_Errors.cpp)
 - [B Approximating a Constant Range (cpp)](../solutions/two-pointers-and-sliding-window/B_Approximating_a_Constant_Range.cpp)
@@ -622,7 +626,7 @@ A source may appear under several tags. Its primary category determines its fold
 
 ## dynamic-programming/general
 
-37 files
+41 files
 
 - [A Walking on the Safe Side (cpp)](../solutions/dynamic-programming/general/A_Walking_on_the_Safe_Side.cpp)
 - [A. Kefa and First Steps (cpp)](../solutions/dynamic-programming/general/A_Kefa_and_First_Steps.cpp)
@@ -631,15 +635,19 @@ A source may appear under several tags. Its primary category determines its fold
 - [C - Typical Stairs (cpp)](../solutions/dynamic-programming/general/C_Typical_Stairs.cpp)
 - [C - Vacation (cpp)](../solutions/dynamic-programming/general/C_Vacation.cpp)
 - [C. MAX-MEX Cut (cpp)](../solutions/dynamic-programming/general/C_MAX_MEX_Cut.cpp)
+- [Candy Distribution (cpp)](../solutions/dynamic-programming/general/Candy_Distribution.cpp)
 - [car wash (cpp)](../solutions/dynamic-programming/general/car_wash.cpp)
 - [car wash (python)](../solutions/dynamic-programming/general/car_wash.py)
+- [Cell Jumps (cpp)](../solutions/dynamic-programming/general/Cell_Jumps.cpp)
 - [Coins (cpp)](../solutions/dynamic-programming/general/Coins.cpp)
 - [cses dicecombinations (cpp)](../solutions/dynamic-programming/general/cses-dicecombinations.cpp)
 - [cses gameroutes (cpp)](../solutions/dynamic-programming/general/cses-gameroutes.cpp)
 - [cses gridpaths (cpp)](../solutions/dynamic-programming/general/cses-gridpaths.cpp)
 - [cses rectanglecutting (cpp)](../solutions/dynamic-programming/general/cses-rectanglecutting.cpp)
 - [cses removingdigits (cpp)](../solutions/dynamic-programming/general/cses-removingdigits.cpp)
+- [D - Monsters (cpp)](../solutions/dynamic-programming/general/D_-_Monsters.cpp)
 - [E - Frog 1 (cpp)](../solutions/dynamic-programming/general/E_Frog_1.cpp)
+- [E - Increasing Walk (cpp)](../solutions/dynamic-programming/general/E_-_Increasing_Walk.cpp)
 - [E Minimum Score (cpp)](../solutions/dynamic-programming/general/E_Minimum_Score.cpp)
 - [E Screenmaxxing (cpp)](../solutions/trees/E_Screenmaxxing.cpp)
 - [E. Tribonacci numbers (cpp)](../solutions/dynamic-programming/general/E_Tribonacci_numbers.cpp)
@@ -839,12 +847,13 @@ A source may appear under several tags. Its primary category determines its fold
 
 ## graphs/traversal
 
-28 files
+29 files
 
 - [A Two Friends (cpp)](../solutions/graphs/traversal/A_Two_Friends.cpp)
 - [at removeminedges (cpp)](../solutions/arrays-and-counting/at-removeminedges.cpp)
 - [B DZY Loves Chemistry (cpp)](../solutions/graphs/traversal/B_DZY_Loves_Chemistry.cpp)
 - [C - Counting Rooms (cpp)](../solutions/graphs/traversal/C_Counting_Rooms.cpp)
+- [C - Melonpan (cpp)](../solutions/graphs/traversal/C_-_Melonpan.cpp)
 - [C - New Skill Acquired (cpp)](../solutions/graphs/traversal/C_New_Skill_Acquired.cpp)
 - [C Adjacency Matrix (cpp)](../solutions/graphs/traversal/C_Adjacency_Matrix.cpp)
 - [C Kefa and Park (cpp)](../solutions/trees/C_Kefa_and_Park.cpp)
@@ -872,7 +881,7 @@ A source may appear under several tags. Its primary category determines its fold
 
 ## greedy
 
-229 files
+232 files
 
 - [A - A (cpp)](../solutions/two-pointers-and-sliding-window/A_A.cpp)
 - [A - Very Different Array (cpp)](../solutions/greedy/A_Very_Different_Array.cpp)
@@ -948,9 +957,11 @@ A source may appear under several tags. Its primary category determines its fold
 - [baloni (cpp)](../solutions/greedy/baloni.cpp)
 - [bottles and gems (cpp)](../solutions/greedy/bottles_and_gems.cpp)
 - [Bridge Renovation (cpp)](../solutions/greedy/Bridge_Renovation.cpp)
+- [C - 2D Plane 2N Points (cpp)](../solutions/greedy/C_-_2D_Plane_2N_Points.cpp)
 - [C - C (cpp)](../solutions/binary-search/C_C.cpp)
 - [C - Digital string maximization (cpp)](../solutions/greedy/C_Digital_string_maximization.cpp)
 - [C - ICPC Practice (cpp)](../solutions/binary-search/C_ICPC_Practice.cpp)
+- [C - Skip Lighting (cpp)](../solutions/greedy/C_-_Skip_Lighting.cpp)
 - [C 1 Skibidus and Fanum Tax easy version (cpp)](../solutions/greedy/C_1_Skibidus_and_Fanum_Tax_easy_version.cpp)
 - [C 2 Skibidus and Fanum Tax hard version (cpp)](../solutions/greedy/C_2_Skibidus_and_Fanum_Tax_hard_version.cpp)
 - [C Building Permutation (cpp)](../solutions/greedy/C_Building_Permutation.cpp)
@@ -998,6 +1009,7 @@ A source may appear under several tags. Its primary category determines its fold
 - [cses towers (cpp)](../solutions/data-structures/ordered-sets/cses-towers.cpp)
 - [D - Ania and Minimizing (python)](../solutions/greedy/D_Ania_and_Minimizing.py)
 - [D - Pawn Line (cpp)](../solutions/greedy/D_Pawn_Line.cpp)
+- [D - X to Y (cpp)](../solutions/greedy/D_-_X_to_Y.cpp)
 - [D Cancel the Array (cpp)](../solutions/greedy/D_Cancel_the_Array.cpp)
 - [D Decorating Christmas Tree (cpp)](../solutions/greedy/D_Decorating_Christmas_Tree.cpp)
 - [D Matryoshkas (cpp)](../solutions/greedy/D_Matryoshkas.cpp)
@@ -1132,9 +1144,10 @@ A source may appear under several tags. Its primary category determines its fold
 
 ## math/arithmetic
 
-208 files
+212 files
 
 - [A - Between a and b ... (cpp)](../solutions/math/arithmetic/A_Between_a_and_b.cpp)
+- [A - Inch (cpp)](../solutions/math/arithmetic/A_-_Inch.cpp)
 - [A - Keep the Apples (cpp)](../solutions/math/arithmetic/A_Keep_the_Apples.cpp)
 - [A - Repdigit (cpp)](../solutions/math/arithmetic/A_Repdigit.cpp)
 - [A - Scary Fee (cpp)](../solutions/math/arithmetic/A_Scary_Fee.cpp)
@@ -1179,6 +1192,8 @@ A source may appear under several tags. Its primary category determines its fold
 - [atcoder ratinggoal (cpp)](../solutions/math/arithmetic/atcoder-ratinggoal.cpp)
 - [automatic answer (cpp)](../solutions/math/arithmetic/automatic_answer.cpp)
 - [B - Digit Sum (cpp)](../solutions/brute-force-and-backtracking/B_Digit_Sum.cpp)
+- [B - Digit Sums (cpp)](../solutions/math/arithmetic/B_-_Digit_Sums.cpp)
+- [B - Parking 2 (cpp)](../solutions/math/arithmetic/B_-_Parking_2.cpp)
 - [B - Sum of Digits Sequence (cpp)](../solutions/math/arithmetic/B_Sum_of_Digits_Sequence.cpp)
 - [B 0 F (python)](../solutions/strings/B_0_F.py)
 - [B Amr and Pins (cpp)](../solutions/geometry/B_Amr_and_Pins.cpp)
@@ -1217,6 +1232,7 @@ A source may appear under several tags. Its primary category determines its fold
 - [beautiful matrix (python)](../solutions/math/arithmetic/beautiful_matrix.py)
 - [Bridge Renovation (cpp)](../solutions/greedy/Bridge_Renovation.cpp)
 - [C - Lock All Doors (python)](../solutions/simulation/C_Lock_All_Doors.py)
+- [C - Minimization (cpp)](../solutions/math/arithmetic/C_-_Minimization.cpp)
 - [C - Odd Queries (cpp)](../solutions/prefix-sums/C_Odd_Queries.cpp)
 - [C A and B and Team Training (cpp)](../solutions/math/arithmetic/C_A_and_B_and_Team_Training.cpp)
 - [C Be Together (cpp)](../solutions/math/arithmetic/C_Be_Together.cpp)
@@ -1384,8 +1400,9 @@ A source may appear under several tags. Its primary category determines its fold
 
 ## math/number-theory
 
-105 files
+106 files
 
+- [A - Multiple of 2 and N (cpp)](../solutions/math/number-theory/A_-_Multiple_of_2_and_N.cpp)
 - [A Cifera (cpp)](../solutions/math/number-theory/A_Cifera.cpp)
 - [A Dividing Candies (cpp)](../solutions/prefix-sums/A_Dividing_Candies.cpp)
 - [A Fox and Number Game (cpp)](../solutions/math/number-theory/A_Fox_and_Number_Game.cpp)
@@ -1629,9 +1646,10 @@ A source may appear under several tags. Its primary category determines its fold
 
 ## simulation
 
-108 files
+110 files
 
 - [10978 - Let's Play Magic! (python)](../solutions/simulation/10978_Let_s_Play_Magic.py)
+- [A - Eating Symbols Easy (cpp)](../solutions/simulation/A_-_Eating_Symbols_Easy.cpp)
 - [A - Gift Exchange (cpp)](../solutions/simulation/A_Gift_Exchange.cpp)
 - [A - Transfusion (cpp)](../solutions/simulation/A_Transfusion.cpp)
 - [A Cinema Line (cpp)](../solutions/greedy/A_Cinema_Line.cpp)
@@ -1642,6 +1660,7 @@ A source may appear under several tags. Its primary category determines its fold
 - [A. Divide it! (cpp)](../solutions/math/number-theory/A_Divide_it.cpp)
 - [atcoder luckydirection (cpp)](../solutions/simulation/atcoder-luckydirection.cpp)
 - [atcoder pigeonhole query (cpp)](../solutions/arrays-and-counting/atcoder-pigeonhole-query.cpp)
+- [B - D/vided by 2 (cpp)](../solutions/simulation/B_-_D_vided_by_2.cpp)
 - [B - Setsubun (cpp)](../solutions/simulation/B_Setsubun.cpp)
 - [B - Sum of Digits Sequence (cpp)](../solutions/math/arithmetic/B_Sum_of_Digits_Sequence.cpp)
 - [B Chris and Magic Square (cpp)](../solutions/simulation/B_Chris_and_Magic_Square.cpp)
@@ -1742,7 +1761,7 @@ A source may appear under several tags. Its primary category determines its fold
 
 ## sorting-and-searching
 
-222 files
+225 files
 
 - [1 (python)](../solutions/sorting-and-searching/1.py)
 - [11222 Only I did it (python)](../solutions/arrays-and-counting/11222_Only_I_did_it.py)
@@ -1805,7 +1824,9 @@ A source may appear under several tags. Its primary category determines its fold
 - [bottles and gems (cpp)](../solutions/greedy/bottles_and_gems.cpp)
 - [Breach of Faith (cpp)](../solutions/constructive/Breach_of_Faith.cpp)
 - [building reconstruction (cpp)](../solutions/ternary-search/building_reconstruction.cpp)
+- [C - 2D Plane 2N Points (cpp)](../solutions/greedy/C_-_2D_Plane_2N_Points.cpp)
 - [C - AtCoder Riko (cpp)](../solutions/math/number-theory/C_AtCoder_Riko.cpp)
+- [C - Linear Approximation (cpp)](../solutions/sorting-and-searching/C_-_Linear_Approximation.cpp)
 - [C 2 Skibidus and Fanum Tax hard version (cpp)](../solutions/greedy/C_2_Skibidus_and_Fanum_Tax_hard_version.cpp)
 - [C Ancient History Easy (cpp)](../solutions/two-pointers-and-sliding-window/C_Ancient_History_Easy.cpp)
 - [C Building Permutation (cpp)](../solutions/greedy/C_Building_Permutation.cpp)
@@ -1867,6 +1888,7 @@ A source may appear under several tags. Its primary category determines its fold
 - [Disastrous Downtime (cpp)](../solutions/intervals/Disastrous_Downtime.cpp)
 - [dont be last (python)](../solutions/sorting-and-searching/dont-be-last.py)
 - [download more ram (python)](../solutions/greedy/download_more_ram.py)
+- [E - Increasing Walk (cpp)](../solutions/dynamic-programming/general/E_-_Increasing_Walk.cpp)
 - [E - Laser Takahashi (cpp)](../solutions/geometry/E_Laser_Takahashi.cpp)
 - [E - Laser Takahashi (python)](../solutions/geometry/E_Laser_Takahashi.py)
 - [E - Maximize Colours (cpp)](../solutions/greedy/E_Maximize_Colours.cpp)
@@ -1969,9 +1991,10 @@ A source may appear under several tags. Its primary category determines its fold
 
 ## strings
 
-143 files
+144 files
 
 - [A - ABC -> AC (python)](../solutions/strings/A_ABC_AC.py)
+- [A - Phonetic Alphabet (cpp)](../solutions/strings/A_-_Phonetic_Alphabet.cpp)
 - [A - Repdigit (cpp)](../solutions/math/arithmetic/A_Repdigit.cpp)
 - [A Chewbaсca and Number (cpp)](../solutions/greedy/A_Chewba%D1%81ca_and_Number.cpp)
 - [A Comparing Strings (cpp)](../solutions/strings/A_Comparing_Strings.cpp)

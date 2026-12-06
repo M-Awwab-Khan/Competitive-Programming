@@ -78,6 +78,7 @@ Links are generated from catalog associations; classifications do not establish 
 | [Closest to the Left (cpp)](../../solutions/binary-search/Closest_to_the_Left.cpp) | binary-search | reviewed |
 | [Closest to the Right (cpp)](../../solutions/binary-search/Closest_to_the_Right.cpp) | binary-search | reviewed |
 | [counting haybales (python)](../../solutions/sorting-and-searching/counting-haybales.py) | sorting-and-searching | reviewed |
+| [D - Equal Cut (cpp)](../../solutions/binary-search/D_-_Equal_Cut.cpp) | binary-search | reviewed |
 | [E - Laser Takahashi (cpp)](../../solutions/geometry/E_Laser_Takahashi.cpp) | geometry | reviewed |
 | [E - Laser Takahashi (python)](../../solutions/geometry/E_Laser_Takahashi.py) | geometry | reviewed |
 | [E - Robin Hood in Town (cpp)](../../solutions/binary-search/E_Robin_Hood_in_Town.cpp) | binary-search | reviewed |

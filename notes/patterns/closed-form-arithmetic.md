@@ -60,6 +60,7 @@ Links are generated from catalog associations; classifications do not establish 
 | Implementation | Category | Classification |
 | --- | --- | --- |
 | [A - Between a and b ... (cpp)](../../solutions/math/arithmetic/A_Between_a_and_b.cpp) | math/arithmetic | reviewed |
+| [A - Inch (cpp)](../../solutions/math/arithmetic/A_-_Inch.cpp) | math/arithmetic | reviewed |
 | [A - Keep the Apples (cpp)](../../solutions/math/arithmetic/A_Keep_the_Apples.cpp) | math/arithmetic | reviewed |
 | [A - Scary Fee (cpp)](../../solutions/math/arithmetic/A_Scary_Fee.cpp) | math/arithmetic | reviewed |
 | [A Adjacent Digit Sums (cpp)](../../solutions/math/arithmetic/A_Adjacent_Digit_Sums.cpp) | math/arithmetic | reviewed |
@@ -92,6 +93,7 @@ Links are generated from catalog associations; classifications do not establish 
 | [AA - Robin Hood and the Major Oak (cpp)](../../solutions/math/arithmetic/AA_Robin_Hood_and_the_Major_Oak.cpp) | math/arithmetic | reviewed |
 | [AB - Klee's SUPER DUPER LARGE Array!!! (cpp)](../../solutions/binary-search/AB_Klee_s_SUPER_DUPER_LARGE_Array.cpp) | binary-search | reviewed |
 | [atcoder ratinggoal (cpp)](../../solutions/math/arithmetic/atcoder-ratinggoal.cpp) | math/arithmetic | reviewed |
+| [B - Parking 2 (cpp)](../../solutions/math/arithmetic/B_-_Parking_2.cpp) | math/arithmetic | reviewed |
 | [B Amr and Pins (cpp)](../../solutions/geometry/B_Amr_and_Pins.cpp) | geometry | reviewed |
 | [B Cubes Sum (python)](../../solutions/math/arithmetic/B_Cubes_Sum.py) | math/arithmetic | reviewed |
 | [B Divergent Series (cpp)](../../solutions/math/arithmetic/B_Divergent_Series.cpp) | math/arithmetic | reviewed |
@@ -114,6 +116,7 @@ Links are generated from catalog associations; classifications do not establish 
 | [beautiful matrix (python)](../../solutions/math/arithmetic/beautiful_matrix.py) | math/arithmetic | reviewed |
 | [Binary String Battle (cpp)](../../solutions/games/Binary_String_Battle.cpp) | games | reviewed |
 | [C - Lock All Doors (python)](../../solutions/simulation/C_Lock_All_Doors.py) | simulation | reviewed |
+| [C - Minimization (cpp)](../../solutions/math/arithmetic/C_-_Minimization.cpp) | math/arithmetic | reviewed |
 | [C A and B and Team Training (cpp)](../../solutions/math/arithmetic/C_A_and_B_and_Team_Training.cpp) | math/arithmetic | reviewed |
 | [C Be Together (cpp)](../../solutions/math/arithmetic/C_Be_Together.cpp) | math/arithmetic | reviewed |
 | [C Dolce Vita (cpp)](../../solutions/sorting-and-searching/C_Dolce_Vita.cpp) | sorting-and-searching | reviewed |

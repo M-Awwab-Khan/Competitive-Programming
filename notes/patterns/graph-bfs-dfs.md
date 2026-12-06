@@ -59,6 +59,7 @@ Links are generated from catalog associations; classifications do not establish 
 | Implementation | Category | Classification |
 | --- | --- | --- |
 | [B DZY Loves Chemistry (cpp)](../../solutions/graphs/traversal/B_DZY_Loves_Chemistry.cpp) | graphs/traversal | reviewed |
+| [C - Melonpan (cpp)](../../solutions/graphs/traversal/C_-_Melonpan.cpp) | graphs/traversal | reviewed |
 | [C - New Skill Acquired (cpp)](../../solutions/graphs/traversal/C_New_Skill_Acquired.cpp) | graphs/traversal | reviewed |
 | [C. Group Movie Night (cpp)](../../solutions/graphs/traversal/C_Group_Movie_Night.cpp) | graphs/traversal | reviewed |
 | [cf iceskating (cpp)](../../solutions/graphs/traversal/cf-iceskating.cpp) | graphs/traversal | reviewed |

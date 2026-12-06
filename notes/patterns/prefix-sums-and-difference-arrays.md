@@ -80,6 +80,8 @@ Links are generated from catalog associations; classifications do not establish 
 | [C. Fady: Ya baraaaa el mat3am feeeen (cpp)](../../solutions/sorting-and-searching/C_Fady_Ya_baraaaa_el_mat_3_am_feeeen.cpp) | sorting-and-searching | reviewed |
 | [C. Jury Marks (cpp)](../../solutions/prefix-sums/C_Jury_Marks.cpp) | prefix-sums | reviewed |
 | [C. Prefix Min and Suffix Max (cpp)](../../solutions/prefix-sums/C_Prefix_Min_and_Suffix_Max.cpp) | prefix-sums | reviewed |
+| [Candy Distribution (cpp)](../../solutions/dynamic-programming/general/Candy_Distribution.cpp) | dynamic-programming/general | reviewed |
+| [Cell Jumps (cpp)](../../solutions/dynamic-programming/general/Cell_Jumps.cpp) | dynamic-programming/general | reviewed |
 | [cf eugeny playlist (cpp)](../../solutions/binary-search/cf-eugeny-playlist.cpp) | binary-search | reviewed |
 | [cf vladsumofdigits (cpp)](../../solutions/prefix-sums/cf-vladsumofdigits.cpp) | prefix-sums | reviewed |
 | [cf wrath (cpp)](../../solutions/prefix-sums/cf-wrath.cpp) | prefix-sums | reviewed |
@@ -87,6 +89,7 @@ Links are generated from catalog associations; classifications do not establish 
 | [Closest Cities (cpp)](../../solutions/prefix-sums/Closest_Cities.cpp) | prefix-sums | reviewed |
 | [counting sort (cpp)](../../solutions/sorting-and-searching/counting-sort.cpp) | sorting-and-searching | reviewed |
 | [cses forestqueries (cpp)](../../solutions/prefix-sums/cses-forestqueries.cpp) | prefix-sums | reviewed |
+| [D - Equal Cut (cpp)](../../solutions/binary-search/D_-_Equal_Cut.cpp) | binary-search | reviewed |
 | [D - Pawn Line (cpp)](../../solutions/greedy/D_Pawn_Line.cpp) | greedy | reviewed |
 | [D - Swap and Range Sum (cpp)](../../solutions/prefix-sums/D_Swap_and_Range_Sum.cpp) | prefix-sums | reviewed |
 | [D Home Garden (cpp)](../../solutions/data-structures/stacks-and-queues/D_Home_Garden.cpp) | data-structures/stacks-and-queues | reviewed |

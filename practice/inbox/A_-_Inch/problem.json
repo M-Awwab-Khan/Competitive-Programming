@@ -1,0 +1,35 @@
+{
+  "name": "A - Inch",
+  "group": "AtCoder - AtCoder Beginner Contest 487",
+  "url": "https://atcoder.jp/contests/abc487/tasks/abc487_a",
+  "interactive": false,
+  "memoryLimit": 1024,
+  "timeLimit": 2000,
+  "tests": [
+    {
+      "input": "40 123\n",
+      "output": "B\n"
+    },
+    {
+      "input": "67 167\n",
+      "output": "A\n"
+    }
+  ],
+  "testType": "single",
+  "input": {
+    "type": "stdin"
+  },
+  "output": {
+    "type": "stdout"
+  },
+  "languages": {
+    "java": {
+      "mainClass": "Main",
+      "taskClass": "AInch"
+    }
+  },
+  "batch": {
+    "id": "de4ad24b-21b8-4e04-a96c-fb94bb2a6f3d",
+    "size": 1
+  }
+}

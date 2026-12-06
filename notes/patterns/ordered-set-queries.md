@@ -59,13 +59,16 @@ Links are generated from catalog associations; classifications do not establish 
 | Implementation | Category | Classification |
 | --- | --- | --- |
 | [A The Rizzler (cpp)](../../solutions/data-structures/ordered-sets/A_The_Rizzler.cpp) | data-structures/ordered-sets | reviewed |
+| [B - Player Substitution (cpp)](../../solutions/data-structures/ordered-sets/B_-_Player_Substitution.cpp) | data-structures/ordered-sets | reviewed |
 | [B - Sliding Window Cost (cpp)](../../solutions/data-structures/ordered-sets/B_Sliding_Window_Cost.cpp) | data-structures/ordered-sets | reviewed |
 | [B Approximating a Constant Range (cpp)](../../solutions/two-pointers-and-sliding-window/B_Approximating_a_Constant_Range.cpp) | two-pointers-and-sliding-window | reviewed |
 | [B George and Round (cpp)](../../solutions/greedy/B_George_and_Round.cpp) | greedy | reviewed |
 | [B M Arrays (cpp)](../../solutions/greedy/B_M_Arrays__0a29afd8.cpp) | greedy | reviewed |
 | [B. Baby Baraa in ALBAIK (cpp)](../../solutions/data-structures/ordered-sets/B_Baby_Baraa_in_ALBAIK.cpp) | data-structures/ordered-sets | reviewed |
 | [Binary Search (cpp)](../../solutions/binary-search/Binary_Search.cpp) | binary-search | reviewed |
+| [C - 2D Plane 2N Points (cpp)](../../solutions/greedy/C_-_2D_Plane_2N_Points.cpp) | greedy | reviewed |
 | [C - Mex Min (cpp)](../../solutions/two-pointers-and-sliding-window/C_Mex_Min.cpp) | two-pointers-and-sliding-window | reviewed |
+| [C - Skip Lighting (cpp)](../../solutions/greedy/C_-_Skip_Lighting.cpp) | greedy | reviewed |
 | [C Rearrange (cpp)](../../solutions/greedy/C_Rearrange.cpp) | greedy | reviewed |
 | [C. Dora and Search (cpp)](../../solutions/two-pointers-and-sliding-window/C_Dora_and_Search.cpp) | two-pointers-and-sliding-window | reviewed |
 | [Ciel and Duel (cpp)](../../solutions/greedy/Ciel_and_Duel.cpp) | greedy | reviewed |

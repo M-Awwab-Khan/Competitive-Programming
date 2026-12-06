@@ -1,0 +1,31 @@
+{
+  "name": "D - X to Y",
+  "group": "AtCoder - AtCoder Beginner Contest 465",
+  "url": "https://atcoder.jp/contests/abc465/tasks/abc465_d",
+  "interactive": false,
+  "memoryLimit": 1024,
+  "timeLimit": 2000,
+  "tests": [
+    {
+      "input": "4\n11 9 3\n0 0 2\n842 180 7\n1948706013487601 48019760148910476 89014537\n",
+      "output": "2\n0\n7\n5\n"
+    }
+  ],
+  "testType": "single",
+  "input": {
+    "type": "stdin"
+  },
+  "output": {
+    "type": "stdout"
+  },
+  "languages": {
+    "java": {
+      "mainClass": "Main",
+      "taskClass": "DXToY"
+    }
+  },
+  "batch": {
+    "id": "37bcfc46-90a4-4509-ac32-dddea09f4811",
+    "size": 1
+  }
+}

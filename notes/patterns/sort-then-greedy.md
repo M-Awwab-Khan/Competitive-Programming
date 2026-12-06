@@ -78,6 +78,7 @@ Links are generated from catalog associations; classifications do not establish 
 | [Balatro (cpp)](../../solutions/greedy/Balatro.cpp) | greedy | reviewed |
 | [Books on a Shelf (cpp)](../../solutions/constructive/Books_on_a_Shelf.cpp) | constructive | reviewed |
 | [bottles and gems (cpp)](../../solutions/greedy/bottles_and_gems.cpp) | greedy | reviewed |
+| [C - 2D Plane 2N Points (cpp)](../../solutions/greedy/C_-_2D_Plane_2N_Points.cpp) | greedy | reviewed |
 | [C Building Permutation (cpp)](../../solutions/greedy/C_Building_Permutation.cpp) | greedy | reviewed |
 | [C Photographer (cpp)](../../solutions/greedy/C_Photographer.cpp) | greedy | reviewed |
 | [C Stable Groups (cpp)](../../solutions/greedy/C_Stable_Groups.cpp) | greedy | reviewed |

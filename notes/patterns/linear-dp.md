@@ -55,8 +55,10 @@ Links are generated from catalog associations; classifications do not establish 
 | [C - Typical Stairs (cpp)](../../solutions/dynamic-programming/general/C_Typical_Stairs.cpp) | dynamic-programming/general | reviewed |
 | [C - Vacation (cpp)](../../solutions/dynamic-programming/general/C_Vacation.cpp) | dynamic-programming/general | reviewed |
 | [C. MAX-MEX Cut (cpp)](../../solutions/dynamic-programming/general/C_MAX_MEX_Cut.cpp) | dynamic-programming/general | reviewed |
+| [Candy Distribution (cpp)](../../solutions/dynamic-programming/general/Candy_Distribution.cpp) | dynamic-programming/general | reviewed |
 | [car wash (cpp)](../../solutions/dynamic-programming/general/car_wash.cpp) | dynamic-programming/general | reviewed |
 | [car wash (python)](../../solutions/dynamic-programming/general/car_wash.py) | dynamic-programming/general | reviewed |
+| [Cell Jumps (cpp)](../../solutions/dynamic-programming/general/Cell_Jumps.cpp) | dynamic-programming/general | reviewed |
 | [Coin Change 2 (cpp)](../../solutions/dynamic-programming/sequences/Coin_Change_2.cpp) | dynamic-programming/sequences | reviewed |
 | [Coins (cpp)](../../solutions/dynamic-programming/general/Coins.cpp) | dynamic-programming/general | reviewed |
 | [cses dicecombinations (cpp)](../../solutions/dynamic-programming/general/cses-dicecombinations.cpp) | dynamic-programming/general | reviewed |

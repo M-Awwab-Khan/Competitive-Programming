@@ -58,6 +58,7 @@ Links are generated from catalog associations; classifications do not establish 
 | Implementation | Category | Classification |
 | --- | --- | --- |
 | [C - Counting Rooms (cpp)](../../solutions/graphs/traversal/C_Counting_Rooms.cpp) | graphs/traversal | reviewed |
+| [C - Melonpan (cpp)](../../solutions/graphs/traversal/C_-_Melonpan.cpp) | graphs/traversal | reviewed |
 | [E - Labyrinth (cpp)](../../solutions/graphs/shortest-paths/E_Labyrinth.cpp) | graphs/shortest-paths | reviewed |
 | [I Maze (cpp)](../../solutions/graphs/traversal/I_Maze.cpp) | graphs/traversal | reviewed |
 | [ilove1543 (python)](../../solutions/simulation/ilove1543.py) | simulation | reviewed |

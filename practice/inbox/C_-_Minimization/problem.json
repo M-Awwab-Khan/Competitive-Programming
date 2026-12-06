@@ -1,0 +1,39 @@
+{
+  "name": "C - Minimization",
+  "group": "AtCoder - AtCoder Beginner Contest 101",
+  "url": "https://atcoder.jp/contests/abc101/tasks/arc099_a",
+  "interactive": false,
+  "memoryLimit": 1024,
+  "timeLimit": 2000,
+  "tests": [
+    {
+      "input": "4 3\n2 3 1 4\n",
+      "output": "2\n"
+    },
+    {
+      "input": "3 3\n1 2 3\n",
+      "output": "1\n"
+    },
+    {
+      "input": "8 3\n7 3 1 8 4 6 2 5\n",
+      "output": "4\n"
+    }
+  ],
+  "testType": "single",
+  "input": {
+    "type": "stdin"
+  },
+  "output": {
+    "type": "stdout"
+  },
+  "languages": {
+    "java": {
+      "mainClass": "Main",
+      "taskClass": "CMinimization"
+    }
+  },
+  "batch": {
+    "id": "96fdfb49-d360-4c44-9316-0595099009d6",
+    "size": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "name": "A - Phonetic Alphabet",
+  "group": "AtCoder - AtCoder Beginner Contest 486",
+  "url": "https://atcoder.jp/contests/abc486/tasks/abc486_a",
+  "interactive": false,
+  "memoryLimit": 1024,
+  "timeLimit": 2000,
+  "tests": [
+    {
+      "input": "3\nABC\n",
+      "output": "Alpha Bravo Charlie\n"
+    },
+    {
+      "input": "6\nCCABAC\n",
+      "output": "Charlie Charlie Alpha Bravo Alpha Charlie\n"
+    }
+  ],
+  "testType": "single",
+  "input": {
+    "type": "stdin"
+  },
+  "output": {
+    "type": "stdout"
+  },
+  "languages": {
+    "java": {
+      "mainClass": "Main",
+      "taskClass": "APhoneticAlphabet"
+    }
+  },
+  "batch": {
+    "id": "fb6a9512-f312-431f-a62f-41c8b605aba8",
+    "size": 1
+  }
+}

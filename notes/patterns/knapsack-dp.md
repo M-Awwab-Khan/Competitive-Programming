@@ -68,6 +68,7 @@ Links are generated from catalog associations; classifications do not establish 
 | [cses minimizingcoins (cpp)](../../solutions/dynamic-programming/knapsack/cses-minimizingcoins.cpp) | dynamic-programming/knapsack | reviewed |
 | [cses moneysums (cpp)](../../solutions/dynamic-programming/knapsack/cses-moneysums.cpp) | dynamic-programming/knapsack | reviewed |
 | [cses twosets (cpp)](../../solutions/dynamic-programming/knapsack/cses-twosets.cpp) | dynamic-programming/knapsack | reviewed |
+| [D - Monsters (cpp)](../../solutions/dynamic-programming/general/D_-_Monsters.cpp) | dynamic-programming/general | reviewed |
 | [D Clock Strikes Twelve (cpp)](../../solutions/dynamic-programming/knapsack/D_Clock_Strikes_Twelve.cpp) | dynamic-programming/knapsack | reviewed |
 | [E - Crested Ibis vs Monster (cpp)](../../solutions/dynamic-programming/knapsack/E_Crested_Ibis_vs_Monster.cpp) | dynamic-programming/knapsack | reviewed |
 | [fours and fives (cpp)](../../solutions/dynamic-programming/knapsack/fours-and-fives.cpp) | dynamic-programming/knapsack | reviewed |

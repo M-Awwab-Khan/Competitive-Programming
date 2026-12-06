@@ -1,0 +1,35 @@
+{
+  "name": "C - Melonpan",
+  "group": "AtCoder - AtCoder Beginner Contest 487",
+  "url": "https://atcoder.jp/contests/abc487/tasks/abc487_c",
+  "interactive": false,
+  "memoryLimit": 1024,
+  "timeLimit": 2000,
+  "tests": [
+    {
+      "input": "3\n7 5 1\n6 5 1\n8 3 3\n",
+      "output": "7\n"
+    },
+    {
+      "input": "2\n1 1\n1 1\n",
+      "output": "-1\n"
+    }
+  ],
+  "testType": "single",
+  "input": {
+    "type": "stdin"
+  },
+  "output": {
+    "type": "stdout"
+  },
+  "languages": {
+    "java": {
+      "mainClass": "Main",
+      "taskClass": "CMelonpan"
+    }
+  },
+  "batch": {
+    "id": "f5bfc3c6-afb9-4ae1-a8f8-1813c3c4a02c",
+    "size": 1
+  }
+}

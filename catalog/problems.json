@@ -37208,6 +37208,732 @@
       "time_limit_ms": 2000,
       "memory_limit_mb": 256,
       "interactive": false
+    },
+    {
+      "key": "418257ad59df4e0e",
+      "title": "A - Eating Symbols Easy",
+      "path": "solutions/simulation/A_-_Eating_Symbols_Easy.cpp",
+      "original_path": "practice/inbox/A_-_Eating_Symbols_Easy/A_-_Eating_Symbols_Easy.cpp",
+      "language": "cpp",
+      "role": "solution",
+      "platform": null,
+      "problem_id": null,
+      "urls": [
+        "https://atcoder.jp/contests/abc101/tasks/abc101_a"
+      ],
+      "collections": [
+        "AtCoder - AtCoder Beginner Contest 101"
+      ],
+      "implementation_status": "not-verified",
+      "original_sha256": "0f79516a6866439b0061fb1b076bad12228ac3c68dbe3b220eaccfffe2c1a79a",
+      "category": "simulation",
+      "tags": [
+        "simulation"
+      ],
+      "classification_confidence": "high",
+      "classification_evidence": "Single pass adding one for each plus and subtracting one for every other character. Limitation: any non-plus character counts as a minus.",
+      "classification_status": "reviewed",
+      "classification_locked": true,
+      "classification_sha256": "0f79516a6866439b0061fb1b076bad12228ac3c68dbe3b220eaccfffe2c1a79a",
+      "observed_sha256": "0f79516a6866439b0061fb1b076bad12228ac3c68dbe3b220eaccfffe2c1a79a",
+      "review_required": false,
+      "patterns": [],
+      "time_limit_ms": 2000,
+      "memory_limit_mb": 1024,
+      "interactive": false
+    },
+    {
+      "key": "d43ecb5eb5b64a34",
+      "title": "A - Inch",
+      "path": "solutions/math/arithmetic/A_-_Inch.cpp",
+      "original_path": "practice/inbox/A_-_Inch/A_-_Inch.cpp",
+      "language": "cpp",
+      "role": "solution",
+      "platform": null,
+      "problem_id": null,
+      "urls": [
+        "https://atcoder.jp/contests/abc487/tasks/abc487_a"
+      ],
+      "collections": [
+        "AtCoder - AtCoder Beginner Contest 487"
+      ],
+      "implementation_status": "not-verified",
+      "original_sha256": "9206fc3ce9cf604e5253ad0ab0357b9d80c3094373cdfbf428233f333bbbce82",
+      "category": "math/arithmetic",
+      "tags": [
+        "math/arithmetic"
+      ],
+      "classification_confidence": "high",
+      "classification_evidence": "Converts inches to centimetres by multiplying by 2.54 and compares with the other value as doubles, printing A or B.",
+      "classification_status": "reviewed",
+      "classification_locked": true,
+      "classification_sha256": "9206fc3ce9cf604e5253ad0ab0357b9d80c3094373cdfbf428233f333bbbce82",
+      "observed_sha256": "9206fc3ce9cf604e5253ad0ab0357b9d80c3094373cdfbf428233f333bbbce82",
+      "review_required": false,
+      "patterns": [
+        "closed-form-arithmetic"
+      ],
+      "time_limit_ms": 2000,
+      "memory_limit_mb": 1024,
+      "interactive": false
+    },
+    {
+      "key": "32d068c1e6d94f78",
+      "title": "A - Multiple of 2 and N",
+      "path": "solutions/math/number-theory/A_-_Multiple_of_2_and_N.cpp",
+      "original_path": "practice/inbox/A_-_Multiple_of_2_and_N/A_-_Multiple_of_2_and_N.cpp",
+      "language": "cpp",
+      "role": "solution",
+      "platform": null,
+      "problem_id": null,
+      "urls": [
+        "https://atcoder.jp/contests/abc102/tasks/abc102_a"
+      ],
+      "collections": [
+        "AtCoder - AtCoder Beginner Contest 102"
+      ],
+      "implementation_status": "not-verified",
+      "original_sha256": "68eba2b95eef6631ffb6fd9bfda5be443dd80f4adc946371b2392c1bb2c87d84",
+      "category": "math/number-theory",
+      "tags": [
+        "math/number-theory"
+      ],
+      "classification_confidence": "high",
+      "classification_evidence": "Prints std::lcm(2, n), the smallest number divisible by both 2 and n.",
+      "classification_status": "reviewed",
+      "classification_locked": true,
+      "classification_sha256": "68eba2b95eef6631ffb6fd9bfda5be443dd80f4adc946371b2392c1bb2c87d84",
+      "observed_sha256": "68eba2b95eef6631ffb6fd9bfda5be443dd80f4adc946371b2392c1bb2c87d84",
+      "review_required": false,
+      "patterns": [
+        "gcd-lcm"
+      ],
+      "time_limit_ms": 2000,
+      "memory_limit_mb": 1024,
+      "interactive": false
+    },
+    {
+      "key": "99e864faa369479e",
+      "title": "A - Phonetic Alphabet",
+      "path": "solutions/strings/A_-_Phonetic_Alphabet.cpp",
+      "original_path": "practice/inbox/A_-_Phonetic_Alphabet/A_-_Phonetic_Alphabet.cpp",
+      "language": "cpp",
+      "role": "solution",
+      "platform": null,
+      "problem_id": null,
+      "urls": [
+        "https://atcoder.jp/contests/abc486/tasks/abc486_a"
+      ],
+      "collections": [
+        "AtCoder - AtCoder Beginner Contest 486"
+      ],
+      "implementation_status": "not-verified",
+      "original_sha256": "c423a15f303c4e3100a3e4f2d3165db322d09c39fbcd06aca629b788b05e3724",
+      "category": "strings",
+      "tags": [
+        "strings"
+      ],
+      "classification_confidence": "high",
+      "classification_evidence": "Maps each of the letters A, B, C to its spelling word with an if chain and prints them separated by spaces. Limitation: any other letter is silently skipped.",
+      "classification_status": "reviewed",
+      "classification_locked": true,
+      "classification_sha256": "c423a15f303c4e3100a3e4f2d3165db322d09c39fbcd06aca629b788b05e3724",
+      "observed_sha256": "c423a15f303c4e3100a3e4f2d3165db322d09c39fbcd06aca629b788b05e3724",
+      "review_required": false,
+      "patterns": [],
+      "time_limit_ms": 2000,
+      "memory_limit_mb": 1024,
+      "interactive": false
+    },
+    {
+      "key": "8c13fa784d3a47ca",
+      "title": "B - D/vided by 2",
+      "path": "solutions/simulation/B_-_D_vided_by_2.cpp",
+      "original_path": "practice/inbox/B_-_D_vided_by_2/B_-_D_vided_by_2.cpp",
+      "language": "cpp",
+      "role": "solution",
+      "platform": null,
+      "problem_id": null,
+      "urls": [
+        "https://atcoder.jp/contests/abc487/tasks/abc487_b"
+      ],
+      "collections": [
+        "AtCoder - AtCoder Beginner Contest 487"
+      ],
+      "implementation_status": "not-verified",
+      "original_sha256": "ea0704fee85ffdbc7c094b6b326f261844bc51dd5e5d8af875a79b436262005b",
+      "category": "simulation",
+      "tags": [
+        "simulation"
+      ],
+      "classification_confidence": "high",
+      "classification_evidence": "Handles a >= b (answer 1) and b >= 2a (answer -1) directly, then simulates adding a/2, a/4, ... with long double until the total reaches b, counting the steps.",
+      "classification_status": "reviewed",
+      "classification_locked": true,
+      "classification_sha256": "ea0704fee85ffdbc7c094b6b326f261844bc51dd5e5d8af875a79b436262005b",
+      "observed_sha256": "ea0704fee85ffdbc7c094b6b326f261844bc51dd5e5d8af875a79b436262005b",
+      "review_required": false,
+      "patterns": [],
+      "time_limit_ms": 2000,
+      "memory_limit_mb": 1024,
+      "interactive": false
+    },
+    {
+      "key": "427e3dc1dd6a4994",
+      "title": "B - Digit Sums",
+      "path": "solutions/math/arithmetic/B_-_Digit_Sums.cpp",
+      "original_path": "practice/inbox/B_-_Digit_Sums/B_-_Digit_Sums.cpp",
+      "language": "cpp",
+      "role": "solution",
+      "platform": null,
+      "problem_id": null,
+      "urls": [
+        "https://atcoder.jp/contests/abc101/tasks/abc101_b"
+      ],
+      "collections": [
+        "AtCoder - AtCoder Beginner Contest 101"
+      ],
+      "implementation_status": "not-verified",
+      "original_sha256": "bf3479adbab54b66c8c6767362e0586df9248e2fda71fe14c3a977a9d865cb14",
+      "category": "math/arithmetic",
+      "tags": [
+        "math/arithmetic"
+      ],
+      "classification_confidence": "high",
+      "classification_evidence": "Sums the decimal digits of n through to_string and prints Yes when n is divisible by that digit sum.",
+      "classification_status": "reviewed",
+      "classification_locked": true,
+      "classification_sha256": "bf3479adbab54b66c8c6767362e0586df9248e2fda71fe14c3a977a9d865cb14",
+      "observed_sha256": "bf3479adbab54b66c8c6767362e0586df9248e2fda71fe14c3a977a9d865cb14",
+      "review_required": false,
+      "patterns": [
+        "digit-manipulation"
+      ],
+      "time_limit_ms": 2000,
+      "memory_limit_mb": 1024,
+      "interactive": false
+    },
+    {
+      "key": "8d74fb2c27f54d42",
+      "title": "B - Maximum Difference",
+      "path": "solutions/arrays-and-counting/B_-_Maximum_Difference.cpp",
+      "original_path": "practice/inbox/B_-_Maximum_Difference/B_-_Maximum_Difference.cpp",
+      "language": "cpp",
+      "role": "solution",
+      "platform": null,
+      "problem_id": null,
+      "urls": [
+        "https://atcoder.jp/contests/abc102/tasks/abc102_b"
+      ],
+      "collections": [
+        "AtCoder - AtCoder Beginner Contest 102"
+      ],
+      "implementation_status": "not-verified",
+      "original_sha256": "3b924405fd751ec8ed4da8e14aedd957de209e15b8a15b35c0d204a8533f70c9",
+      "category": "arrays-and-counting",
+      "tags": [
+        "arrays-and-counting"
+      ],
+      "classification_confidence": "high",
+      "classification_evidence": "Prints max_element minus min_element of the array.",
+      "classification_status": "reviewed",
+      "classification_locked": true,
+      "classification_sha256": "3b924405fd751ec8ed4da8e14aedd957de209e15b8a15b35c0d204a8533f70c9",
+      "observed_sha256": "3b924405fd751ec8ed4da8e14aedd957de209e15b8a15b35c0d204a8533f70c9",
+      "review_required": false,
+      "patterns": [],
+      "time_limit_ms": 2000,
+      "memory_limit_mb": 1024,
+      "interactive": false
+    },
+    {
+      "key": "3f0c8ef5bbb84465",
+      "title": "B - Parking 2",
+      "path": "solutions/math/arithmetic/B_-_Parking_2.cpp",
+      "original_path": "practice/inbox/B_-_Parking_2/B_-_Parking_2.cpp",
+      "language": "cpp",
+      "role": "solution",
+      "platform": null,
+      "problem_id": null,
+      "urls": [
+        "https://atcoder.jp/contests/abc465/tasks/abc465_b"
+      ],
+      "collections": [
+        "AtCoder - AtCoder Beginner Contest 465"
+      ],
+      "implementation_status": "not-verified",
+      "original_sha256": "63773d7cec4aa7ad9c53a04cd21d340e63858cbda5a36d41f00f4aa9404d3abf",
+      "category": "math/arithmetic",
+      "tags": [
+        "math/arithmetic"
+      ],
+      "classification_confidence": "high",
+      "classification_evidence": "Computes the overlap of [l, r] and [a, b] as max(0, min(r,b) - max(l,a)), charging x per overlapping unit and y per remaining unit of [a, b].",
+      "classification_status": "reviewed",
+      "classification_locked": true,
+      "classification_sha256": "63773d7cec4aa7ad9c53a04cd21d340e63858cbda5a36d41f00f4aa9404d3abf",
+      "observed_sha256": "63773d7cec4aa7ad9c53a04cd21d340e63858cbda5a36d41f00f4aa9404d3abf",
+      "review_required": false,
+      "patterns": [
+        "closed-form-arithmetic"
+      ],
+      "time_limit_ms": 2000,
+      "memory_limit_mb": 1024,
+      "interactive": false
+    },
+    {
+      "key": "80d3d5f17c5a4ff9",
+      "title": "B - Player Substitution",
+      "path": "solutions/data-structures/ordered-sets/B_-_Player_Substitution.cpp",
+      "original_path": "practice/inbox/B_-_Player_Substitution/B_-_Player_Substitution.cpp",
+      "language": "cpp",
+      "role": "solution",
+      "platform": null,
+      "problem_id": null,
+      "urls": [
+        "https://atcoder.jp/contests/abc486/tasks/abc486_b"
+      ],
+      "collections": [
+        "AtCoder - AtCoder Beginner Contest 486"
+      ],
+      "implementation_status": "not-verified",
+      "original_sha256": "949084df605c07df0cb6ba022464b6d158a80a545c55cc100c4f32e28a80afd8",
+      "category": "data-structures/ordered-sets",
+      "tags": [
+        "data-structures/ordered-sets"
+      ],
+      "classification_confidence": "high",
+      "classification_evidence": "Keeps the squad in a std::set, replacing x with y by erase(find(x)) then insert(y), and prints the sorted set. Limitation: find(x) is assumed to succeed.",
+      "classification_status": "reviewed",
+      "classification_locked": true,
+      "classification_sha256": "949084df605c07df0cb6ba022464b6d158a80a545c55cc100c4f32e28a80afd8",
+      "observed_sha256": "949084df605c07df0cb6ba022464b6d158a80a545c55cc100c4f32e28a80afd8",
+      "review_required": false,
+      "patterns": [
+        "ordered-set-queries"
+      ],
+      "time_limit_ms": 2000,
+      "memory_limit_mb": 1024,
+      "interactive": false
+    },
+    {
+      "key": "0422d4a6c0414cbf",
+      "title": "C - 2D Plane 2N Points",
+      "path": "solutions/greedy/C_-_2D_Plane_2N_Points.cpp",
+      "original_path": "practice/inbox/C_-_2D_Plane_2N_Points/C_-_2D_Plane_2N_Points.cpp",
+      "language": "cpp",
+      "role": "solution",
+      "platform": null,
+      "problem_id": null,
+      "urls": [
+        "https://atcoder.jp/contests/abc091/tasks/arc092_a"
+      ],
+      "collections": [
+        "AtCoder - AtCoder Beginner Contest 091"
+      ],
+      "implementation_status": "not-verified",
+      "original_sha256": "b676026cf032d5095f56b97b9f4058f9d5e49c6f19a6aaebff0e13e8ff140eee",
+      "category": "greedy",
+      "tags": [
+        "greedy",
+        "sorting-and-searching"
+      ],
+      "classification_confidence": "high",
+      "classification_evidence": "Sorts both point sets by x, sweeps the second set while inserting the first set's y values with smaller x into a multiset, and matches each point with the largest available y below its own via lower_bound and prev.",
+      "classification_status": "reviewed",
+      "classification_locked": true,
+      "classification_sha256": "b676026cf032d5095f56b97b9f4058f9d5e49c6f19a6aaebff0e13e8ff140eee",
+      "observed_sha256": "b676026cf032d5095f56b97b9f4058f9d5e49c6f19a6aaebff0e13e8ff140eee",
+      "review_required": false,
+      "patterns": [
+        "ordered-set-queries",
+        "sort-then-greedy"
+      ],
+      "time_limit_ms": 2000,
+      "memory_limit_mb": 256,
+      "interactive": false
+    },
+    {
+      "key": "c303034220e440e5",
+      "title": "C - Linear Approximation",
+      "path": "solutions/sorting-and-searching/C_-_Linear_Approximation.cpp",
+      "original_path": "practice/inbox/C_-_Linear_Approximation/C_-_Linear_Approximation.cpp",
+      "language": "cpp",
+      "role": "solution",
+      "platform": null,
+      "problem_id": null,
+      "urls": [
+        "https://atcoder.jp/contests/abc102/tasks/arc100_a"
+      ],
+      "collections": [
+        "AtCoder - AtCoder Beginner Contest 102"
+      ],
+      "implementation_status": "not-verified",
+      "original_sha256": "369c5e9b2765d175f4f6d3845d33a30be38ebf5227f93c8b25a51fe2ee39bfec",
+      "category": "sorting-and-searching",
+      "tags": [
+        "sorting-and-searching"
+      ],
+      "classification_confidence": "high",
+      "classification_evidence": "Subtracts the index from each element, sorts, and evaluates the total absolute deviation at the median (and mean) candidates, since the median minimises a sum of absolute differences. Limitation: the mean candidates are unnecessary.",
+      "classification_status": "reviewed",
+      "classification_locked": true,
+      "classification_sha256": "369c5e9b2765d175f4f6d3845d33a30be38ebf5227f93c8b25a51fe2ee39bfec",
+      "observed_sha256": "369c5e9b2765d175f4f6d3845d33a30be38ebf5227f93c8b25a51fe2ee39bfec",
+      "review_required": false,
+      "patterns": [],
+      "time_limit_ms": 2000,
+      "memory_limit_mb": 1024,
+      "interactive": false
+    },
+    {
+      "key": "ca6108a3ae564443",
+      "title": "C - Melonpan",
+      "path": "solutions/graphs/traversal/C_-_Melonpan.cpp",
+      "original_path": "practice/inbox/C_-_Melonpan/C_-_Melonpan.cpp",
+      "language": "cpp",
+      "role": "solution",
+      "platform": null,
+      "problem_id": null,
+      "urls": [
+        "https://atcoder.jp/contests/abc487/tasks/abc487_c"
+      ],
+      "collections": [
+        "AtCoder - AtCoder Beginner Contest 487"
+      ],
+      "implementation_status": "not-verified",
+      "original_sha256": "92756221d74cac11df90e2e2c0f235d454c9dc324e8c90051d7e02747fe5ae91",
+      "category": "graphs/traversal",
+      "tags": [
+        "graphs/traversal"
+      ],
+      "classification_confidence": "high",
+      "classification_evidence": "BFS over the grid whose steps must alternately go to larger and smaller values depending on the parity of the path length. Limitation: visited is per cell rather than per cell and parity, and the start is never marked visited.",
+      "classification_status": "reviewed",
+      "classification_locked": true,
+      "classification_sha256": "92756221d74cac11df90e2e2c0f235d454c9dc324e8c90051d7e02747fe5ae91",
+      "observed_sha256": "92756221d74cac11df90e2e2c0f235d454c9dc324e8c90051d7e02747fe5ae91",
+      "review_required": false,
+      "patterns": [
+        "graph-bfs-dfs",
+        "grid-traversal"
+      ],
+      "time_limit_ms": 2000,
+      "memory_limit_mb": 1024,
+      "interactive": false
+    },
+    {
+      "key": "6846601b704e4f0c",
+      "title": "C - Minimization",
+      "path": "solutions/math/arithmetic/C_-_Minimization.cpp",
+      "original_path": "practice/inbox/C_-_Minimization/C_-_Minimization.cpp",
+      "language": "cpp",
+      "role": "solution",
+      "platform": null,
+      "problem_id": null,
+      "urls": [
+        "https://atcoder.jp/contests/abc101/tasks/arc099_a"
+      ],
+      "collections": [
+        "AtCoder - AtCoder Beginner Contest 101"
+      ],
+      "implementation_status": "not-verified",
+      "original_sha256": "82792e8bc7405790dcca7bcb03032dcd4cbe748b000073242916bd53fbaa0359",
+      "category": "math/arithmetic",
+      "tags": [
+        "math/arithmetic"
+      ],
+      "classification_confidence": "high",
+      "classification_evidence": "Counts operations by repeatedly extending coverage by k - 1 until it reaches n, i.e. a ceiling division. Limitation: k = 1 would loop forever and the array values are unused.",
+      "classification_status": "reviewed",
+      "classification_locked": true,
+      "classification_sha256": "82792e8bc7405790dcca7bcb03032dcd4cbe748b000073242916bd53fbaa0359",
+      "observed_sha256": "82792e8bc7405790dcca7bcb03032dcd4cbe748b000073242916bd53fbaa0359",
+      "review_required": false,
+      "patterns": [
+        "closed-form-arithmetic"
+      ],
+      "time_limit_ms": 2000,
+      "memory_limit_mb": 1024,
+      "interactive": false
+    },
+    {
+      "key": "69c4b4d0e36a49fb",
+      "title": "C - Reverse Permutation",
+      "path": "solutions/constructive/C_-_Reverse_Permutation.cpp",
+      "original_path": "practice/inbox/C_-_Reverse_Permutation/C_-_Reverse_Permutation.cpp",
+      "language": "cpp",
+      "role": "solution",
+      "platform": null,
+      "problem_id": null,
+      "urls": [
+        "https://atcoder.jp/contests/abc465/tasks/abc465_c"
+      ],
+      "collections": [
+        "AtCoder - AtCoder Beginner Contest 465"
+      ],
+      "implementation_status": "not-verified",
+      "original_sha256": "984a7cbb0d93f79b5cb5a59263e48fc0b9ddc324dfb67161b83957e89fab6e02",
+      "category": "constructive",
+      "tags": [
+        "constructive"
+      ],
+      "classification_confidence": "high",
+      "classification_evidence": "Fills the permutation from n down to 1 using two pointers at the left and right ends, choosing the end from the matching character of the string.",
+      "classification_status": "reviewed",
+      "classification_locked": true,
+      "classification_sha256": "984a7cbb0d93f79b5cb5a59263e48fc0b9ddc324dfb67161b83957e89fab6e02",
+      "observed_sha256": "984a7cbb0d93f79b5cb5a59263e48fc0b9ddc324dfb67161b83957e89fab6e02",
+      "review_required": false,
+      "patterns": [],
+      "time_limit_ms": 2000,
+      "memory_limit_mb": 1024,
+      "interactive": false
+    },
+    {
+      "key": "fc06c5a28ac049ed",
+      "title": "C - Skip Lighting",
+      "path": "solutions/greedy/C_-_Skip_Lighting.cpp",
+      "original_path": "practice/inbox/C_-_Skip_Lighting/C_-_Skip_Lighting.cpp",
+      "language": "cpp",
+      "role": "solution",
+      "platform": null,
+      "problem_id": null,
+      "urls": [
+        "https://atcoder.jp/contests/abc486/tasks/abc486_c"
+      ],
+      "collections": [
+        "AtCoder - AtCoder Beginner Contest 486"
+      ],
+      "implementation_status": "not-verified",
+      "original_sha256": "f50c0ba7fbb594e5ccf04b2ca99f2ac8ba110d69bb4b279649db60a44df0b626",
+      "category": "greedy",
+      "tags": [
+        "greedy"
+      ],
+      "classification_confidence": "high",
+      "classification_evidence": "Keeps the unlit positions in a std::set, repeatedly starts from the smallest and lights every k-th position while it stays a target, counting the starts.",
+      "classification_status": "reviewed",
+      "classification_locked": true,
+      "classification_sha256": "f50c0ba7fbb594e5ccf04b2ca99f2ac8ba110d69bb4b279649db60a44df0b626",
+      "observed_sha256": "f50c0ba7fbb594e5ccf04b2ca99f2ac8ba110d69bb4b279649db60a44df0b626",
+      "review_required": false,
+      "patterns": [
+        "ordered-set-queries"
+      ],
+      "time_limit_ms": 2000,
+      "memory_limit_mb": 1024,
+      "interactive": false
+    },
+    {
+      "key": "0ad577d5b679461e",
+      "title": "Candy Distribution",
+      "path": "solutions/dynamic-programming/general/Candy_Distribution.cpp",
+      "original_path": "practice/inbox/Candy_Distribution/Candy_Distribution.cpp",
+      "language": "cpp",
+      "role": "solution",
+      "platform": "codeforces",
+      "problem_id": "728587P",
+      "urls": [
+        "https://codeforces.com/group/vhYDNJe7qM/contest/728587/problem/P"
+      ],
+      "collections": [
+        "Codeforces - 1. Prefix Sums and Difference Arrays"
+      ],
+      "implementation_status": "not-verified",
+      "original_sha256": "d4e94732f1af633feeb4b7df43918d47b5ed0aae1e4eaab989b47eb01dd44854",
+      "category": "dynamic-programming/general",
+      "tags": [
+        "dynamic-programming/general"
+      ],
+      "classification_confidence": "high",
+      "classification_evidence": "dp[i][j] counts ways to give j candies to the first i children, using a prefix sum of the previous row to add the range of allowed amounts in constant time. Limitation: no modulo is applied, so large counts overflow int.",
+      "classification_status": "reviewed",
+      "classification_locked": true,
+      "classification_sha256": "d4e94732f1af633feeb4b7df43918d47b5ed0aae1e4eaab989b47eb01dd44854",
+      "observed_sha256": "d4e94732f1af633feeb4b7df43918d47b5ed0aae1e4eaab989b47eb01dd44854",
+      "review_required": false,
+      "patterns": [
+        "linear-dp",
+        "prefix-sums-and-difference-arrays"
+      ],
+      "time_limit_ms": 3000,
+      "memory_limit_mb": 512,
+      "interactive": false
+    },
+    {
+      "key": "58b10ba20eb34349",
+      "title": "Cell Jumps",
+      "path": "solutions/dynamic-programming/general/Cell_Jumps.cpp",
+      "original_path": "practice/inbox/Cell_Jumps/Cell_Jumps.cpp",
+      "language": "cpp",
+      "role": "solution",
+      "platform": "codeforces",
+      "problem_id": "728587O",
+      "urls": [
+        "https://codeforces.com/group/vhYDNJe7qM/contest/728587/problem/O"
+      ],
+      "collections": [
+        "Codeforces - 1. Prefix Sums and Difference Arrays"
+      ],
+      "implementation_status": "not-verified",
+      "original_sha256": "ab9597c44635bfafcecb36315fd6d0788e992abe2405b16dfd2cbae0503d3bfa",
+      "category": "dynamic-programming/general",
+      "tags": [
+        "dynamic-programming/general"
+      ],
+      "classification_confidence": "high",
+      "classification_evidence": "dp[i] counts paths ending at cell i by summing the previous k dp values through a prefix-sum array h, modulo 1e9+7, with blocked cells left at zero.",
+      "classification_status": "reviewed",
+      "classification_locked": true,
+      "classification_sha256": "ab9597c44635bfafcecb36315fd6d0788e992abe2405b16dfd2cbae0503d3bfa",
+      "observed_sha256": "ab9597c44635bfafcecb36315fd6d0788e992abe2405b16dfd2cbae0503d3bfa",
+      "review_required": false,
+      "patterns": [
+        "linear-dp",
+        "prefix-sums-and-difference-arrays"
+      ],
+      "time_limit_ms": 2000,
+      "memory_limit_mb": 256,
+      "interactive": false
+    },
+    {
+      "key": "93cdb5aac7f84c87",
+      "title": "D - Equal Cut",
+      "path": "solutions/binary-search/D_-_Equal_Cut.cpp",
+      "original_path": "practice/inbox/D_-_Equal_Cut/D_-_Equal_Cut.cpp",
+      "language": "cpp",
+      "role": "solution",
+      "platform": null,
+      "problem_id": null,
+      "urls": [
+        "https://atcoder.jp/contests/abc102/tasks/arc100_b"
+      ],
+      "collections": [
+        "AtCoder - AtCoder Beginner Contest 102"
+      ],
+      "implementation_status": "not-verified",
+      "original_sha256": "2db8e5c3dd9a56ab3b30aceb9c576e9296662357ecdf876beabd2c8a3038d2bd",
+      "category": "binary-search",
+      "tags": [
+        "binary-search"
+      ],
+      "classification_confidence": "high",
+      "classification_evidence": "Fixes the middle cut, then binary searches the prefix-sum array on each side for the cut nearest to half, trying the two neighbouring indices to minimise max minus min of the four parts.",
+      "classification_status": "reviewed",
+      "classification_locked": true,
+      "classification_sha256": "2db8e5c3dd9a56ab3b30aceb9c576e9296662357ecdf876beabd2c8a3038d2bd",
+      "observed_sha256": "2db8e5c3dd9a56ab3b30aceb9c576e9296662357ecdf876beabd2c8a3038d2bd",
+      "review_required": false,
+      "patterns": [
+        "prefix-sums-and-difference-arrays",
+        "sorted-lookup"
+      ],
+      "time_limit_ms": 2000,
+      "memory_limit_mb": 1024,
+      "interactive": false
+    },
+    {
+      "key": "98e190e0671545aa",
+      "title": "D - Monsters",
+      "path": "solutions/dynamic-programming/general/D_-_Monsters.cpp",
+      "original_path": "practice/inbox/D_-_Monsters/D_-_Monsters.cpp",
+      "language": "cpp",
+      "role": "solution",
+      "platform": null,
+      "problem_id": null,
+      "urls": [
+        "https://atcoder.jp/contests/abc486/tasks/abc486_d"
+      ],
+      "collections": [
+        "AtCoder - AtCoder Beginner Contest 486"
+      ],
+      "implementation_status": "not-verified",
+      "original_sha256": "df8bba3210dac25465589b9598111be891d31a5f6584596a173c85a5b9253cb2",
+      "category": "dynamic-programming/general",
+      "tags": [
+        "dynamic-programming/general"
+      ],
+      "classification_confidence": "high",
+      "classification_evidence": "dp[i][k] is the minimum stamina to defeat k of the first i monsters, with a take-or-skip transition that requires k + 1 >= L[i]; the last monster is handled in the final scan.",
+      "classification_status": "reviewed",
+      "classification_locked": true,
+      "classification_sha256": "df8bba3210dac25465589b9598111be891d31a5f6584596a173c85a5b9253cb2",
+      "observed_sha256": "df8bba3210dac25465589b9598111be891d31a5f6584596a173c85a5b9253cb2",
+      "review_required": false,
+      "patterns": [
+        "knapsack-dp"
+      ],
+      "time_limit_ms": 2000,
+      "memory_limit_mb": 1024,
+      "interactive": false
+    },
+    {
+      "key": "d761a073bc8c423c",
+      "title": "D - X to Y",
+      "path": "solutions/greedy/D_-_X_to_Y.cpp",
+      "original_path": "practice/inbox/D_-_X_to_Y/D_-_X_to_Y.cpp",
+      "language": "cpp",
+      "role": "solution",
+      "platform": null,
+      "problem_id": null,
+      "urls": [
+        "https://atcoder.jp/contests/abc465/tasks/abc465_d"
+      ],
+      "collections": [
+        "AtCoder - AtCoder Beginner Contest 465"
+      ],
+      "implementation_status": "not-verified",
+      "original_sha256": "c247c676f05f51acf8cf6947101f643212e2f22f28cdf964d875e3c230bd7eaf",
+      "category": "greedy",
+      "tags": [
+        "greedy"
+      ],
+      "classification_confidence": "high",
+      "classification_evidence": "Repeatedly swaps so x is the larger value and divides it by k, counting divisions until x equals y. Limitation: k = 1 would loop forever.",
+      "classification_status": "reviewed",
+      "classification_locked": true,
+      "classification_sha256": "c247c676f05f51acf8cf6947101f643212e2f22f28cdf964d875e3c230bd7eaf",
+      "observed_sha256": "c247c676f05f51acf8cf6947101f643212e2f22f28cdf964d875e3c230bd7eaf",
+      "review_required": false,
+      "patterns": [],
+      "time_limit_ms": 2000,
+      "memory_limit_mb": 1024,
+      "interactive": false
+    },
+    {
+      "key": "b8e6321440694a71",
+      "title": "E - Increasing Walk",
+      "path": "solutions/dynamic-programming/general/E_-_Increasing_Walk.cpp",
+      "original_path": "practice/inbox/E_-_Increasing_Walk/E_-_Increasing_Walk.cpp",
+      "language": "cpp",
+      "role": "solution",
+      "platform": null,
+      "problem_id": null,
+      "urls": [
+        "https://atcoder.jp/contests/abc486/tasks/abc486_e"
+      ],
+      "collections": [
+        "AtCoder - AtCoder Beginner Contest 486"
+      ],
+      "implementation_status": "not-verified",
+      "original_sha256": "f18bbc6d361a2745e01c34cc09b2a4e834e345343b94e155abd6985aab4a1012",
+      "category": "dynamic-programming/general",
+      "tags": [
+        "dynamic-programming/general",
+        "sorting-and-searching"
+      ],
+      "classification_confidence": "high",
+      "classification_evidence": "Sorts edges by weight and processes equal weights in one batch, collecting all updates before applying them so the walk stays strictly increasing, with dp[node] the best total ending there.",
+      "classification_status": "reviewed",
+      "classification_locked": true,
+      "classification_sha256": "f18bbc6d361a2745e01c34cc09b2a4e834e345343b94e155abd6985aab4a1012",
+      "observed_sha256": "f18bbc6d361a2745e01c34cc09b2a4e834e345343b94e155abd6985aab4a1012",
+      "review_required": false,
+      "patterns": [],
+      "time_limit_ms": 2000,
+      "memory_limit_mb": 1024,
+      "interactive": false
     }
   ]
 }

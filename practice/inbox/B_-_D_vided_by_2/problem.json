@@ -1,0 +1,35 @@
+{
+  "name": "B - D/vided by 2",
+  "group": "AtCoder - AtCoder Beginner Contest 487",
+  "url": "https://atcoder.jp/contests/abc487/tasks/abc487_b",
+  "interactive": false,
+  "memoryLimit": 1024,
+  "timeLimit": 2000,
+  "tests": [
+    {
+      "input": "15 26\n",
+      "output": "3\n"
+    },
+    {
+      "input": "4 87\n",
+      "output": "-1\n"
+    }
+  ],
+  "testType": "single",
+  "input": {
+    "type": "stdin"
+  },
+  "output": {
+    "type": "stdout"
+  },
+  "languages": {
+    "java": {
+      "mainClass": "Main",
+      "taskClass": "BDvidedBy2"
+    }
+  },
+  "batch": {
+    "id": "df2f6916-d648-4856-9909-ade9eeb44026",
+    "size": 1
+  }
+}

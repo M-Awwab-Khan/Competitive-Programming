@@ -54,6 +54,7 @@ Links are generated from catalog associations; classifications do not establish 
 | [A Chewbaсca and Number (cpp)](../../solutions/greedy/A_Chewba%D1%81ca_and_Number.cpp) | greedy | reviewed |
 | [A insert digit (cpp)](../../solutions/greedy/A_insert_digit.cpp) | greedy | reviewed |
 | [B - Digit Sum (cpp)](../../solutions/brute-force-and-backtracking/B_Digit_Sum.cpp) | brute-force-and-backtracking | reviewed |
+| [B - Digit Sums (cpp)](../../solutions/math/arithmetic/B_-_Digit_Sums.cpp) | math/arithmetic | reviewed |
 | [B - Sum of Digits Sequence (cpp)](../../solutions/math/arithmetic/B_Sum_of_Digits_Sequence.cpp) | math/arithmetic | reviewed |
 | [B 0 F (python)](../../solutions/strings/B_0_F.py) | strings | reviewed |
 | [B Core Programmer 39 s Job (cpp)](../../solutions/math/arithmetic/B_Core_Programmer_39_s_Job.cpp) | math/arithmetic | reviewed |
