@@ -24,6 +24,7 @@ Prove two directions: the invariant is necessary (no operation changes it), and 
 | Swap only same-parity values (`parity_sort.py`) | parity at each position | compare with the sorted array position by position |
 | Add or subtract `k` (`C_Make_it_Equal.cpp`, `cf-B_Polo_the_Penguin_and_Matrix.cpp`) | residue class mod `k` | normalise `x mod k` (or `min(r, k - r)`) before comparing |
 | Subtract earlier elements (`G_Difference_Operations.cpp`) | gcd | reachable iff `gcd(all) == a[0]` |
+| Move one unit between adjacent grid cells (`D_-_Make_Them_Even.cpp`) | total sum parity | row-major push oddness right/down, leaving at most the final cell odd |
 
 Typical parity facts: a sum is odd iff the number of odd terms is odd; `n(n+1)/2` must be even to split `1..n` into equal halves (`two-sets.cpp`); a bishop never changes square colour (`kattis-chess.cpp`); a polynomial's sign at `x` flips with the parity of roots above `x` (`The_Wave.cpp`).
 
@@ -79,6 +80,7 @@ Links are generated from catalog associations; classifications do not establish 
 | [cf B Polo the Penguin and Matrix (cpp)](../../solutions/math/arithmetic/cf-B_Polo_the_Penguin_and_Matrix.cpp) | math/arithmetic | reviewed |
 | [cf evenarray (cpp)](../../solutions/arrays-and-counting/cf-evenarray.cpp) | arrays-and-counting | reviewed |
 | [coin piles (cpp)](../../solutions/math/arithmetic/coin_piles.cpp) | math/arithmetic | reviewed |
+| [D - Make Them Even (cpp)](../../solutions/constructive/D_-_Make_Them_Even.cpp) | constructive | reviewed |
 | [D String Game (cpp)](../../solutions/data-structures/stacks-and-queues/D_String_Game.cpp) | data-structures/stacks-and-queues | reviewed |
 | [D Taxes (cpp)](../../solutions/math/number-theory/D_Taxes.cpp) | math/number-theory | reviewed |
 | [D. Destruction of the Dandelion Fields (cpp)](../../solutions/greedy/D_Destruction_of_the_Dandelion_Fields.cpp) | greedy | reviewed |

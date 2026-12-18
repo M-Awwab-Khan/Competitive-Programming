@@ -4,6 +4,189 @@ Repository organization events, newest first. Source code is never copied into t
 
 [Guide](README.md)
 
+## 2026-12-18T12:44:46+00:00 — REVIEW
+
+- solutions/sorting-and-searching/Square_Peg_in_a_Round_Hole.cpp → solutions/sorting-and-searching/Square_Peg_in_a_Round_Hole.cpp: Sorts plots and pointers, matches each round peg to the smallest plot strictly larger than it, then matches each square peg using the squared condition 2*plot^2 > size^2 while skipping used plots.. Category: sorting-and-searching; status: reviewed.
+
+## 2026-12-18T12:44:45+00:00 — REVIEW
+
+- solutions/data-structures/ordered-sets/Problem_E_-_Distributing_Ballot_Boxes.cpp → solutions/greedy/Problem_E_-_Distributing_Ballot_Boxes.cpp: Starts each city with one box in a multiset keyed by load = voters/boxes, repeatedly moves one box to the city with the largest load by replacing num/den with num/(den+1) for each remaining box, and prints ceil of the final maximum load.. Category: greedy; status: reviewed.
+
+## 2026-12-18T12:44:44+00:00 — REVIEW
+
+- solutions/sorting-and-searching/ICPC_Team_Selection.cpp → solutions/sorting-and-searching/ICPC_Team_Selection.cpp: Sorts the 3n scores ascending and sums every second element walking down from the second-largest (indices 3n-2, 3n-4, ...), maximizing the sum of the n second-highest team scores.. Category: sorting-and-searching; status: reviewed.
+
+## 2026-12-18T12:44:43+00:00 — REVIEW
+
+- solutions/sorting-and-searching/Frosh_Week.cpp → solutions/greedy/Frosh_Week.cpp: Sorts both time arrays and uses two pointers to match each task time to the smallest available slot >= it, incrementing the answer for each match.. Category: greedy; status: reviewed.
+
+## 2026-12-18T12:44:43+00:00 — REVIEW
+
+- solutions/binary-search/E_-_High_Average_Segments.cpp → solutions/binary-search/E_-_High_Average_Segments.cpp: Binary-searches the smallest integer X whose count of subarrays with average < X + 1 (i.e. floor(average) <= X) is at least K, counting pairs of transformed prefixes pref[i] - i*(X + 1) with a PBDS order-statistics tree.. Category: binary-search; status: reviewed.
+
+## 2026-12-18T12:44:42+00:00 — REVIEW
+
+- solutions/needs-review/D_-_We_Love_ABC.cpp → solutions/dynamic-programming/sequences/D_-_We_Love_ABC.cpp: Scans s with four DP counters for empty, 'A', 'AB', and 'ABC' subsequences; '?' triples existing states and shifts o->a->ab->abc, all modulo 1e9+7, and abc is the answer.. Category: dynamic-programming/sequences; status: reviewed.
+
+## 2026-12-18T12:44:41+00:00 — REVIEW
+
+- solutions/sorting-and-searching/D_-_Partition.cpp → solutions/math/number-theory/D_-_Partition.cpp: Enumerates all divisors of m up to sqrt(m), sorts them descending, and prints the first divisor g with m / g >= n, the largest feasible gcd of n positive integers summing to m.. Category: math/number-theory; status: reviewed.
+
+## 2026-12-18T12:44:40+00:00 — REVIEW
+
+- solutions/needs-review/D_-_Make_Them_Even.cpp → solutions/constructive/D_-_Make_Them_Even.cpp: Scans the grid row-major and whenever a cell is odd moves one unit to its right neighbor, or to the cell below at the last column, appending the operation; this clears parity left-to-right and leaves at most the final cell odd.. Category: constructive; status: reviewed.
+
+## 2026-12-18T12:44:40+00:00 — REVIEW
+
+- solutions/sorting-and-searching/D_-_Islands_War.cpp → solutions/intervals/D_-_Islands_War.cpp: Sorts requested pairs by right endpoint and greedily counts one cut per earliest-ending pair, skipping every later pair whose left endpoint is < that right endpoint (so the same cut hits it).. Category: intervals; status: reviewed.
+
+## 2026-12-18T12:44:39+00:00 — REVIEW
+
+- solutions/math/number-theory/D_-_Factorization.cpp → solutions/math/combinatorics/D_-_Factorization.cpp: Factors m by trial division into primes with exponents e_i and multiplies C(e_i + n - 1, n - 1) modulo 1e9+7 using precomputed factorials and inverse factorials, counting ordered n-tuples with product m via stars and bars.. Category: math/combinatorics; status: reviewed.
+
+## 2026-12-18T12:44:38+00:00 — REVIEW
+
+- solutions/needs-review/D_-_Candy_Distribution.cpp → solutions/prefix-sums/D_-_Candy_Distribution.cpp: Maintains prefix sums modulo m in a map initialized with mp[0] = 1; for each a_i it adds the number of earlier equal remainders to the answer before incrementing that remainder, counting subarrays whose sum is divisible by m.. Category: prefix-sums; status: reviewed.
+
+## 2026-12-18T12:44:37+00:00 — REVIEW
+
+- solutions/needs-review/D_-_AtCoder_Express_2.cpp → solutions/prefix-sums/D_-_AtCoder_Express_2.cpp: Counts each route in grid[L][R], builds a 2D prefix sum, and answers query [l, r] with the rectangle sum over [l, r] x [l, r], which counts routes with l <= L <= R <= r since entries with L > R are zero.. Category: prefix-sums; status: reviewed.
+
+## 2026-12-18T12:44:37+00:00 — REVIEW
+
+- solutions/binary-search/Classrooms.cpp → solutions/greedy/Classrooms.cpp: Sorts intervals by finish time and maintains a multiset of room end times; each interval is assigned to the room ending latest strictly before its start (prev(lower_bound(start))) if one exists.. Category: greedy; status: reviewed.
+
+## 2026-12-18T12:44:36+00:00 — REVIEW
+
+- solutions/needs-review/C_-_Triangular_Relationship.cpp → solutions/math/number-theory/C_-_Triangular_Relationship.cpp: Counts numbers in residue class 0 mod k (n/k) and, when k is even, in class k/2 mod k ((n+k/2)/k), then sums the cubes of those counts, because all three pair sums are divisible by k iff all variables share one of those classes.. Category: math/number-theory; status: reviewed.
+
+## 2026-12-18T12:44:35+00:00 — REVIEW
+
+- solutions/needs-review/C_-_To_Infinity.cpp → solutions/strings/C_-_To_Infinity.cpp: Counts the leading run of '1's of length j; the k-th digit (0-indexed k-1) is 1 when it lies inside that run or the whole string is '1', otherwise it is the first non-'1' digit s[j].. Category: strings; status: reviewed.
+
+## 2026-12-18T12:44:35+00:00 — REVIEW
+
+- solutions/needs-review/C_-_Swap_to_Gather_2.cpp → solutions/two-pointers-and-sliding-window/C_-_Swap_to_Gather_2.cpp: Counts the total ones c, slides a fixed window of length c while maintaining its number of ones, and returns c minus the maximum window count, i.e. the fewest arbitrary swaps needed to gather all ones.. Category: two-pointers-and-sliding-window; status: reviewed.
+
+## 2026-12-18T12:44:34+00:00 — REVIEW
+
+- solutions/strings/C_-_String_Transformation.cpp → solutions/strings/C_-_String_Transformation.cpp: Builds forward and reverse character maps between s and t, then rechecks every position for consistency in both directions, so the correspondence must be a bijection.. Category: strings; status: reviewed.
+
+## 2026-12-18T12:44:33+00:00 — REVIEW
+
+- solutions/math/number-theory/C_-_Skip.cpp → solutions/math/number-theory/C_-_Skip.cpp: Inserts x into the position list, sorts it, and computes the gcd of all adjacent differences, which equals gcd(|a_i - x|) and is the largest allowed step.. Category: math/number-theory; status: reviewed.
+
+## 2026-12-18T12:44:32+00:00 — REVIEW
+
+- solutions/needs-review/C_-_Pyramid.cpp → solutions/brute-force-and-backtracking/C_-_Pyramid.cpp: Enumerates every candidate center (x, y) with 0 <= x, y <= 100, derives H from the first observation with h > 0, and verifies every observation satisfies max(0, H - |x - x_i| - |y - y_i|) = h_i.. Category: brute-force-and-backtracking; status: reviewed.
+
+## 2026-12-18T12:44:32+00:00 — REVIEW
+
+- solutions/dynamic-programming/knapsack/C_-_Modulo_Summation.cpp → solutions/math/arithmetic/C_-_Modulo_Summation.cpp: Uses the identity max_k sum(k mod a_i) = sum(a_i - 1), attained by k = lcm(a_i) - 1, so it outputs the sum of a_i - 1 in O(n).. Category: math/arithmetic; status: reviewed.
+
+## 2026-12-18T12:44:31+00:00 — REVIEW
+
+- solutions/binary-search/C_-_Candles.cpp → solutions/two-pointers-and-sliding-window/C_-_Candles.cpp: Inserts 0 into the sorted candle positions (incrementing k when inserted), then scans all effective length-k windows containing 0 and evaluates 2*min(|left|,|right|) + max(|left|,|right|) to find the minimum travel distance.. Category: two-pointers-and-sliding-window; status: reviewed.
+
+## 2026-12-18T12:44:30+00:00 — REVIEW
+
+- solutions/needs-review/C_-_Base_-2_Number.cpp → solutions/math/arithmetic/C_-_Base_-2_Number.cpp: Converts n to base -2 by repeatedly appending n mod 2 and replacing n with the quotient by -2 (using ceiling division when n is negative), then reversing the collected digits; handles n == 0 separately.. Category: math/arithmetic; status: reviewed.
+
+## 2026-12-18T12:44:29+00:00 — REVIEW
+
+- solutions/bit-manipulation/C_-_All_Green.cpp → solutions/brute-force-and-backtracking/C_-_All_Green.cpp: Iterates over all 2^d bitmasks of completely solved point groups, then greedily solves partial problems from the highest-valued remaining group to reach g, minimizing total solved.. Category: brute-force-and-backtracking; status: reviewed.
+
+## 2026-12-18T12:44:29+00:00 — REVIEW
+
+- solutions/sorting-and-searching/Birds_on_a_Wire.cpp → solutions/math/arithmetic/Birds_on_a_Wire.cpp: Sorts existing bird positions and counts addable birds in the two end gaps and between consecutive pairs using floor divisions by d, handling n == 0 as floor((l - 12) / d) + 1.. Category: math/arithmetic; status: reviewed.
+
+## 2026-12-18T12:44:28+00:00 — REVIEW
+
+- solutions/strings/B_-_String_Rotation.py → solutions/strings/B_-_String_Rotation.py: Concatenates s with itself and checks whether t is a substring of the doubled string, so any rotation of s is detected.. Category: strings; status: reviewed.
+
+## 2026-12-18T12:44:27+00:00 — REVIEW
+
+- solutions/needs-review/B_-_Cakes_and_Donuts-attempt-2.cpp → solutions/math/arithmetic/B_-_Cakes_and_Donuts-attempt-2.cpp: Same brute force as the first attempt: tries every count i of 4-yen cakes up to n/4 and checks whether n - 4*i is divisible by 7.. Category: math/arithmetic; status: reviewed.
+
+## 2026-12-18T12:44:26+00:00 — REVIEW
+
+- solutions/needs-review/B_-_Cakes_and_Donuts.cpp → solutions/math/arithmetic/B_-_Cakes_and_Donuts.cpp: Tries every possible count i of 4-yen cakes up to n/4 and prints Yes if n - 4*i is divisible by 7, deciding whether n = 4a + 7b has a nonnegative solution.. Category: math/arithmetic; status: reviewed.
+
+## 2026-12-18T12:44:26+00:00 — REVIEW
+
+- solutions/needs-review/B_-_AcCepted.py → solutions/strings/B_-_AcCepted.py: Checks that s starts with A, that s[2:n-1] contains exactly one C, and that no uppercase character other than A/C appears. Limitation: An extra C at index 1 or the last position and an extra uppercase A elsewhere are ignored by the loop condition, so strings such as ACoCe are falsely accepted.. Category: strings; status: reviewed.
+
+## 2026-12-18T12:44:25+00:00 — REVIEW
+
+- solutions/needs-review/B_-_Abstract.cpp → solutions/strings/B_-_Abstract.cpp: Inserts all characters into a std::set to remove duplicates and outputs the sorted distinct characters; any permutation with each present character once is accepted.. Category: strings; status: reviewed.
+
+## 2026-12-18T12:44:24+00:00 — REVIEW
+
+- solutions/needs-review/B_-_105.cpp → solutions/math/number-theory/B_-_105.cpp: Counts divisors for every value up to n with a nested harmonic loop (a[j]++ for each multiple of i) and counts odd i having exactly 8 divisors.. Category: math/number-theory; status: reviewed.
+
+## 2026-12-18T12:44:23+00:00 — REVIEW
+
+- solutions/sorting-and-searching/Air_Conditioned_Minions.cpp → solutions/greedy/Air_Conditioned_Minions.cpp: Sorts minions by upper bound, places an AC unit at the first uncovered upper bound, and skips every interval with lower bound <= that unit; this earliest-end greedy minimizes the number of units.. Category: greedy; status: reviewed.
+
+## 2026-12-18T12:44:22+00:00 — REVIEW
+
+- solutions/sorting-and-searching/A_-_Task_Scheduling_Problem.cpp → solutions/math/arithmetic/A_-_Task_Scheduling_Problem.cpp: Sorts the three task times and sums adjacent differences, which telescopes to max - min, the minimum total elapsed time.. Category: math/arithmetic; status: reviewed.
+
+## 2026-12-18T12:44:22+00:00 — REVIEW
+
+- solutions/needs-review/A_-_Rated_for_Me.cpp → solutions/math/arithmetic/A_-_Rated_for_Me.cpp: Maps r by two threshold comparisons (r < 1200 -> ABC, r < 2800 -> ARC, otherwise AGC) as an O(1) case split.. Category: math/arithmetic; status: reviewed.
+
+## 2026-12-18T12:44:21+00:00 — REVIEW
+
+- solutions/needs-review/A_-_Garden.cpp → solutions/math/arithmetic/A_-_Garden.cpp: Computes area - a - b + 1, i.e. (a - 1)(b - 1), directly instead of simulating the path cells.. Category: math/arithmetic; status: reviewed.
+
+## 2026-12-18T12:44:20+00:00 — REVIEW
+
+- solutions/needs-review/A_-_AtCoder_Crackers.cpp → solutions/math/arithmetic/A_-_AtCoder_Crackers.cpp: Prints 0 when n % k == 0 and 1 otherwise, collapsing the distribution to a divisibility case split.. Category: math/arithmetic; status: reviewed.
+
+## 2026-12-18T12:44:19+00:00 — REVIEW
+
+- solutions/needs-review/A_-_AB.cpp → solutions/strings/A_-_AB.cpp: Checks all four concatenations formed by s[0] or s[1] plus t[0] or t[1] against u and prints Yes if any matches.. Category: strings; status: reviewed.
+
+## 2026-12-18T12:42:20+00:00 — INGEST
+
+- practice/inbox/A_-_AB/A_-_AB.cpp → solutions/needs-review/A_-_AB.cpp: Filed new source; classification remains a suggestion. Category: needs-review; status: needs-review.
+- practice/inbox/A_-_AtCoder_Crackers/A_-_AtCoder_Crackers.cpp → solutions/needs-review/A_-_AtCoder_Crackers.cpp: Filed new source; classification remains a suggestion. Category: needs-review; status: needs-review.
+- practice/inbox/A_-_Garden/A_-_Garden.cpp → solutions/needs-review/A_-_Garden.cpp: Filed new source; classification remains a suggestion. Category: needs-review; status: needs-review.
+- practice/inbox/A_-_Rated_for_Me/A_-_Rated_for_Me.cpp → solutions/needs-review/A_-_Rated_for_Me.cpp: Filed new source; classification remains a suggestion. Category: needs-review; status: needs-review.
+- practice/inbox/A_-_Task_Scheduling_Problem/A_-_Task_Scheduling_Problem.cpp → solutions/sorting-and-searching/A_-_Task_Scheduling_Problem.cpp: Filed new source; classification remains a suggestion. Category: sorting-and-searching; status: suggested.
+- practice/inbox/Air_Conditioned_Minions/Air_Conditioned_Minions.cpp → solutions/sorting-and-searching/Air_Conditioned_Minions.cpp: Filed new source; classification remains a suggestion. Category: sorting-and-searching; status: suggested.
+- practice/inbox/B_-_105/B_-_105.cpp → solutions/needs-review/B_-_105.cpp: Filed new source; classification remains a suggestion. Category: needs-review; status: needs-review.
+- practice/inbox/B_-_Abstract/B_-_Abstract.cpp → solutions/needs-review/B_-_Abstract.cpp: Filed new source; classification remains a suggestion. Category: needs-review; status: needs-review.
+- practice/inbox/B_-_AcCepted/B_-_AcCepted.py → solutions/needs-review/B_-_AcCepted.py: Filed new source; classification remains a suggestion. Category: needs-review; status: needs-review.
+- practice/inbox/B_-_Cakes_and_Donuts/B_-_Cakes_and_Donuts.cpp → solutions/needs-review/B_-_Cakes_and_Donuts.cpp: Filed new source; classification remains a suggestion. Category: needs-review; status: needs-review.
+- practice/inbox/B_-_Cakes_and_Donuts-attempt-2/B_-_Cakes_and_Donuts-attempt-2.cpp → solutions/needs-review/B_-_Cakes_and_Donuts-attempt-2.cpp: Filed new source; classification remains a suggestion. Category: needs-review; status: needs-review.
+- practice/inbox/B_-_String_Rotation/B_-_String_Rotation.py → solutions/strings/B_-_String_Rotation.py: Filed new source; classification remains a suggestion. Category: strings; status: suggested.
+- practice/inbox/Birds_on_a_Wire/Birds_on_a_Wire.cpp → solutions/sorting-and-searching/Birds_on_a_Wire.cpp: Filed new source; classification remains a suggestion. Category: sorting-and-searching; status: suggested.
+- practice/inbox/C_-_All_Green/C_-_All_Green.cpp → solutions/bit-manipulation/C_-_All_Green.cpp: Filed new source; classification remains a suggestion. Category: bit-manipulation; status: suggested.
+- practice/inbox/C_-_Base_-2_Number/C_-_Base_-2_Number.cpp → solutions/needs-review/C_-_Base_-2_Number.cpp: Filed new source; classification remains a suggestion. Category: needs-review; status: needs-review.
+- practice/inbox/C_-_Candles/C_-_Candles.cpp → solutions/binary-search/C_-_Candles.cpp: Filed new source; classification remains a suggestion. Category: binary-search; status: suggested.
+- practice/inbox/C_-_Modulo_Summation/C_-_Modulo_Summation.cpp → solutions/dynamic-programming/knapsack/C_-_Modulo_Summation.cpp: Filed new source; classification remains a suggestion. Category: dynamic-programming/knapsack; status: suggested.
+- practice/inbox/C_-_Pyramid/C_-_Pyramid.cpp → solutions/needs-review/C_-_Pyramid.cpp: Filed new source; classification remains a suggestion. Category: needs-review; status: needs-review.
+- practice/inbox/C_-_Skip/C_-_Skip.cpp → solutions/math/number-theory/C_-_Skip.cpp: Filed new source; classification remains a suggestion. Category: math/number-theory; status: suggested.
+- practice/inbox/C_-_String_Transformation/C_-_String_Transformation.cpp → solutions/strings/C_-_String_Transformation.cpp: Filed new source; classification remains a suggestion. Category: strings; status: suggested.
+- practice/inbox/C_-_Swap_to_Gather_2/C_-_Swap_to_Gather_2.cpp → solutions/needs-review/C_-_Swap_to_Gather_2.cpp: Filed new source; classification remains a suggestion. Category: needs-review; status: needs-review.
+- practice/inbox/C_-_To_Infinity/C_-_To_Infinity.cpp → solutions/needs-review/C_-_To_Infinity.cpp: Filed new source; classification remains a suggestion. Category: needs-review; status: needs-review.
+- practice/inbox/C_-_Triangular_Relationship/C_-_Triangular_Relationship.cpp → solutions/needs-review/C_-_Triangular_Relationship.cpp: Filed new source; classification remains a suggestion. Category: needs-review; status: needs-review.
+- practice/inbox/Classrooms/Classrooms.cpp → solutions/binary-search/Classrooms.cpp: Filed new source; classification remains a suggestion. Category: binary-search; status: suggested.
+- practice/inbox/D_-_AtCoder_Express_2/D_-_AtCoder_Express_2.cpp → solutions/needs-review/D_-_AtCoder_Express_2.cpp: Filed new source; classification remains a suggestion. Category: needs-review; status: needs-review.
+- practice/inbox/D_-_Candy_Distribution/D_-_Candy_Distribution.cpp → solutions/needs-review/D_-_Candy_Distribution.cpp: Filed new source; classification remains a suggestion. Category: needs-review; status: needs-review.
+- practice/inbox/D_-_Factorization/D_-_Factorization.cpp → solutions/math/number-theory/D_-_Factorization.cpp: Filed new source; classification remains a suggestion. Category: math/number-theory; status: suggested.
+- practice/inbox/D_-_Islands_War/D_-_Islands_War.cpp → solutions/sorting-and-searching/D_-_Islands_War.cpp: Filed new source; classification remains a suggestion. Category: sorting-and-searching; status: suggested.
+- practice/inbox/D_-_Make_Them_Even/D_-_Make_Them_Even.cpp → solutions/needs-review/D_-_Make_Them_Even.cpp: Filed new source; classification remains a suggestion. Category: needs-review; status: needs-review.
+- practice/inbox/D_-_Partition/D_-_Partition.cpp → solutions/sorting-and-searching/D_-_Partition.cpp: Filed new source; classification remains a suggestion. Category: sorting-and-searching; status: suggested.
+- practice/inbox/D_-_We_Love_ABC/D_-_We_Love_ABC.cpp → solutions/needs-review/D_-_We_Love_ABC.cpp: Filed new source; classification remains a suggestion. Category: needs-review; status: needs-review.
+- practice/inbox/E_-_High_Average_Segments/E_-_High_Average_Segments.cpp → solutions/binary-search/E_-_High_Average_Segments.cpp: Filed new source; classification remains a suggestion. Category: binary-search; status: suggested.
+- practice/inbox/Frosh_Week/Frosh_Week.cpp → solutions/sorting-and-searching/Frosh_Week.cpp: Filed new source; classification remains a suggestion. Category: sorting-and-searching; status: suggested.
+- practice/inbox/ICPC_Team_Selection/ICPC_Team_Selection.cpp → solutions/sorting-and-searching/ICPC_Team_Selection.cpp: Filed new source; classification remains a suggestion. Category: sorting-and-searching; status: suggested.
+- practice/inbox/Problem_E_-_Distributing_Ballot_Boxes/Problem_E_-_Distributing_Ballot_Boxes.cpp → solutions/data-structures/ordered-sets/Problem_E_-_Distributing_Ballot_Boxes.cpp: Filed new source; classification remains a suggestion. Category: data-structures/ordered-sets; status: suggested.
+- practice/inbox/Square_Peg_in_a_Round_Hole/Square_Peg_in_a_Round_Hole.cpp → solutions/sorting-and-searching/Square_Peg_in_a_Round_Hole.cpp: Filed new source; classification remains a suggestion. Category: sorting-and-searching; status: suggested.
+
 ## 2026-12-06T13:08:21+00:00 — REVIEW
 
 - solutions/dynamic-programming/general/E_-_Increasing_Walk.cpp → solutions/dynamic-programming/general/E_-_Increasing_Walk.cpp: Sorts edges by weight and processes equal weights in one batch, collecting all updates before applying them so the walk stays strictly increasing, with dp[node] the best total ending there.. Category: dynamic-programming/general; status: reviewed.

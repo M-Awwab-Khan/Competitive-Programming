@@ -69,6 +69,7 @@ Links are generated from catalog associations; classifications do not establish 
 | [B. El GCD haywady Ashraf fe 7eta tanya (cpp)](../../solutions/math/number-theory/B_El_GCD_haywady_Ashraf_fe_7_eta_tanya.cpp) | math/number-theory | reviewed |
 | [B. Farouk and Password (cpp)](../../solutions/math/number-theory/B_Farouk_and_Password.cpp) | math/number-theory | reviewed |
 | [B. Multiply by 2, divide by 6 (cpp)](../../solutions/math/number-theory/B_Multiply_by_2_divide_by_6.cpp) | math/number-theory | reviewed |
+| [D - Factorization (cpp)](../../solutions/math/combinatorics/D_-_Factorization.cpp) | math/combinatorics | reviewed |
 | [D Dima and Lisa (cpp)](../../solutions/math/number-theory/D_Dima_and_Lisa.cpp) | math/number-theory | reviewed |
 | [D Divide And Equalize (cpp)](../../solutions/math/number-theory/D_Divide_And_Equalize.cpp) | math/number-theory | reviewed |
 | [D Taxes (cpp)](../../solutions/math/number-theory/D_Taxes.cpp) | math/number-theory | reviewed |

@@ -63,6 +63,7 @@ Links are generated from catalog associations; classifications do not establish 
 | [Coins (cpp)](../../solutions/dynamic-programming/general/Coins.cpp) | dynamic-programming/general | reviewed |
 | [cses dicecombinations (cpp)](../../solutions/dynamic-programming/general/cses-dicecombinations.cpp) | dynamic-programming/general | reviewed |
 | [cses removingdigits (cpp)](../../solutions/dynamic-programming/general/cses-removingdigits.cpp) | dynamic-programming/general | reviewed |
+| [D - We Love ABC (cpp)](../../solutions/dynamic-programming/sequences/D_-_We_Love_ABC.cpp) | dynamic-programming/sequences | reviewed |
 | [E - Frog 1 (cpp)](../../solutions/dynamic-programming/general/E_Frog_1.cpp) | dynamic-programming/general | reviewed |
 | [E Minimum Score (cpp)](../../solutions/dynamic-programming/general/E_Minimum_Score.cpp) | dynamic-programming/general | reviewed |
 | [E. Tribonacci numbers (cpp)](../../solutions/dynamic-programming/general/E_Tribonacci_numbers.cpp) | dynamic-programming/general | reviewed |

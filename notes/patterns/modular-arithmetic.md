@@ -66,6 +66,7 @@ Links are generated from catalog associations; classifications do not establish 
 | [B. String (cpp)](../../solutions/math/arithmetic/B_String.cpp) | math/arithmetic | reviewed |
 | [BIGINT (cpp)](../../solutions/math/number-theory/BIGINT.cpp) | math/number-theory | reviewed |
 | [bit strings (cpp)](../../solutions/math/number-theory/bit_strings.cpp) | math/number-theory | reviewed |
+| [C - Triangular Relationship (cpp)](../../solutions/math/number-theory/C_-_Triangular_Relationship.cpp) | math/number-theory | reviewed |
 | [C Equality (cpp)](../../solutions/math/number-theory/C_Equality.cpp) | math/number-theory | reviewed |
 | [C Fib Last Digit (cpp)](../../solutions/math/arithmetic/C_Fib_Last_Digit.cpp) | math/arithmetic | reviewed |
 | [C How Many Strings (cpp)](../../solutions/math/combinatorics/C_How_Many_Strings.cpp) | math/combinatorics | reviewed |
@@ -76,6 +77,9 @@ Links are generated from catalog associations; classifications do not establish 
 | [cses exponentiation (cpp)](../../solutions/math/number-theory/cses-exponentiation.cpp) | math/number-theory | reviewed |
 | [cses exponentiation2 (cpp)](../../solutions/math/number-theory/cses-exponentiation2.cpp) | math/number-theory | reviewed |
 | [cses twosets (cpp)](../../solutions/dynamic-programming/knapsack/cses-twosets.cpp) | dynamic-programming/knapsack | reviewed |
+| [D - Candy Distribution (cpp)](../../solutions/prefix-sums/D_-_Candy_Distribution.cpp) | prefix-sums | reviewed |
+| [D - Factorization (cpp)](../../solutions/math/combinatorics/D_-_Factorization.cpp) | math/combinatorics | reviewed |
+| [D - We Love ABC (cpp)](../../solutions/dynamic-programming/sequences/D_-_We_Love_ABC.cpp) | dynamic-programming/sequences | reviewed |
 | [D Divisble Pairs (cpp)](../../solutions/math/number-theory/D_Divisble_Pairs.cpp) | math/number-theory | reviewed |
 | [D Max Product (cpp)](../../solutions/greedy/D_Max_Product.cpp) | greedy | reviewed |
 | [D Max Product (python)](../../solutions/greedy/D_Max_Product.py) | greedy | reviewed |

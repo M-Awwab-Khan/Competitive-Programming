@@ -51,6 +51,7 @@ Links are generated from catalog associations; classifications do not establish 
 | [a (cpp)](../../solutions/arrays-and-counting/a.cpp) | arrays-and-counting | reviewed |
 | [A Dividing Candies (cpp)](../../solutions/prefix-sums/A_Dividing_Candies.cpp) | prefix-sums | reviewed |
 | [B Modulo Sum (cpp)](../../solutions/dynamic-programming/knapsack/B_Modulo_Sum.cpp) | dynamic-programming/knapsack | reviewed |
+| [D - Candy Distribution (cpp)](../../solutions/prefix-sums/D_-_Candy_Distribution.cpp) | prefix-sums | reviewed |
 | [E Romantic Glasses (cpp)](../../solutions/prefix-sums/E_Romantic_Glasses.cpp) | prefix-sums | reviewed |
 | [good subarrays (cpp)](../../solutions/prefix-sums/good_subarrays.cpp) | prefix-sums | reviewed |
 | [Kousuke Assignment (cpp)](../../solutions/prefix-sums/Kousuke_Assignment.cpp) | prefix-sums | reviewed |

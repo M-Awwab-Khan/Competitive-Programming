@@ -89,6 +89,7 @@ Links are generated from catalog associations; classifications do not establish 
 | [Closest Cities (cpp)](../../solutions/prefix-sums/Closest_Cities.cpp) | prefix-sums | reviewed |
 | [counting sort (cpp)](../../solutions/sorting-and-searching/counting-sort.cpp) | sorting-and-searching | reviewed |
 | [cses forestqueries (cpp)](../../solutions/prefix-sums/cses-forestqueries.cpp) | prefix-sums | reviewed |
+| [D - AtCoder Express 2 (cpp)](../../solutions/prefix-sums/D_-_AtCoder_Express_2.cpp) | prefix-sums | reviewed |
 | [D - Equal Cut (cpp)](../../solutions/binary-search/D_-_Equal_Cut.cpp) | binary-search | reviewed |
 | [D - Pawn Line (cpp)](../../solutions/greedy/D_Pawn_Line.cpp) | greedy | reviewed |
 | [D - Swap and Range Sum (cpp)](../../solutions/prefix-sums/D_Swap_and_Range_Sum.cpp) | prefix-sums | reviewed |

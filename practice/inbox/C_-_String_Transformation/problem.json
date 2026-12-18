@@ -1,0 +1,39 @@
+{
+  "name": "C - String Transformation",
+  "group": "AtCoder - AtCoder Beginner Contest 110",
+  "url": "https://atcoder.jp/contests/abc110/tasks/abc110_c",
+  "interactive": false,
+  "memoryLimit": 1024,
+  "timeLimit": 2000,
+  "tests": [
+    {
+      "input": "azzel\napple\n",
+      "output": "Yes\n"
+    },
+    {
+      "input": "chokudai\nredcoder\n",
+      "output": "No\n"
+    },
+    {
+      "input": "abcdefghijklmnopqrstuvwxyz\nibyhqfrekavclxjstdwgpzmonu\n",
+      "output": "Yes\n"
+    }
+  ],
+  "testType": "single",
+  "input": {
+    "type": "stdin"
+  },
+  "output": {
+    "type": "stdout"
+  },
+  "languages": {
+    "java": {
+      "mainClass": "Main",
+      "taskClass": "CStringTransformation"
+    }
+  },
+  "batch": {
+    "id": "54e16a31-19c8-4ae3-86e8-b24acd99bf3d",
+    "size": 1
+  }
+}

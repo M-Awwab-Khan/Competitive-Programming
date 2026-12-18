@@ -54,6 +54,7 @@ Links are generated from catalog associations; classifications do not establish 
 | [C - Peer Review (python)](../../solutions/math/combinatorics/C_Peer_Review.py) | math/combinatorics | reviewed |
 | [C How Many Strings (cpp)](../../solutions/math/combinatorics/C_How_Many_Strings.cpp) | math/combinatorics | reviewed |
 | [cf expectedmedian (cpp)](../../solutions/math/combinatorics/cf-expectedmedian.cpp) | math/combinatorics | reviewed |
+| [D - Factorization (cpp)](../../solutions/math/combinatorics/D_-_Factorization.cpp) | math/combinatorics | reviewed |
 | [D Product Subsequences (cpp)](../../solutions/math/combinatorics/D_Product_Subsequences.cpp) | math/combinatorics | reviewed |
 | [D Revenge of the C K or e ys (cpp)](../../solutions/math/combinatorics/D_Revenge_of_the_C_K_or_e_ys.cpp) | math/combinatorics | reviewed |
 | [subarray divisibility (cpp)](../../solutions/prefix-sums/subarray-divisibility.cpp) | prefix-sums | reviewed |

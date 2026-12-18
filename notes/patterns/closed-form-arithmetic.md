@@ -59,10 +59,14 @@ Links are generated from catalog associations; classifications do not establish 
 
 | Implementation | Category | Classification |
 | --- | --- | --- |
+| [A - AtCoder Crackers (cpp)](../../solutions/math/arithmetic/A_-_AtCoder_Crackers.cpp) | math/arithmetic | reviewed |
 | [A - Between a and b ... (cpp)](../../solutions/math/arithmetic/A_Between_a_and_b.cpp) | math/arithmetic | reviewed |
+| [A - Garden (cpp)](../../solutions/math/arithmetic/A_-_Garden.cpp) | math/arithmetic | reviewed |
 | [A - Inch (cpp)](../../solutions/math/arithmetic/A_-_Inch.cpp) | math/arithmetic | reviewed |
 | [A - Keep the Apples (cpp)](../../solutions/math/arithmetic/A_Keep_the_Apples.cpp) | math/arithmetic | reviewed |
+| [A - Rated for Me (cpp)](../../solutions/math/arithmetic/A_-_Rated_for_Me.cpp) | math/arithmetic | reviewed |
 | [A - Scary Fee (cpp)](../../solutions/math/arithmetic/A_Scary_Fee.cpp) | math/arithmetic | reviewed |
+| [A - Task Scheduling Problem (cpp)](../../solutions/math/arithmetic/A_-_Task_Scheduling_Problem.cpp) | math/arithmetic | reviewed |
 | [A Adjacent Digit Sums (cpp)](../../solutions/math/arithmetic/A_Adjacent_Digit_Sums.cpp) | math/arithmetic | reviewed |
 | [A AND Pairs (cpp)](../../solutions/math/arithmetic/A_AND_Pairs.cpp) | math/arithmetic | reviewed |
 | [A Cups of Cocoa (cpp)](../../solutions/greedy/A_Cups_of_Cocoa.cpp) | greedy | reviewed |
@@ -115,8 +119,12 @@ Links are generated from catalog associations; classifications do not establish 
 | [B. Two Tables (cpp)](../../solutions/geometry/B_Two_Tables.cpp) | geometry | reviewed |
 | [beautiful matrix (python)](../../solutions/math/arithmetic/beautiful_matrix.py) | math/arithmetic | reviewed |
 | [Binary String Battle (cpp)](../../solutions/games/Binary_String_Battle.cpp) | games | reviewed |
+| [Birds on a Wire (cpp)](../../solutions/math/arithmetic/Birds_on_a_Wire.cpp) | math/arithmetic | reviewed |
+| [C - Candles (cpp)](../../solutions/two-pointers-and-sliding-window/C_-_Candles.cpp) | two-pointers-and-sliding-window | reviewed |
 | [C - Lock All Doors (python)](../../solutions/simulation/C_Lock_All_Doors.py) | simulation | reviewed |
 | [C - Minimization (cpp)](../../solutions/math/arithmetic/C_-_Minimization.cpp) | math/arithmetic | reviewed |
+| [C - Modulo Summation (cpp)](../../solutions/math/arithmetic/C_-_Modulo_Summation.cpp) | math/arithmetic | reviewed |
+| [C - Triangular Relationship (cpp)](../../solutions/math/number-theory/C_-_Triangular_Relationship.cpp) | math/number-theory | reviewed |
 | [C A and B and Team Training (cpp)](../../solutions/math/arithmetic/C_A_and_B_and_Team_Training.cpp) | math/arithmetic | reviewed |
 | [C Be Together (cpp)](../../solutions/math/arithmetic/C_Be_Together.cpp) | math/arithmetic | reviewed |
 | [C Dolce Vita (cpp)](../../solutions/sorting-and-searching/C_Dolce_Vita.cpp) | sorting-and-searching | reviewed |

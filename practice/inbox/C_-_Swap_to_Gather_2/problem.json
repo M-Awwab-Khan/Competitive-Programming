@@ -1,0 +1,39 @@
+{
+  "name": "C - Swap to Gather 2",
+  "group": "AtCoder - AtCoder Beginner Contest 488",
+  "url": "https://atcoder.jp/contests/abc488/tasks/abc488_c",
+  "interactive": false,
+  "memoryLimit": 1024,
+  "timeLimit": 2000,
+  "tests": [
+    {
+      "input": "11\n11000100110\n",
+      "output": "2\n"
+    },
+    {
+      "input": "7\n0011100\n",
+      "output": "0\n"
+    },
+    {
+      "input": "27\n100110101010101010011110101\n",
+      "output": "6\n"
+    }
+  ],
+  "testType": "single",
+  "input": {
+    "type": "stdin"
+  },
+  "output": {
+    "type": "stdout"
+  },
+  "languages": {
+    "java": {
+      "mainClass": "Main",
+      "taskClass": "CSwapToGather2"
+    }
+  },
+  "batch": {
+    "id": "65126b76-1fba-4ed2-90c7-c3bfeba5f9c8",
+    "size": 1
+  }
+}

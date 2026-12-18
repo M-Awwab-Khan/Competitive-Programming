@@ -77,5 +77,6 @@ Links are generated from catalog associations; classifications do not establish 
 | [Problem 1. Blocked Billboard (cpp)](../../solutions/geometry/Problem_1_Blocked_Billboard.cpp) | geometry | reviewed |
 | [quiz forming teams (python)](../../solutions/greedy/quiz_forming_teams.py) | greedy | reviewed |
 | [Rectangles (cpp)](../../solutions/arrays-and-counting/Rectangles.cpp) | arrays-and-counting | reviewed |
+| [Square Peg in a Round Hole (cpp)](../../solutions/sorting-and-searching/Square_Peg_in_a_Round_Hole.cpp) | sorting-and-searching | reviewed |
 
 <!-- examples:end -->

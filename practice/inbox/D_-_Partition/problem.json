@@ -1,0 +1,39 @@
+{
+  "name": "D - Partition",
+  "group": "AtCoder - AtCoder Beginner Contest 112",
+  "url": "https://atcoder.jp/contests/abc112/tasks/abc112_d",
+  "interactive": false,
+  "memoryLimit": 1024,
+  "timeLimit": 2000,
+  "tests": [
+    {
+      "input": "3 14\n",
+      "output": "2\n"
+    },
+    {
+      "input": "10 123\n",
+      "output": "3\n"
+    },
+    {
+      "input": "100000 1000000000\n",
+      "output": "10000\n"
+    }
+  ],
+  "testType": "single",
+  "input": {
+    "type": "stdin"
+  },
+  "output": {
+    "type": "stdout"
+  },
+  "languages": {
+    "java": {
+      "mainClass": "Main",
+      "taskClass": "DPartition"
+    }
+  },
+  "batch": {
+    "id": "a69b16f3-d023-486c-b35a-0809a2823fe1",
+    "size": 1
+  }
+}

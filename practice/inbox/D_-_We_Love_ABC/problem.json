@@ -1,0 +1,39 @@
+{
+  "name": "D - We Love ABC",
+  "group": "AtCoder - AtCoder Beginner Contest 104",
+  "url": "https://atcoder.jp/contests/abc104/tasks/abc104_d",
+  "interactive": false,
+  "memoryLimit": 1024,
+  "timeLimit": 2000,
+  "tests": [
+    {
+      "input": "A??C\n",
+      "output": "8\n"
+    },
+    {
+      "input": "ABCBC\n",
+      "output": "3\n"
+    },
+    {
+      "input": "????C?????B??????A???????\n",
+      "output": "979596887\n"
+    }
+  ],
+  "testType": "single",
+  "input": {
+    "type": "stdin"
+  },
+  "output": {
+    "type": "stdout"
+  },
+  "languages": {
+    "java": {
+      "mainClass": "Main",
+      "taskClass": "DWeLoveABC"
+    }
+  },
+  "batch": {
+    "id": "f6d7e253-a299-4f02-b37a-245534b1e908",
+    "size": 1
+  }
+}

@@ -1,29 +1,29 @@
 {
-  "total_entries": 1257,
+  "total_entries": 1293,
   "roles": {
-    "solution": 1252,
+    "solution": 1288,
     "reference": 1,
     "algorithm": 4
   },
   "categories": {
-    "sorting-and-searching": 62,
+    "sorting-and-searching": 64,
     "simulation": 84,
     "arrays-and-counting": 92,
     "bit-manipulation": 29,
-    "math/arithmetic": 122,
-    "math/combinatorics": 22,
-    "binary-search": 82,
-    "brute-force-and-backtracking": 59,
-    "prefix-sums": 65,
-    "constructive": 56,
-    "two-pointers-and-sliding-window": 60,
-    "strings": 58,
-    "math/number-theory": 71,
-    "greedy": 159,
+    "math/arithmetic": 131,
+    "math/combinatorics": 23,
+    "binary-search": 83,
+    "brute-force-and-backtracking": 61,
+    "prefix-sums": 67,
+    "constructive": 57,
+    "two-pointers-and-sliding-window": 62,
+    "strings": 64,
+    "math/number-theory": 75,
+    "greedy": 163,
     "dynamic-programming/knapsack": 19,
     "geometry": 35,
     "dynamic-programming/kadane": 8,
-    "intervals": 10,
+    "intervals": 11,
     "dynamic-programming/general": 36,
     "data-structures/disjoint-set": 14,
     "data-structures/ordered-sets": 13,
@@ -33,7 +33,7 @@
     "graphs/spanning-trees": 6,
     "recursion-and-divide-and-conquer": 5,
     "data-structures/stacks-and-queues": 12,
-    "dynamic-programming/sequences": 9,
+    "dynamic-programming/sequences": 10,
     "needs-review": 12,
     "data-structures/range-queries": 3,
     "graphs/shortest-paths": 4,
@@ -45,11 +45,11 @@
     "data-structures/heaps": 1
   },
   "classifications": {
-    "reviewed": 1245,
+    "reviewed": 1281,
     "needs-review": 12
   },
   "implementations": {
-    "not-verified": 1247,
+    "not-verified": 1283,
     "empty-or-template": 10
   },
   "sources_changed_since_classification": 0

@@ -1,0 +1,31 @@
+{
+  "name": "ICPC Team Selection",
+  "group": "Kattis",
+  "url": "https://open.kattis.com/problems/icpcteamselection",
+  "interactive": false,
+  "memoryLimit": 1024,
+  "timeLimit": 1000,
+  "tests": [
+    {
+      "input": "1\n2\n8 8 6 9 10 9\n",
+      "output": "17\n"
+    }
+  ],
+  "testType": "single",
+  "input": {
+    "type": "stdin"
+  },
+  "output": {
+    "type": "stdout"
+  },
+  "languages": {
+    "java": {
+      "mainClass": "Main",
+      "taskClass": "ICPCTeamSelection"
+    }
+  },
+  "batch": {
+    "id": "53f982bd-30e2-4ea7-a003-c4d8e081f4f3",
+    "size": 1
+  }
+}

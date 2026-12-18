@@ -1,0 +1,39 @@
+{
+  "name": "B - Abstract",
+  "group": "AtCoder - AtCoder Beginner Contest 488",
+  "url": "https://atcoder.jp/contests/abc488/tasks/abc488_b",
+  "interactive": false,
+  "memoryLimit": 1024,
+  "timeLimit": 2000,
+  "tests": [
+    {
+      "input": "programming\n",
+      "output": "pirnogma\n"
+    },
+    {
+      "input": "mississippi\n",
+      "output": "pism\n"
+    },
+    {
+      "input": "atcoderbeginnercontest\n",
+      "output": "oainbdcsetgr\n"
+    }
+  ],
+  "testType": "single",
+  "input": {
+    "type": "stdin"
+  },
+  "output": {
+    "type": "stdout"
+  },
+  "languages": {
+    "java": {
+      "mainClass": "Main",
+      "taskClass": "BAbstract"
+    }
+  },
+  "batch": {
+    "id": "6036283f-6ea3-4fb6-b5f1-15b6705526ca",
+    "size": 1
+  }
+}

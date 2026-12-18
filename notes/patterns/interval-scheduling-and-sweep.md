@@ -55,16 +55,19 @@ Links are generated from catalog associations; classifications do not establish 
 
 | Implementation | Category | Classification |
 | --- | --- | --- |
+| [Air Conditioned Minions (cpp)](../../solutions/greedy/Air_Conditioned_Minions.cpp) | greedy | reviewed |
 | [B Vaccination (cpp)](../../solutions/greedy/B_Vaccination.cpp) | greedy | reviewed |
 | [B. foodbreak (cpp)](../../solutions/intervals/B_foodbreak.cpp) | intervals | reviewed |
 | [C - Chokutter Addiction (cpp)](../../solutions/simulation/C_Chokutter_Addiction.cpp) | simulation | reviewed |
 | [C Woodcutters (cpp)](../../solutions/greedy/C_Woodcutters.cpp) | greedy | reviewed |
+| [Classrooms (cpp)](../../solutions/greedy/Classrooms.cpp) | greedy | reviewed |
 | [Closest Pair (cpp)](../../solutions/geometry/Closest_Pair.cpp) | geometry | reviewed |
 | [Closest Pair Uniform (cpp)](../../solutions/geometry/Closest_Pair_Uniform.cpp) | geometry | reviewed |
 | [coverdrive (python)](../../solutions/geometry/coverdrive.py) | geometry | reviewed |
 | [coverdrive2 (python)](../../solutions/geometry/coverdrive2.py) | geometry | reviewed |
 | [cses moviefestival2 (cpp)](../../solutions/greedy/cses-moviefestival2.cpp) | greedy | reviewed |
 | [cses roomallocation (cpp)](../../solutions/greedy/cses-roomallocation.cpp) | greedy | reviewed |
+| [D - Islands War (cpp)](../../solutions/intervals/D_-_Islands_War.cpp) | intervals | reviewed |
 | [D Counting Points (cpp)](../../solutions/intervals/D_Counting_Points.cpp) | intervals | reviewed |
 | [Disastrous Downtime (cpp)](../../solutions/intervals/Disastrous_Downtime.cpp) | intervals | reviewed |
 | [E Burns Road (cpp)](../../solutions/sorting-and-searching/E_Burns_Road.cpp) | sorting-and-searching | reviewed |

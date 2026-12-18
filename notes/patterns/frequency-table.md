@@ -69,6 +69,7 @@ Links are generated from catalog associations; classifications do not establish 
 | [AA - Satyam and Counting (cpp)](../../solutions/math/combinatorics/AA_Satyam_and_Counting.cpp) | math/combinatorics | reviewed |
 | [at removeminedges (cpp)](../../solutions/arrays-and-counting/at-removeminedges.cpp) | arrays-and-counting | reviewed |
 | [atcoder pigeonhole query (cpp)](../../solutions/arrays-and-counting/atcoder-pigeonhole-query.cpp) | arrays-and-counting | reviewed |
+| [B - Abstract (cpp)](../../solutions/strings/B_-_Abstract.cpp) | strings | reviewed |
 | [B - Perfect (cpp)](../../solutions/arrays-and-counting/B_Perfect.cpp) | arrays-and-counting | reviewed |
 | [B A and B and Compilation Errors (cpp)](../../solutions/data-structures/ordered-sets/B_A_and_B_and_Compilation_Errors.cpp) | data-structures/ordered-sets | reviewed |
 | [B Amr and The Large Array (cpp)](../../solutions/arrays-and-counting/B_Amr_and_The_Large_Array.cpp) | arrays-and-counting | reviewed |

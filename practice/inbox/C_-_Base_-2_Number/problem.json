@@ -1,0 +1,39 @@
+{
+  "name": "C - Base -2 Number",
+  "group": "AtCoder - AtCoder Beginner Contest 105",
+  "url": "https://atcoder.jp/contests/abc105/tasks/abc105_c",
+  "interactive": false,
+  "memoryLimit": 1024,
+  "timeLimit": 2000,
+  "tests": [
+    {
+      "input": "-9\n",
+      "output": "1011\n"
+    },
+    {
+      "input": "123456789\n",
+      "output": "11000101011001101110100010101\n"
+    },
+    {
+      "input": "0\n",
+      "output": "0\n"
+    }
+  ],
+  "testType": "single",
+  "input": {
+    "type": "stdin"
+  },
+  "output": {
+    "type": "stdout"
+  },
+  "languages": {
+    "java": {
+      "mainClass": "Main",
+      "taskClass": "CBase2Number"
+    }
+  },
+  "batch": {
+    "id": "d613b8f3-3acc-4370-8c40-eee99a21997d",
+    "size": 1
+  }
+}

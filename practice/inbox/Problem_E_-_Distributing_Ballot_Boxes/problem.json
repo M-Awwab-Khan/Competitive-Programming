@@ -1,0 +1,31 @@
+{
+  "name": "Problem E - Distributing Ballot Boxes",
+  "group": "Kattis",
+  "url": "https://open.kattis.com/contests/uhepis/problems/ballotboxes",
+  "interactive": false,
+  "memoryLimit": 1024,
+  "timeLimit": 3000,
+  "tests": [
+    {
+      "input": "2 7\n200000\n500000\n\n4 6\n120\n2680\n3400\n200\n\n-1 -1\n",
+      "output": "100000\n1700\n"
+    }
+  ],
+  "testType": "single",
+  "input": {
+    "type": "stdin"
+  },
+  "output": {
+    "type": "stdout"
+  },
+  "languages": {
+    "java": {
+      "mainClass": "Main",
+      "taskClass": "ProblemEDistributingBallotBoxes"
+    }
+  },
+  "batch": {
+    "id": "89191678-da42-4cdb-92e7-ad63aef254aa",
+    "size": 1
+  }
+}

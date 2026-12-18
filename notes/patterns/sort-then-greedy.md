@@ -63,6 +63,7 @@ Links are generated from catalog associations; classifications do not establish 
 | [A. Knapsack (cpp)](../../solutions/greedy/A_Knapsack.cpp) | greedy | reviewed |
 | [A. Red Bus (cpp)](../../solutions/sorting-and-searching/A_Red_Bus.cpp) | sorting-and-searching | reviewed |
 | [A. Strange Birthday Party (cpp)](../../solutions/greedy/A_Strange_Birthday_Party.cpp) | greedy | reviewed |
+| [Air Conditioned Minions (cpp)](../../solutions/greedy/Air_Conditioned_Minions.cpp) | greedy | reviewed |
 | [apartments (python)](../../solutions/greedy/apartments.py) | greedy | reviewed |
 | [Apartments (cpp)](../../solutions/two-pointers-and-sliding-window/Apartments.cpp) | two-pointers-and-sliding-window | reviewed |
 | [array coloring (python)](../../solutions/greedy/array_coloring.py) | greedy | reviewed |
@@ -106,11 +107,13 @@ Links are generated from catalog associations; classifications do not establish 
 | [Ferris Wheel (cpp)](../../solutions/greedy/Ferris_Wheel.cpp) | greedy | reviewed |
 | [ferris wheel (cpp)](../../solutions/greedy/ferris_wheel_v1.cpp) | greedy | reviewed |
 | [friends and the restaurant (python)](../../solutions/greedy/friends_and_the_restaurant.py) | greedy | reviewed |
+| [Frosh Week (cpp)](../../solutions/greedy/Frosh_Week.cpp) | greedy | reviewed |
 | [G. Matching (cpp)](../../solutions/greedy/G_Matching.cpp) | greedy | reviewed |
 | [G2. Subsequence Addition (Hard Version) (cpp)](../../solutions/greedy/G_2_Subsequence_Addition_Hard_Version.cpp) | greedy | reviewed |
 | [H. Permutator (cpp)](../../solutions/greedy/H_Permutator.cpp) | greedy | reviewed |
 | [High Card Wins (cpp)](../../solutions/greedy/High_Card_Wins.cpp) | greedy | reviewed |
 | [I Chores (cpp)](../../solutions/greedy/I_Chores.cpp) | greedy | reviewed |
+| [ICPC Team Selection (cpp)](../../solutions/sorting-and-searching/ICPC_Team_Selection.cpp) | sorting-and-searching | reviewed |
 | [kayaking (python)](../../solutions/brute-force-and-backtracking/kayaking.py) | brute-force-and-backtracking | reviewed |
 | [Largest Number (cpp)](../../solutions/greedy/Largest_Number.cpp) | greedy | reviewed |
 | [Linear Functions (cpp)](../../solutions/greedy/Linear_Functions.cpp) | greedy | reviewed |
@@ -126,6 +129,7 @@ Links are generated from catalog associations; classifications do not establish 
 | [Paired Up (cpp)](../../solutions/two-pointers-and-sliding-window/Paired_Up.cpp) | two-pointers-and-sliding-window | reviewed |
 | [sellstocks (python)](../../solutions/greedy/sellstocks.py) | greedy | reviewed |
 | [songs compression (python)](../../solutions/greedy/songs_compression.py) | greedy | reviewed |
+| [Square Peg in a Round Hole (cpp)](../../solutions/sorting-and-searching/Square_Peg_in_a_Round_Hole.cpp) | sorting-and-searching | reviewed |
 | [Station Balance (cpp)](../../solutions/greedy/Station_Balance.cpp) | greedy | reviewed |
 | [Tasks and Deadlines (cpp)](../../solutions/greedy/Tasks_and_Deadlines.cpp) | greedy | reviewed |
 | [The Dragon of Loowater (cpp)](../../solutions/greedy/The_Dragon_of_Loowater.cpp) | greedy | reviewed |

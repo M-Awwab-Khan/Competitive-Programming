@@ -1,0 +1,39 @@
+{
+  "name": "A - Rated for Me",
+  "group": "AtCoder - AtCoder Beginner Contest 104",
+  "url": "https://atcoder.jp/contests/abc104/tasks/abc104_a",
+  "interactive": false,
+  "memoryLimit": 1024,
+  "timeLimit": 2000,
+  "tests": [
+    {
+      "input": "1199\n",
+      "output": "ABC\n"
+    },
+    {
+      "input": "1200\n",
+      "output": "ARC\n"
+    },
+    {
+      "input": "4208\n",
+      "output": "AGC\n"
+    }
+  ],
+  "testType": "single",
+  "input": {
+    "type": "stdin"
+  },
+  "output": {
+    "type": "stdout"
+  },
+  "languages": {
+    "java": {
+      "mainClass": "Main",
+      "taskClass": "ARatedForMe"
+    }
+  },
+  "batch": {
+    "id": "27c2a27a-c8d4-4f41-9ac6-eb8849b14f51",
+    "size": 1
+  }
+}

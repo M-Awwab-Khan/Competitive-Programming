@@ -1,0 +1,43 @@
+{
+  "name": "A - AB",
+  "group": "AtCoder - AtCoder Beginner Contest 488",
+  "url": "https://atcoder.jp/contests/abc488/tasks/abc488_a",
+  "interactive": false,
+  "memoryLimit": 1024,
+  "timeLimit": 2000,
+  "tests": [
+    {
+      "input": "AO\nBB\nAB\n",
+      "output": "Yes\n"
+    },
+    {
+      "input": "FO\nLD\nOO\n",
+      "output": "No\n"
+    },
+    {
+      "input": "XY\nAB\nYA\n",
+      "output": "Yes\n"
+    },
+    {
+      "input": "AB\nCD\nCA\n",
+      "output": "No\n"
+    }
+  ],
+  "testType": "single",
+  "input": {
+    "type": "stdin"
+  },
+  "output": {
+    "type": "stdout"
+  },
+  "languages": {
+    "java": {
+      "mainClass": "Main",
+      "taskClass": "AAB"
+    }
+  },
+  "batch": {
+    "id": "7710fe50-7ba1-49f0-811d-6cd884184f4f",
+    "size": 1
+  }
+}

@@ -26,6 +26,7 @@ int digitSum(long long x) { int s = 0; while (x > 0) { s += x % 10; x /= 10; } r
 | Count digit changes from `l` to `r` | sum over powers of ten `p` of `r/p - l/p` | `L_Interesting_Function.cpp` |
 | Digit DP shortcut | `dp[i] = 1 + min dp[i - d]` over digits `d` of `i` | `cses-removingdigits.cpp` |
 | Counting numbers made of fixed digits | `2^len` numbers per length for digits `{4, 7}` | `C_Lucky_Numbers.cpp` |
+| Negative-base conversion | emit `n mod 2` and replace `n` by the quotient of division by `-2` (ceiling quotient for negatives) | `C_-_Base_-2_Number.cpp` |
 
 Per-digit loops cost `O(log10 V)` per number. String processing is `O(L)`; candidate enumeration such as "decrement digit `i`, fill with 9s" is `O(L^2)` unless the digit sum is updated incrementally.
 
@@ -64,6 +65,7 @@ Links are generated from catalog associations; classifications do not establish 
 | [B Unnatural Conditions (cpp)](../../solutions/constructive/B_Unnatural_Conditions.cpp) | constructive | reviewed |
 | [B. Expensive Number (cpp)](../../solutions/greedy/B_Expensive_Number.cpp) | greedy | reviewed |
 | [binary (cpp)](../../solutions/bit-manipulation/binary.cpp) | bit-manipulation | reviewed |
+| [C - Base -2 Number (cpp)](../../solutions/math/arithmetic/C_-_Base_-2_Number.cpp) | math/arithmetic | reviewed |
 | [C. K-th root (cpp)](../../solutions/math/arithmetic/C_K_th_root.cpp) | math/arithmetic | reviewed |
 | [C. Uninteresting Number (cpp)](../../solutions/math/arithmetic/C_Uninteresting_Number.cpp) | math/arithmetic | reviewed |
 | [cf vladsumofdigits (cpp)](../../solutions/prefix-sums/cf-vladsumofdigits.cpp) | prefix-sums | reviewed |

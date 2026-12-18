@@ -72,6 +72,7 @@ Links are generated from catalog associations; classifications do not establish 
 | [C Rearrange (cpp)](../../solutions/greedy/C_Rearrange.cpp) | greedy | reviewed |
 | [C. Dora and Search (cpp)](../../solutions/two-pointers-and-sliding-window/C_Dora_and_Search.cpp) | two-pointers-and-sliding-window | reviewed |
 | [Ciel and Duel (cpp)](../../solutions/greedy/Ciel_and_Duel.cpp) | greedy | reviewed |
+| [Classrooms (cpp)](../../solutions/greedy/Classrooms.cpp) | greedy | reviewed |
 | [Closest Pair (cpp)](../../solutions/geometry/Closest_Pair.cpp) | geometry | reviewed |
 | [Closest Pair Uniform (cpp)](../../solutions/geometry/Closest_Pair_Uniform.cpp) | geometry | reviewed |
 | [concert tickets (cpp)](../../solutions/data-structures/ordered-sets/concert_tickets.cpp) | data-structures/ordered-sets | reviewed |
@@ -82,6 +83,7 @@ Links are generated from catalog associations; classifications do not establish 
 | [cses trafficlights (cpp)](../../solutions/data-structures/ordered-sets/cses-trafficlights.cpp) | data-structures/ordered-sets | reviewed |
 | [D Matryoshkas (cpp)](../../solutions/greedy/D_Matryoshkas.cpp) | greedy | reviewed |
 | [D. Distinct Characters Queries (cpp)](../../solutions/data-structures/ordered-sets/D_Distinct_Characters_Queries.cpp) | data-structures/ordered-sets | reviewed |
+| [E - High Average Segments (cpp)](../../solutions/binary-search/E_-_High_Average_Segments.cpp) | binary-search | reviewed |
 | [E - Sparse Range (cpp)](../../solutions/two-pointers-and-sliding-window/E_Sparse_Range.cpp) | two-pointers-and-sliding-window | reviewed |
 | [G - Souvenirs (cpp)](../../solutions/greedy/G_Souvenirs.cpp) | greedy | reviewed |
 | [High Card Wins (cpp)](../../solutions/greedy/High_Card_Wins.cpp) | greedy | reviewed |

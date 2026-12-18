@@ -1,0 +1,39 @@
+{
+  "name": "C - Skip",
+  "group": "AtCoder - AtCoder Beginner Contest 109",
+  "url": "https://atcoder.jp/contests/abc109/tasks/abc109_c",
+  "interactive": false,
+  "memoryLimit": 1024,
+  "timeLimit": 2000,
+  "tests": [
+    {
+      "input": "3 3\n1 7 11\n",
+      "output": "2\n"
+    },
+    {
+      "input": "3 81\n33 105 57\n",
+      "output": "24\n"
+    },
+    {
+      "input": "1 1\n1000000000\n",
+      "output": "999999999\n"
+    }
+  ],
+  "testType": "single",
+  "input": {
+    "type": "stdin"
+  },
+  "output": {
+    "type": "stdout"
+  },
+  "languages": {
+    "java": {
+      "mainClass": "Main",
+      "taskClass": "CSkip"
+    }
+  },
+  "batch": {
+    "id": "86e5b21e-4e5d-4e69-9d91-d745fffcfcfc",
+    "size": 1
+  }
+}

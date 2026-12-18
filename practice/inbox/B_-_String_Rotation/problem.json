@@ -1,0 +1,39 @@
+{
+  "name": "B - String Rotation",
+  "group": "AtCoder - AtCoder Beginner Contest 103",
+  "url": "https://atcoder.jp/contests/abc103/tasks/abc103_b",
+  "interactive": false,
+  "memoryLimit": 1024,
+  "timeLimit": 2000,
+  "tests": [
+    {
+      "input": "kyoto\ntokyo\n",
+      "output": "Yes\n"
+    },
+    {
+      "input": "abc\narc\n",
+      "output": "No\n"
+    },
+    {
+      "input": "aaaaaaaaaaaaaaab\naaaaaaaaaaaaaaab\n",
+      "output": "Yes\n"
+    }
+  ],
+  "testType": "single",
+  "input": {
+    "type": "stdin"
+  },
+  "output": {
+    "type": "stdout"
+  },
+  "languages": {
+    "java": {
+      "mainClass": "Main",
+      "taskClass": "BStringRotation"
+    }
+  },
+  "batch": {
+    "id": "df958d7e-ade0-4b7a-b711-fe956709cf1d",
+    "size": 1
+  }
+}

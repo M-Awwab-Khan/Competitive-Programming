@@ -1,0 +1,39 @@
+{
+  "name": "Frosh Week",
+  "group": "Kattis",
+  "url": "https://open.kattis.com/problems/froshweek2",
+  "interactive": false,
+  "memoryLimit": 1024,
+  "timeLimit": 3000,
+  "tests": [
+    {
+      "input": "5 4\n150000 100000 160000 100000 180000\n190000 170000 140000 160000\n",
+      "output": "4\n"
+    },
+    {
+      "input": "4 4\n180000 185000 199999 100000\n199999 180000 170000 120000\n",
+      "output": "3\n"
+    },
+    {
+      "input": "3 3\n199999 180000 170001\n199999 170000 180000\n",
+      "output": "2\n"
+    }
+  ],
+  "testType": "single",
+  "input": {
+    "type": "stdin"
+  },
+  "output": {
+    "type": "stdout"
+  },
+  "languages": {
+    "java": {
+      "mainClass": "Main",
+      "taskClass": "FroshWeek"
+    }
+  },
+  "batch": {
+    "id": "579af123-1d71-4958-a33b-7694f7f0c739",
+    "size": 1
+  }
+}

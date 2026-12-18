@@ -72,6 +72,7 @@ Links are generated from catalog associations; classifications do not establish 
 | [D1. Magic Powder - 1 (cpp)](../../solutions/binary-search/D_1_Magic_Powder_1.cpp) | binary-search | reviewed |
 | [D2. Magic Powder - 2 (cpp)](../../solutions/binary-search/D_2_Magic_Powder_2.cpp) | binary-search | reviewed |
 | [E - Cut in Half (cpp)](../../solutions/binary-search/E_Cut_in_Half.cpp) | binary-search | reviewed |
+| [E - High Average Segments (cpp)](../../solutions/binary-search/E_-_High_Average_Segments.cpp) | binary-search | reviewed |
 | [E - Robin Hood in Town (cpp)](../../solutions/binary-search/E_Robin_Hood_in_Town.cpp) | binary-search | reviewed |
 | [E Feed the Beast (cpp)](../../solutions/binary-search/E_Feed_the_Beast.cpp) | binary-search | reviewed |
 | [E. Building an Aquarium (cpp)](../../solutions/binary-search/E_Building_an_Aquarium.cpp) | binary-search | reviewed |

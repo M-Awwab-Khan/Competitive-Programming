@@ -1,0 +1,39 @@
+{
+  "name": "A - Task Scheduling Problem",
+  "group": "AtCoder - AtCoder Beginner Contest 103",
+  "url": "https://atcoder.jp/contests/abc103/tasks/abc103_a",
+  "interactive": false,
+  "memoryLimit": 1024,
+  "timeLimit": 2000,
+  "tests": [
+    {
+      "input": "1 6 3\n",
+      "output": "5\n"
+    },
+    {
+      "input": "11 5 5\n",
+      "output": "6\n"
+    },
+    {
+      "input": "100 100 100\n",
+      "output": "0\n"
+    }
+  ],
+  "testType": "single",
+  "input": {
+    "type": "stdin"
+  },
+  "output": {
+    "type": "stdout"
+  },
+  "languages": {
+    "java": {
+      "mainClass": "Main",
+      "taskClass": "ATaskSchedulingProblem"
+    }
+  },
+  "batch": {
+    "id": "415e5d81-af36-4354-84fa-6d8169affc68",
+    "size": 1
+  }
+}

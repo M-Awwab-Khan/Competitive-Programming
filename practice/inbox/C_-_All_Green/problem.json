@@ -1,0 +1,43 @@
+{
+  "name": "C - All Green",
+  "group": "AtCoder - AtCoder Beginner Contest 104",
+  "url": "https://atcoder.jp/contests/abc104/tasks/abc104_c",
+  "interactive": false,
+  "memoryLimit": 1024,
+  "timeLimit": 2000,
+  "tests": [
+    {
+      "input": "2 700\n3 500\n5 800\n",
+      "output": "3\n"
+    },
+    {
+      "input": "2 2000\n3 500\n5 800\n",
+      "output": "7\n"
+    },
+    {
+      "input": "2 400\n3 500\n5 800\n",
+      "output": "2\n"
+    },
+    {
+      "input": "5 25000\n20 1000\n40 1000\n50 1000\n30 1000\n1 1000\n",
+      "output": "66\n"
+    }
+  ],
+  "testType": "single",
+  "input": {
+    "type": "stdin"
+  },
+  "output": {
+    "type": "stdout"
+  },
+  "languages": {
+    "java": {
+      "mainClass": "Main",
+      "taskClass": "CAllGreen"
+    }
+  },
+  "batch": {
+    "id": "a275ab8f-abca-4262-8150-c1b9d1398988",
+    "size": 1
+  }
+}

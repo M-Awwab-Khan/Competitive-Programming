@@ -1,0 +1,35 @@
+{
+  "name": "Air Conditioned Minions",
+  "group": "Kattis",
+  "url": "https://open.kattis.com/problems/airconditioned",
+  "interactive": false,
+  "memoryLimit": 1024,
+  "timeLimit": 1000,
+  "tests": [
+    {
+      "input": "3\n1 2\n2 4\n5 6\n",
+      "output": "2\n"
+    },
+    {
+      "input": "5\n1 2\n3 5\n4 6\n7 9\n8 10\n",
+      "output": "3\n"
+    }
+  ],
+  "testType": "single",
+  "input": {
+    "type": "stdin"
+  },
+  "output": {
+    "type": "stdout"
+  },
+  "languages": {
+    "java": {
+      "mainClass": "Main",
+      "taskClass": "AirConditionedMinions"
+    }
+  },
+  "batch": {
+    "id": "37ab8124-d051-4e38-8355-38af5c05c984",
+    "size": 1
+  }
+}

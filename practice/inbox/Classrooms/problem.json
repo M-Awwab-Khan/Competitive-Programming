@@ -1,0 +1,31 @@
+{
+  "name": "Classrooms",
+  "group": "Kattis",
+  "url": "https://open.kattis.com/problems/classrooms",
+  "interactive": false,
+  "memoryLimit": 1024,
+  "timeLimit": 3000,
+  "tests": [
+    {
+      "input": "4 2\n1 4\n2 9\n4 7\n5 8\n",
+      "output": "3\n"
+    }
+  ],
+  "testType": "single",
+  "input": {
+    "type": "stdin"
+  },
+  "output": {
+    "type": "stdout"
+  },
+  "languages": {
+    "java": {
+      "mainClass": "Main",
+      "taskClass": "Classrooms"
+    }
+  },
+  "batch": {
+    "id": "040df7c7-efb5-4759-ab7e-591fd154aa3b",
+    "size": 1
+  }
+}

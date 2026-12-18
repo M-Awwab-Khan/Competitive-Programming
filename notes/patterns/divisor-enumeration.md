@@ -63,6 +63,7 @@ Links are generated from catalog associations; classifications do not establish 
 
 | Implementation | Category | Classification |
 | --- | --- | --- |
+| [B - 105 (cpp)](../../solutions/math/number-theory/B_-_105.cpp) | math/number-theory | reviewed |
 | [B Easy Number Challenge (cpp)](../../solutions/math/number-theory/B_Easy_Number_Challenge.cpp) | math/number-theory | reviewed |
 | [B Pleasant Pairs (cpp)](../../solutions/brute-force-and-backtracking/B_Pleasant_Pairs.cpp) | brute-force-and-backtracking | reviewed |
 | [C - AtCoder Riko (cpp)](../../solutions/math/number-theory/C_AtCoder_Riko.cpp) | math/number-theory | reviewed |
@@ -71,6 +72,7 @@ Links are generated from catalog associations; classifications do not establish 
 | [cf wewerebothchildren (cpp)](../../solutions/math/number-theory/cf-wewerebothchildren.cpp) | math/number-theory | reviewed |
 | [cses commondivisors (cpp)](../../solutions/math/number-theory/cses-commondivisors.cpp) | math/number-theory | reviewed |
 | [cses countdivisors (cpp)](../../solutions/math/number-theory/cses-countdivisors.cpp) | math/number-theory | reviewed |
+| [D - Partition (cpp)](../../solutions/math/number-theory/D_-_Partition.cpp) | math/number-theory | reviewed |
 | [F Divisors Count (cpp)](../../solutions/math/number-theory/F_Divisors_Count.cpp) | math/number-theory | reviewed |
 | [F Frosted Highway Hard (cpp)](../../solutions/math/number-theory/F_Frosted_Highway_Hard.cpp) | math/number-theory | reviewed |
 | [J. Zaghloul and the spies (cpp)](../../solutions/prefix-sums/J_Zaghloul_and_the_spies.cpp) | prefix-sums | reviewed |

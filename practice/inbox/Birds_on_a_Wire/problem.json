@@ -1,0 +1,35 @@
+{
+  "name": "Birds on a Wire",
+  "group": "Kattis",
+  "url": "https://open.kattis.com/problems/birds",
+  "interactive": false,
+  "memoryLimit": 1024,
+  "timeLimit": 1000,
+  "tests": [
+    {
+      "input": "22 2 2\n11\n9\n",
+      "output": "3\n"
+    },
+    {
+      "input": "47 5 0\n",
+      "output": "8\n"
+    }
+  ],
+  "testType": "single",
+  "input": {
+    "type": "stdin"
+  },
+  "output": {
+    "type": "stdout"
+  },
+  "languages": {
+    "java": {
+      "mainClass": "Main",
+      "taskClass": "BirdsOnAWire"
+    }
+  },
+  "batch": {
+    "id": "366ebd0c-568a-404c-8e72-a39b39ad54fc",
+    "size": 1
+  }
+}

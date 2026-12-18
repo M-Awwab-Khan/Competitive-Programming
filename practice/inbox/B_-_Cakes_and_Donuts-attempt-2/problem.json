@@ -1,0 +1,39 @@
+{
+  "name": "B - Cakes and Donuts",
+  "group": "AtCoder - AtCoder Beginner Contest 105",
+  "url": "https://atcoder.jp/contests/abc105/tasks/abc105_b",
+  "interactive": false,
+  "memoryLimit": 1024,
+  "timeLimit": 2000,
+  "tests": [
+    {
+      "input": "11\n",
+      "output": "Yes\n"
+    },
+    {
+      "input": "40\n",
+      "output": "Yes\n"
+    },
+    {
+      "input": "3\n",
+      "output": "No\n"
+    }
+  ],
+  "testType": "single",
+  "input": {
+    "type": "stdin"
+  },
+  "output": {
+    "type": "stdout"
+  },
+  "languages": {
+    "java": {
+      "mainClass": "Main",
+      "taskClass": "BCakesAndDonuts"
+    }
+  },
+  "batch": {
+    "id": "0eba936c-2e3a-49dd-8982-2e963d966e0c",
+    "size": 1
+  }
+}

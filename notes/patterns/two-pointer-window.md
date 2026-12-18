@@ -35,6 +35,8 @@ For a grow-safe condition, shrink *while the window is still good*, recording th
 
 The same pointer motion also merges sorted arrays: for each query in sorted order, advance a pointer in the other sorted array while its value is smaller. With several sorted lists, repeatedly advance the pointer holding the current minimum to minimise `max - min` over one element from each list.
 
+Fixed-length windows are the special case `l = r - k + 1`: add `a[r]` and remove `a[r - k]` once `r >= k`, then evaluate each of the `n - k + 1` windows. This handles "best window of exactly length k" and "minimum zeros in a window of length c" even when there is no shrink condition.
+
 Pairwise counts of a quadratic quantity, such as `"ab"` subsequences in a window, can still be maintained: adding `b` contributes the current number of `a`s; removing a leading `a` removes the current number of `b`s.
 
 A cyclic array can be handled by doubling it and limiting answers to length at most `n`; reduce large targets first by whole cycles.
@@ -73,7 +75,9 @@ Links are generated from catalog associations; classifications do not establish 
 | [balanced team (python)](../../solutions/two-pointers-and-sliding-window/balanced_team.py) | two-pointers-and-sliding-window | reviewed |
 | [Black and White Stripe (cpp)](../../solutions/two-pointers-and-sliding-window/Black_and_White_Stripe.cpp) | two-pointers-and-sliding-window | reviewed |
 | [black and white stripe (python)](../../solutions/two-pointers-and-sliding-window/black_and_white_stripe.py) | two-pointers-and-sliding-window | reviewed |
+| [C - Candles (cpp)](../../solutions/two-pointers-and-sliding-window/C_-_Candles.cpp) | two-pointers-and-sliding-window | reviewed |
 | [C - Mex Min (cpp)](../../solutions/two-pointers-and-sliding-window/C_Mex_Min.cpp) | two-pointers-and-sliding-window | reviewed |
+| [C - Swap to Gather 2 (cpp)](../../solutions/two-pointers-and-sliding-window/C_-_Swap_to_Gather_2.cpp) | two-pointers-and-sliding-window | reviewed |
 | [C Ancient History Easy (cpp)](../../solutions/two-pointers-and-sliding-window/C_Ancient_History_Easy.cpp) | two-pointers-and-sliding-window | reviewed |
 | [C Grandma Capa Knits A Scarf (cpp)](../../solutions/two-pointers-and-sliding-window/C_Grandma_Capa_Knits_A_Scarf.cpp) | two-pointers-and-sliding-window | reviewed |
 | [C They Are Everywhere (cpp)](../../solutions/two-pointers-and-sliding-window/C_They_Are_Everywhere.cpp) | two-pointers-and-sliding-window | reviewed |

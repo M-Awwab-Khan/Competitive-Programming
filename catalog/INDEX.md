@@ -1,6 +1,6 @@
 # Problem index
 
-1257 source files across 37 primary categories.
+1293 source files across 37 primary categories.
 
 Categories describe local implementations. Suggested labels are inferred; reviewed labels are explicit decisions. Neither implies judge acceptance.
 
@@ -9,10 +9,10 @@ Categories describe local implementations. Suggested labels are inferred; review
 | Category | Files | Description |
 | --- | ---: | --- |
 | [arrays-and-counting](#arrays-and-counting) | 92 | Arrays, frequency counting, sets, and direct scans |
-| [binary-search](#binary-search) | 82 | Binary search on sorted data or a monotone answer |
+| [binary-search](#binary-search) | 83 | Binary search on sorted data or a monotone answer |
 | [bit-manipulation](#bit-manipulation) | 29 | Bitwise operations, XOR identities, and bit counting |
-| [brute-force-and-backtracking](#brute-force-and-backtracking) | 59 | Enumeration, subset search, and backtracking |
-| [constructive](#constructive) | 56 | Constructing a valid array, permutation, or arrangement |
+| [brute-force-and-backtracking](#brute-force-and-backtracking) | 61 | Enumeration, subset search, and backtracking |
+| [constructive](#constructive) | 57 | Constructing a valid array, permutation, or arrangement |
 | [data-structures/disjoint-set](#data-structuresdisjoint-set) | 14 | Disjoint set union and component merging |
 | [data-structures/heaps](#data-structuresheaps) | 1 | Priority queues and heap based selection |
 | [data-structures/ordered-sets](#data-structuresordered-sets) | 13 | Ordered sets, multisets, and order statistics |
@@ -23,28 +23,28 @@ Categories describe local implementations. Suggested labels are inferred; review
 | [dynamic-programming/intervals](#dynamic-programmingintervals) | 3 | Dynamic programming over intervals |
 | [dynamic-programming/kadane](#dynamic-programmingkadane) | 8 | Maximum subarray sums and Kadane style recurrences |
 | [dynamic-programming/knapsack](#dynamic-programmingknapsack) | 19 | Subset sum, coin change, and knapsack states |
-| [dynamic-programming/sequences](#dynamic-programmingsequences) | 9 | Subsequence and string dynamic programming |
+| [dynamic-programming/sequences](#dynamic-programmingsequences) | 10 | Subsequence and string dynamic programming |
 | [games](#games) | 9 | Winning states, parity games, and strategy |
 | [geometry](#geometry) | 35 | Coordinates, distances, intersections, and areas |
 | [graphs/shortest-paths](#graphsshortest-paths) | 4 | Shortest path and breadth first distance problems |
 | [graphs/spanning-trees](#graphsspanning-trees) | 6 | Minimum or maximum spanning trees |
 | [graphs/topological-sort](#graphstopological-sort) | 2 | Dependency ordering and DAG algorithms |
 | [graphs/traversal](#graphstraversal) | 15 | Graph search, components, grids, and reachability |
-| [greedy](#greedy) | 159 | Local choices, scheduling, and exchange arguments |
-| [intervals](#intervals) | 10 | Interval overlap, coverage, and endpoint constraints |
-| [math/arithmetic](#matharithmetic) | 122 | Formulas, parity, digit arithmetic, and algebra |
-| [math/combinatorics](#mathcombinatorics) | 22 | Combinatorial counting, factorials, and binomial coefficients |
-| [math/number-theory](#mathnumber-theory) | 71 | GCD, primes, factorization, divisibility, and modular arithmetic |
+| [greedy](#greedy) | 163 | Local choices, scheduling, and exchange arguments |
+| [intervals](#intervals) | 11 | Interval overlap, coverage, and endpoint constraints |
+| [math/arithmetic](#matharithmetic) | 131 | Formulas, parity, digit arithmetic, and algebra |
+| [math/combinatorics](#mathcombinatorics) | 23 | Combinatorial counting, factorials, and binomial coefficients |
+| [math/number-theory](#mathnumber-theory) | 75 | GCD, primes, factorization, divisibility, and modular arithmetic |
 | [meet-in-the-middle](#meet-in-the-middle) | 5 | Enumerate two halves and combine their results |
 | [needs-review](#needs-review) | 12 | Insufficient evidence for a specific pattern |
-| [prefix-sums](#prefix-sums) | 65 | Prefix/suffix aggregates, differences, and prefix sum hashing |
+| [prefix-sums](#prefix-sums) | 67 | Prefix/suffix aggregates, differences, and prefix sum hashing |
 | [recursion-and-divide-and-conquer](#recursion-and-divide-and-conquer) | 5 | Recursive decomposition and divide and conquer |
 | [simulation](#simulation) | 84 | Direct simulation of rules, grids, and processes |
-| [sorting-and-searching](#sorting-and-searching) | 62 | Sorting, rank queries, and sorted order reasoning |
-| [strings](#strings) | 58 | String matching, parsing, and character transformations |
+| [sorting-and-searching](#sorting-and-searching) | 64 | Sorting, rank queries, and sorted order reasoning |
+| [strings](#strings) | 64 | String matching, parsing, and character transformations |
 | [ternary-search](#ternary-search) | 4 | Searching a unimodal function |
 | [trees](#trees) | 9 | Tree traversal, subtree queries, and tree properties |
-| [two-pointers-and-sliding-window](#two-pointers-and-sliding-window) | 60 | Moving boundaries, fixed/variable windows, and merging |
+| [two-pointers-and-sliding-window](#two-pointers-and-sliding-window) | 62 | Moving boundaries, fixed/variable windows, and merging |
 
 ## arrays-and-counting
 
@@ -177,6 +177,7 @@ Categories describe local implementations. Suggested labels are inferred; review
 | [D1. Magic Powder - 1 — D_1_Magic_Powder_1.cpp](../solutions/binary-search/D_1_Magic_Powder_1.cpp) | cpp | codeforces / 670D1 | binary-search, greedy | reviewed | [Binary search on the answer](../notes/patterns/binary-search-on-answer.md) |
 | [D2. Magic Powder - 2 — D_2_Magic_Powder_2.cpp](../solutions/binary-search/D_2_Magic_Powder_2.cpp) | cpp | codeforces / 670D2 | binary-search, greedy | reviewed | [Binary search on the answer](../notes/patterns/binary-search-on-answer.md) |
 | [E - Cut in Half — E_Cut_in_Half.cpp](../solutions/binary-search/E_Cut_in_Half.cpp) | cpp | atcoder / abc424_e | binary-search, greedy | reviewed | [Binary search on the answer](../notes/patterns/binary-search-on-answer.md) |
+| [E - High Average Segments — E_-_High_Average_Segments.cpp](../solutions/binary-search/E_-_High_Average_Segments.cpp) | cpp | unknown | binary-search, data-structures/ordered-sets, prefix-sums | reviewed | [Binary search on the answer](../notes/patterns/binary-search-on-answer.md), [Ordered-set queries](../notes/patterns/ordered-set-queries.md) |
 | [E - Robin Hood in Town — E_Robin_Hood_in_Town.cpp](../solutions/binary-search/E_Robin_Hood_in_Town.cpp) | cpp | vjudge / contest-688768-E | binary-search, sorting-and-searching | reviewed | [Binary search on the answer](../notes/patterns/binary-search-on-answer.md), [Sorted lookup with binary search](../notes/patterns/sorted-lookup.md) |
 | [E Feed the Beast — E_Feed_the_Beast.cpp](../solutions/binary-search/E_Feed_the_Beast.cpp) | cpp | unknown | binary-search | reviewed | [Binary search on the answer](../notes/patterns/binary-search-on-answer.md) |
 | [E. Building an Aquarium — E_Building_an_Aquarium.cpp](../solutions/binary-search/E_Building_an_Aquarium.cpp) | cpp | codeforces / 1873E | binary-search, greedy | reviewed | [Binary search on the answer](../notes/patterns/binary-search-on-answer.md) |
@@ -286,9 +287,11 @@ Categories describe local implementations. Suggested labels are inferred; review
 | [B. Fibonaccharsis — B_Fibonaccharsis.cpp](../solutions/brute-force-and-backtracking/B_Fibonaccharsis.cpp) | cpp | codeforces / 1853B | brute-force-and-backtracking | reviewed |  |
 | [B. Lucky Numbers (easy) — B_Lucky_Numbers_easy.cpp](../solutions/brute-force-and-backtracking/B_Lucky_Numbers_easy.cpp) | cpp | codeforces / 96B | brute-force-and-backtracking, recursion-and-divide-and-conquer | reviewed | [Backtracking and exhaustive recursion](../notes/patterns/backtracking-recursion.md) |
 | [B. New Year's Number — B_New_Year_s_Number.cpp](../solutions/brute-force-and-backtracking/B_New_Year_s_Number.cpp) | cpp | codeforces / 1475B | brute-force-and-backtracking, math/arithmetic | reviewed |  |
+| [C - All Green — C_-_All_Green.cpp](../solutions/brute-force-and-backtracking/C_-_All_Green.cpp) | cpp | unknown | brute-force-and-backtracking, greedy | reviewed | [Subset and permutation enumeration](../notes/patterns/subset-enumeration.md) |
 | [C - Bipartize — C_Bipartize.cpp](../solutions/brute-force-and-backtracking/C_Bipartize.cpp) | cpp | atcoder / abc427_c | bit-manipulation, brute-force-and-backtracking | reviewed | [Subset and permutation enumeration](../notes/patterns/subset-enumeration.md) |
 | [C - Maximizing XOR — C_Maximizing_XOR.cpp](../solutions/brute-force-and-backtracking/C_Maximizing_XOR.cpp) | cpp | vjudge / contest-688791-C | bit-manipulation, brute-force-and-backtracking | reviewed |  |
 | [C - Mixtures — C_Mixtures.cpp](../solutions/brute-force-and-backtracking/C_Mixtures.cpp) | cpp | vjudge / contest-768159-C | brute-force-and-backtracking | reviewed |  |
+| [C - Pyramid — C_-_Pyramid.cpp](../solutions/brute-force-and-backtracking/C_-_Pyramid.cpp) | cpp | unknown | brute-force-and-backtracking | reviewed |  |
 | [C Dreamoon and WiFi — C_Dreamoon_and_WiFi.cpp](../solutions/brute-force-and-backtracking/C_Dreamoon_and_WiFi.cpp) | cpp | unknown | brute-force-and-backtracking, math/combinatorics | reviewed | [Backtracking and exhaustive recursion](../notes/patterns/backtracking-recursion.md) |
 | [C Olympic Haircut — C_Olympic_Haircut.cpp](../solutions/brute-force-and-backtracking/C_Olympic_Haircut.cpp) | cpp | unknown | bit-manipulation, brute-force-and-backtracking | reviewed | [Subset and permutation enumeration](../notes/patterns/subset-enumeration.md) |
 | [cf A Sereja and Bottles — cf-A_Sereja_and_Bottles.cpp](../solutions/brute-force-and-backtracking/cf-A_Sereja_and_Bottles.cpp) | cpp | codeforces | arrays-and-counting, brute-force-and-backtracking | reviewed |  |
@@ -376,6 +379,7 @@ Categories describe local implementations. Suggested labels are inferred; review
 | [cf goodoldtimes — cf-goodoldtimes.cpp](../solutions/constructive/cf-goodoldtimes.cpp) | cpp | codeforces | constructive | reviewed | [Constructive answers from small cases](../notes/patterns/constructive-small-cases.md) |
 | [cf perfecto — cf-perfecto.py](../solutions/constructive/cf-perfecto.py) | python | codeforces | constructive, math/arithmetic | reviewed | [Constructive answers from small cases](../notes/patterns/constructive-small-cases.md) |
 | [codechef adjsumlost — codechef-adjsumlost.cpp](../solutions/constructive/codechef-adjsumlost.cpp) | cpp | codechef | constructive, sorting-and-searching | reviewed |  |
+| [D - Make Them Even — D_-_Make_Them_Even.cpp](../solutions/constructive/D_-_Make_Them_Even.cpp) | cpp | unknown | constructive, greedy | reviewed | [Parity and operation invariants](../notes/patterns/parity-and-invariants.md) |
 | [D Districts Connection — D_Districts_Connection.cpp](../solutions/constructive/D_Districts_Connection.cpp) | cpp | unknown | constructive, graphs/spanning-trees, sorting-and-searching | reviewed | [Constructive answers from small cases](../notes/patterns/constructive-small-cases.md) |
 | [D Sum Neq — D_Sum_Neq.cpp](../solutions/constructive/D_Sum_Neq.cpp) | cpp | unknown | arrays-and-counting, constructive | reviewed | [Constructive answers from small cases](../notes/patterns/constructive-small-cases.md) |
 | [D. Harder Problem — D_Harder_Problem.cpp](../solutions/constructive/D_Harder_Problem.cpp) | cpp | codeforces / 2044D | constructive, data-structures/stacks-and-queues | reviewed | [Frequency tables and distinct-value counting](../notes/patterns/frequency-table.md) |
@@ -558,6 +562,7 @@ Categories describe local implementations. Suggested labels are inferred; review
 | [C. Morco — C_Morco.cpp](../solutions/dynamic-programming/sequences/C_Morco.cpp) | cpp | codeforces / 104264C | binary-search, dynamic-programming/sequences | reviewed | [LIS and subsequence DP](../notes/patterns/lis-and-sequence-dp.md) |
 | [Coin Change 2 — Coin_Change_2.cpp](../solutions/dynamic-programming/sequences/Coin_Change_2.cpp) | cpp | unknown | dynamic-programming/sequences | reviewed | [Linear DP over positions](../notes/patterns/linear-dp.md) |
 | [cses lis — cses-lis.cpp](../solutions/dynamic-programming/sequences/cses-lis.cpp) | cpp | cses | binary-search, dynamic-programming/sequences | reviewed | [LIS and subsequence DP](../notes/patterns/lis-and-sequence-dp.md) |
+| [D - We Love ABC — D_-_We_Love_ABC.cpp](../solutions/dynamic-programming/sequences/D_-_We_Love_ABC.cpp) | cpp | unknown | dynamic-programming/sequences, strings | reviewed | [Linear DP over positions](../notes/patterns/linear-dp.md), [Modular arithmetic](../notes/patterns/modular-arithmetic.md) |
 | [E - Increasing Subsequence — E_Increasing_Subsequence.cpp](../solutions/dynamic-programming/sequences/E_Increasing_Subsequence.cpp) | cpp | vjudge / contest-599519-E | binary-search, dynamic-programming/sequences | reviewed | [LIS and subsequence DP](../notes/patterns/lis-and-sequence-dp.md) |
 | [E Traffic Light — E_Traffic_Light.cpp](../solutions/dynamic-programming/sequences/E_Traffic_Light.cpp) | cpp | unknown | dynamic-programming/sequences | reviewed | [LIS and subsequence DP](../notes/patterns/lis-and-sequence-dp.md) |
 | [LCS — LCS.cpp](../solutions/dynamic-programming/sequences/LCS.cpp) | cpp | atcoder / dp_f | dynamic-programming/general, dynamic-programming/sequences | reviewed | [LIS and subsequence DP](../notes/patterns/lis-and-sequence-dp.md) |
@@ -688,6 +693,7 @@ Categories describe local implementations. Suggested labels are inferred; review
 | [A. Line Breaks — A_Line_Breaks.cpp](../solutions/greedy/A_Line_Breaks.cpp) | cpp | codeforces / 2050A | greedy, prefix-sums | reviewed |  |
 | [A. Line Trip — A_Line_Trip.cpp](../solutions/greedy/A_Line_Trip.cpp) | cpp | codeforces / 1901A | arrays-and-counting, greedy | reviewed |  |
 | [A. Strange Birthday Party — A_Strange_Birthday_Party.cpp](../solutions/greedy/A_Strange_Birthday_Party.cpp) | cpp | codeforces / 1470A | greedy, sorting-and-searching | reviewed | [Sort then greedy](../notes/patterns/sort-then-greedy.md) |
+| [Air Conditioned Minions — Air_Conditioned_Minions.cpp](../solutions/greedy/Air_Conditioned_Minions.cpp) | cpp | unknown | greedy, intervals, sorting-and-searching | reviewed | [Interval scheduling and event sweep](../notes/patterns/interval-scheduling-and-sweep.md), [Sort then greedy](../notes/patterns/sort-then-greedy.md) |
 | [apartments — apartments.py](../solutions/greedy/apartments.py) | python | unknown | greedy, sorting-and-searching, two-pointers-and-sliding-window | reviewed | [Sort then greedy](../notes/patterns/sort-then-greedy.md), [Two-pointer window over a monotone condition](../notes/patterns/two-pointer-window.md) |
 | [array coloring — array_coloring.py](../solutions/greedy/array_coloring.py) | python | unknown | greedy, sorting-and-searching | reviewed | [Sort then greedy](../notes/patterns/sort-then-greedy.md) |
 | [at resale — at-resale.cpp](../solutions/greedy/at-resale.cpp) | cpp | atcoder | greedy | reviewed |  |
@@ -746,6 +752,7 @@ Categories describe local implementations. Suggested labels are inferred; review
 | [cf skibidifanumtax — cf-skibidifanumtax.cpp](../solutions/greedy/cf-skibidifanumtax.cpp) | cpp | codeforces | greedy | reviewed |  |
 | [Cheese — Cheese.cpp](../solutions/greedy/Cheese.cpp) | cpp | codeforces / 730392B | greedy, sorting-and-searching | reviewed | [Sort then greedy](../notes/patterns/sort-then-greedy.md) |
 | [Ciel and Duel — Ciel_and_Duel.cpp](../solutions/greedy/Ciel_and_Duel.cpp) | cpp | codeforces / 322D | greedy, sorting-and-searching | reviewed | [Ordered-set queries](../notes/patterns/ordered-set-queries.md), [Sort then greedy](../notes/patterns/sort-then-greedy.md) |
+| [Classrooms — Classrooms.cpp](../solutions/greedy/Classrooms.cpp) | cpp | unknown | data-structures/ordered-sets, greedy, intervals, sorting-and-searching | reviewed | [Interval scheduling and event sweep](../notes/patterns/interval-scheduling-and-sweep.md), [Ordered-set queries](../notes/patterns/ordered-set-queries.md) |
 | [Coin Collector — Coin_Collector.cpp](../solutions/greedy/Coin_Collector.cpp) | cpp | uva / 11264 | greedy | reviewed |  |
 | [cses moviefestival2 — cses-moviefestival2.cpp](../solutions/greedy/cses-moviefestival2.cpp) | cpp | cses | data-structures/ordered-sets, greedy, sorting-and-searching | reviewed | [Interval scheduling and event sweep](../notes/patterns/interval-scheduling-and-sweep.md), [Ordered-set queries](../notes/patterns/ordered-set-queries.md) |
 | [cses readingbooks — cses-readingbooks.cpp](../solutions/greedy/cses-readingbooks.cpp) | cpp | cses | greedy, math/arithmetic, sorting-and-searching | reviewed | [Closed-form arithmetic and casework](../notes/patterns/closed-form-arithmetic.md) |
@@ -779,6 +786,7 @@ Categories describe local implementations. Suggested labels are inferred; review
 | [ferris wheel — ferris_wheel.cpp](../solutions/greedy/ferris_wheel_v1.cpp) | cpp | unknown | greedy, sorting-and-searching, two-pointers-and-sliding-window | reviewed | [Sort then greedy](../notes/patterns/sort-then-greedy.md), [Two-pointer window over a monotone condition](../notes/patterns/two-pointer-window.md) |
 | [flipping the matrix — flipping-the-matrix.py](../solutions/greedy/flipping-the-matrix.py) | python | unknown | greedy | reviewed |  |
 | [friends and the restaurant — friends_and_the_restaurant.py](../solutions/greedy/friends_and_the_restaurant.py) | python | unknown | greedy, sorting-and-searching, two-pointers-and-sliding-window | reviewed | [Sort then greedy](../notes/patterns/sort-then-greedy.md), [Two-pointer window over a monotone condition](../notes/patterns/two-pointer-window.md) |
+| [Frosh Week — Frosh_Week.cpp](../solutions/greedy/Frosh_Week.cpp) | cpp | unknown | greedy, sorting-and-searching, two-pointers-and-sliding-window | reviewed | [Sort then greedy](../notes/patterns/sort-then-greedy.md) |
 | [G - Souvenirs — G_Souvenirs.cpp](../solutions/greedy/G_Souvenirs.cpp) | cpp | vjudge / contest-768159-G | data-structures/ordered-sets, greedy | reviewed | [Ordered-set queries](../notes/patterns/ordered-set-queries.md) |
 | [G. ABBC or BACB — G_ABBC_or_BACB.cpp](../solutions/greedy/G_ABBC_or_BACB.cpp) | cpp | codeforces / 1873G | greedy, sorting-and-searching, strings | reviewed |  |
 | [G. Matching — G_Matching.cpp](../solutions/greedy/G_Matching.cpp) | cpp | codeforces / gym-104417-G | arrays-and-counting, greedy, sorting-and-searching | reviewed | [Frequency tables and distinct-value counting](../notes/patterns/frequency-table.md), [Sort then greedy](../notes/patterns/sort-then-greedy.md) |
@@ -805,6 +813,7 @@ Categories describe local implementations. Suggested labels are inferred; review
 | [paint numbers — paint_numbers.py](../solutions/greedy/paint_numbers.py) | python | unknown | greedy, sorting-and-searching, two-pointers-and-sliding-window | reviewed | [Sort then greedy](../notes/patterns/sort-then-greedy.md), [Two-pointer window over a monotone condition](../notes/patterns/two-pointer-window.md) |
 | [phoenix and socks — phoenix_and_socks.py](../solutions/greedy/phoenix_and_socks.py) | python | unknown | arrays-and-counting, greedy | reviewed | [Frequency tables and distinct-value counting](../notes/patterns/frequency-table.md) |
 | [Problem 2. The Great Revegetation — Problem_2_The_Great_Revegetation.cpp](../solutions/greedy/Problem_2_The_Great_Revegetation.cpp) | cpp | usaco / cpid-916 | graphs/traversal, greedy | reviewed |  |
+| [Problem E - Distributing Ballot Boxes — Problem_E_-_Distributing_Ballot_Boxes.cpp](../solutions/greedy/Problem_E_-_Distributing_Ballot_Boxes.cpp) | cpp | unknown | data-structures/ordered-sets, greedy | reviewed | [Priority-queue greedy](../notes/patterns/priority-queue-greedy.md) |
 | [quiz forming teams — quiz_forming_teams.py](../solutions/greedy/quiz_forming_teams.py) | python | unknown | geometry, greedy | reviewed | [Geometry predicates](../notes/patterns/geometry-predicates.md) |
 | [sellstocks — sellstocks.py](../solutions/greedy/sellstocks.py) | python | unknown | greedy, sorting-and-searching | reviewed | [Sort then greedy](../notes/patterns/sort-then-greedy.md) |
 | [songs compression — songs_compression.py](../solutions/greedy/songs_compression.py) | python | unknown | greedy, sorting-and-searching | reviewed | [Sort then greedy](../notes/patterns/sort-then-greedy.md) |
@@ -835,6 +844,7 @@ Categories describe local implementations. Suggested labels are inferred; review
 | --- | --- | --- | --- | --- | --- |
 | [A Guess a number — A_Guess_a_number.cpp](../solutions/intervals/A_Guess_a_number.cpp) | cpp | unknown | intervals | reviewed |  |
 | [B. foodbreak — B_foodbreak.cpp](../solutions/intervals/B_foodbreak.cpp) | cpp | codeforces / gym-106151-B | intervals, sorting-and-searching | reviewed | [Interval scheduling and event sweep](../notes/patterns/interval-scheduling-and-sweep.md) |
+| [D - Islands War — D_-_Islands_War.cpp](../solutions/intervals/D_-_Islands_War.cpp) | cpp | unknown | greedy, intervals | reviewed | [Interval scheduling and event sweep](../notes/patterns/interval-scheduling-and-sweep.md) |
 | [D Counting Points — D_Counting_Points.cpp](../solutions/intervals/D_Counting_Points.cpp) | cpp | unknown | geometry, intervals, sorting-and-searching | reviewed | [Interval scheduling and event sweep](../notes/patterns/interval-scheduling-and-sweep.md) |
 | [Disastrous Downtime — Disastrous_Downtime.cpp](../solutions/intervals/Disastrous_Downtime.cpp) | cpp | kattis / downtime | intervals, math/arithmetic, sorting-and-searching | reviewed | [Interval scheduling and event sweep](../notes/patterns/interval-scheduling-and-sweep.md) |
 | [Islands War — Islands_War.cpp](../solutions/intervals/Islands_War.cpp) | cpp | codeforces / 730392F | greedy, intervals | reviewed | [Interval scheduling and event sweep](../notes/patterns/interval-scheduling-and-sweep.md) |
@@ -848,11 +858,15 @@ Categories describe local implementations. Suggested labels are inferred; review
 
 | Problem / file | Language | Platform / ID | Tags | Classification | Patterns |
 | --- | --- | --- | --- | --- | --- |
+| [A - AtCoder Crackers — A_-_AtCoder_Crackers.cpp](../solutions/math/arithmetic/A_-_AtCoder_Crackers.cpp) | cpp | unknown | math/arithmetic | reviewed | [Closed-form arithmetic and casework](../notes/patterns/closed-form-arithmetic.md) |
 | [A - Between a and b ... — A_Between_a_and_b.cpp](../solutions/math/arithmetic/A_Between_a_and_b.cpp) | cpp | vjudge / contest-708940-A | math/arithmetic | reviewed | [Closed-form arithmetic and casework](../notes/patterns/closed-form-arithmetic.md) |
+| [A - Garden — A_-_Garden.cpp](../solutions/math/arithmetic/A_-_Garden.cpp) | cpp | unknown | math/arithmetic | reviewed | [Closed-form arithmetic and casework](../notes/patterns/closed-form-arithmetic.md) |
 | [A - Inch — A_-_Inch.cpp](../solutions/math/arithmetic/A_-_Inch.cpp) | cpp | unknown | math/arithmetic | reviewed | [Closed-form arithmetic and casework](../notes/patterns/closed-form-arithmetic.md) |
 | [A - Keep the Apples — A_Keep_the_Apples.cpp](../solutions/math/arithmetic/A_Keep_the_Apples.cpp) | cpp | vjudge / contest-767261-A | math/arithmetic | reviewed | [Closed-form arithmetic and casework](../notes/patterns/closed-form-arithmetic.md) |
+| [A - Rated for Me — A_-_Rated_for_Me.cpp](../solutions/math/arithmetic/A_-_Rated_for_Me.cpp) | cpp | unknown | math/arithmetic | reviewed | [Closed-form arithmetic and casework](../notes/patterns/closed-form-arithmetic.md) |
 | [A - Repdigit — A_Repdigit.cpp](../solutions/math/arithmetic/A_Repdigit.cpp) | cpp | atcoder / abc444_a | math/arithmetic, strings | reviewed | [Digit manipulation](../notes/patterns/digit-manipulation.md) |
 | [A - Scary Fee — A_Scary_Fee.cpp](../solutions/math/arithmetic/A_Scary_Fee.cpp) | cpp | atcoder / abc423_a | math/arithmetic | reviewed | [Closed-form arithmetic and casework](../notes/patterns/closed-form-arithmetic.md) |
+| [A - Task Scheduling Problem — A_-_Task_Scheduling_Problem.cpp](../solutions/math/arithmetic/A_-_Task_Scheduling_Problem.cpp) | cpp | unknown | math/arithmetic, sorting-and-searching | reviewed | [Closed-form arithmetic and casework](../notes/patterns/closed-form-arithmetic.md) |
 | [A Adjacent Digit Sums — A_Adjacent_Digit_Sums.cpp](../solutions/math/arithmetic/A_Adjacent_Digit_Sums.cpp) | cpp | unknown | math/arithmetic | reviewed | [Closed-form arithmetic and casework](../notes/patterns/closed-form-arithmetic.md), [Digit manipulation](../notes/patterns/digit-manipulation.md) |
 | [A AND Pairs — A_AND_Pairs.cpp](../solutions/math/arithmetic/A_AND_Pairs.cpp) | cpp | unknown | math/arithmetic | reviewed | [Closed-form arithmetic and casework](../notes/patterns/closed-form-arithmetic.md), [Modular arithmetic](../notes/patterns/modular-arithmetic.md) |
 | [A Dima and Friends — A_Dima_and_Friends.cpp](../solutions/math/arithmetic/A_Dima_and_Friends.cpp) | cpp | unknown | math/arithmetic | reviewed | [Closed-form arithmetic and casework](../notes/patterns/closed-form-arithmetic.md) |
@@ -881,6 +895,8 @@ Categories describe local implementations. Suggested labels are inferred; review
 | [AA - Robin Hood and the Major Oak — AA_Robin_Hood_and_the_Major_Oak.cpp](../solutions/math/arithmetic/AA_Robin_Hood_and_the_Major_Oak.cpp) | cpp | vjudge / contest-688794-AA | math/arithmetic | reviewed | [Closed-form arithmetic and casework](../notes/patterns/closed-form-arithmetic.md), [Parity and operation invariants](../notes/patterns/parity-and-invariants.md) |
 | [atcoder ratinggoal — atcoder-ratinggoal.cpp](../solutions/math/arithmetic/atcoder-ratinggoal.cpp) | cpp | atcoder | math/arithmetic | reviewed | [Closed-form arithmetic and casework](../notes/patterns/closed-form-arithmetic.md) |
 | [automatic answer — automatic_answer.cpp](../solutions/math/arithmetic/automatic_answer.cpp) | cpp | unknown | math/arithmetic | reviewed |  |
+| [B - Cakes and Donuts — B_-_Cakes_and_Donuts-attempt-2.cpp](../solutions/math/arithmetic/B_-_Cakes_and_Donuts-attempt-2.cpp) | cpp | unknown | math/arithmetic | reviewed |  |
+| [B - Cakes and Donuts — B_-_Cakes_and_Donuts.cpp](../solutions/math/arithmetic/B_-_Cakes_and_Donuts.cpp) | cpp | unknown | math/arithmetic | reviewed |  |
 | [B - Digit Sums — B_-_Digit_Sums.cpp](../solutions/math/arithmetic/B_-_Digit_Sums.cpp) | cpp | unknown | math/arithmetic | reviewed | [Digit manipulation](../notes/patterns/digit-manipulation.md) |
 | [B - Parking 2 — B_-_Parking_2.cpp](../solutions/math/arithmetic/B_-_Parking_2.cpp) | cpp | unknown | math/arithmetic | reviewed | [Closed-form arithmetic and casework](../notes/patterns/closed-form-arithmetic.md) |
 | [B - Sum of Digits Sequence — B_Sum_of_Digits_Sequence.cpp](../solutions/math/arithmetic/B_Sum_of_Digits_Sequence.cpp) | cpp | atcoder / abc427_b | math/arithmetic, simulation | reviewed | [Digit manipulation](../notes/patterns/digit-manipulation.md) |
@@ -899,7 +915,10 @@ Categories describe local implementations. Suggested labels are inferred; review
 | [B. String — B_String.cpp](../solutions/math/arithmetic/B_String.cpp) | cpp | codeforces / 104264B | math/arithmetic, strings | reviewed | [Modular arithmetic](../notes/patterns/modular-arithmetic.md) |
 | [back to school — back_to_school.cpp](../solutions/math/arithmetic/back_to_school.cpp) | cpp | unknown | math/arithmetic | reviewed |  |
 | [beautiful matrix — beautiful_matrix.py](../solutions/math/arithmetic/beautiful_matrix.py) | python | unknown | math/arithmetic | reviewed | [Closed-form arithmetic and casework](../notes/patterns/closed-form-arithmetic.md) |
+| [Birds on a Wire — Birds_on_a_Wire.cpp](../solutions/math/arithmetic/Birds_on_a_Wire.cpp) | cpp | unknown | math/arithmetic, sorting-and-searching | reviewed | [Closed-form arithmetic and casework](../notes/patterns/closed-form-arithmetic.md) |
+| [C - Base -2 Number — C_-_Base_-2_Number.cpp](../solutions/math/arithmetic/C_-_Base_-2_Number.cpp) | cpp | unknown | math/arithmetic | reviewed | [Digit manipulation](../notes/patterns/digit-manipulation.md) |
 | [C - Minimization — C_-_Minimization.cpp](../solutions/math/arithmetic/C_-_Minimization.cpp) | cpp | unknown | math/arithmetic | reviewed | [Closed-form arithmetic and casework](../notes/patterns/closed-form-arithmetic.md) |
+| [C - Modulo Summation — C_-_Modulo_Summation.cpp](../solutions/math/arithmetic/C_-_Modulo_Summation.cpp) | cpp | unknown | math/arithmetic, math/number-theory | reviewed | [Closed-form arithmetic and casework](../notes/patterns/closed-form-arithmetic.md) |
 | [C A and B and Team Training — C_A_and_B_and_Team_Training.cpp](../solutions/math/arithmetic/C_A_and_B_and_Team_Training.cpp) | cpp | unknown | math/arithmetic | reviewed | [Closed-form arithmetic and casework](../notes/patterns/closed-form-arithmetic.md) |
 | [C Be Together — C_Be_Together.cpp](../solutions/math/arithmetic/C_Be_Together.cpp) | cpp | unknown | math/arithmetic | reviewed | [Closed-form arithmetic and casework](../notes/patterns/closed-form-arithmetic.md) |
 | [C Fib Last Digit — C_Fib_Last_Digit.cpp](../solutions/math/arithmetic/C_Fib_Last_Digit.cpp) | cpp | unknown | math/arithmetic | reviewed | [Modular arithmetic](../notes/patterns/modular-arithmetic.md), [Simulation with cycle detection](../notes/patterns/simulation-with-cycle.md) |
@@ -990,6 +1009,7 @@ Categories describe local implementations. Suggested labels are inferred; review
 | [C. Lucky Numbers — C_Lucky_Numbers.cpp](../solutions/math/combinatorics/C_Lucky_Numbers.cpp) | cpp | codeforces / 104301C | math/combinatorics, strings | reviewed | [Modular arithmetic](../notes/patterns/modular-arithmetic.md) |
 | [cf B Jzzhu and Sequences — cf-B_Jzzhu_and_Sequences.cpp](../solutions/math/combinatorics/cf-B_Jzzhu_and_Sequences.cpp) | cpp | codeforces | math/combinatorics | reviewed | [Modular arithmetic](../notes/patterns/modular-arithmetic.md), [Simulation with cycle detection](../notes/patterns/simulation-with-cycle.md) |
 | [cf expectedmedian — cf-expectedmedian.cpp](../solutions/math/combinatorics/cf-expectedmedian.cpp) | cpp | unknown | arrays-and-counting, math/combinatorics, math/number-theory | reviewed | [Counting selections with binomial coefficients](../notes/patterns/binomial-counting.md) |
+| [D - Factorization — D_-_Factorization.cpp](../solutions/math/combinatorics/D_-_Factorization.cpp) | cpp | unknown | math/combinatorics, math/number-theory | reviewed | [Counting selections with binomial coefficients](../notes/patterns/binomial-counting.md), [Modular arithmetic](../notes/patterns/modular-arithmetic.md), [Primes, sieves, and factorization](../notes/patterns/primes-sieve-and-factorization.md) |
 | [D Product Subsequences — D_Product_Subsequences.cpp](../solutions/math/combinatorics/D_Product_Subsequences.cpp) | cpp | unknown | math/combinatorics | reviewed | [Counting selections with binomial coefficients](../notes/patterns/binomial-counting.md), [Modular arithmetic](../notes/patterns/modular-arithmetic.md) |
 | [D Revenge of the C K or e ys — D_Revenge_of_the_C_K_or_e_ys.cpp](../solutions/math/combinatorics/D_Revenge_of_the_C_K_or_e_ys.cpp) | cpp | unknown | math/combinatorics, math/number-theory | reviewed | [Counting selections with binomial coefficients](../notes/patterns/binomial-counting.md), [Modular arithmetic](../notes/patterns/modular-arithmetic.md) |
 | [G. Permutation Rank — G_Permutation_Rank.cpp](../solutions/math/combinatorics/G_Permutation_Rank.cpp) | cpp | codeforces / 418314G | data-structures/range-queries, math/combinatorics | reviewed | [Modular arithmetic](../notes/patterns/modular-arithmetic.md), [Range query structures: Fenwick and segment trees](../notes/patterns/range-query-structures.md) |
@@ -1009,6 +1029,7 @@ Categories describe local implementations. Suggested labels are inferred; review
 | [A. Almost Prime — A_Almost_Prime.cpp](../solutions/math/number-theory/A_Almost_Prime.cpp) | cpp | codeforces / 26A | math/number-theory | reviewed | [Primes, sieves, and factorization](../notes/patterns/primes-sieve-and-factorization.md) |
 | [A. Divide it! — A_Divide_it.cpp](../solutions/math/number-theory/A_Divide_it.cpp) | cpp | codeforces / 1176A | greedy, math/number-theory, simulation | reviewed | [Primes, sieves, and factorization](../notes/patterns/primes-sieve-and-factorization.md) |
 | [A. Kevin and Combination Lock — A_Kevin_and_Combination_Lock.cpp](../solutions/math/number-theory/A_Kevin_and_Combination_Lock.cpp) | cpp | codeforces / 2048A | math/number-theory | reviewed | [Parity and operation invariants](../notes/patterns/parity-and-invariants.md) |
+| [B - 105 — B_-_105.cpp](../solutions/math/number-theory/B_-_105.cpp) | cpp | unknown | math/number-theory | reviewed | [Divisor enumeration and harmonic multiples](../notes/patterns/divisor-enumeration.md) |
 | [B Coins — B_Coins.cpp](../solutions/math/number-theory/B_Coins.cpp) | cpp | unknown | greedy, math/number-theory | reviewed | [Primes, sieves, and factorization](../notes/patterns/primes-sieve-and-factorization.md) |
 | [B Easy Number Challenge — B_Easy_Number_Challenge.cpp](../solutions/math/number-theory/B_Easy_Number_Challenge.cpp) | cpp | unknown | brute-force-and-backtracking, math/number-theory | reviewed | [Divisor enumeration and harmonic multiples](../notes/patterns/divisor-enumeration.md), [Primes, sieves, and factorization](../notes/patterns/primes-sieve-and-factorization.md) |
 | [B Hungry Sequence — B_Hungry_Sequence.cpp](../solutions/math/number-theory/B_Hungry_Sequence.cpp) | cpp | unknown | constructive, math/number-theory | reviewed | [Primes, sieves, and factorization](../notes/patterns/primes-sieve-and-factorization.md) |
@@ -1023,6 +1044,8 @@ Categories describe local implementations. Suggested labels are inferred; review
 | [BIGINT — BIGINT.cpp](../solutions/math/number-theory/BIGINT.cpp) | cpp | unknown | math/number-theory, strings | reviewed | [Modular arithmetic](../notes/patterns/modular-arithmetic.md) |
 | [bit strings — bit_strings.cpp](../solutions/math/number-theory/bit_strings.cpp) | cpp | unknown | math/number-theory | reviewed | [Modular arithmetic](../notes/patterns/modular-arithmetic.md) |
 | [C - AtCoder Riko — C_AtCoder_Riko.cpp](../solutions/math/number-theory/C_AtCoder_Riko.cpp) | cpp | atcoder / abc444_c | math/number-theory, sorting-and-searching | reviewed | [Divisor enumeration and harmonic multiples](../notes/patterns/divisor-enumeration.md), [Frequency tables and distinct-value counting](../notes/patterns/frequency-table.md) |
+| [C - Skip — C_-_Skip.cpp](../solutions/math/number-theory/C_-_Skip.cpp) | cpp | unknown | math/number-theory | reviewed | [GCD and LCM](../notes/patterns/gcd-lcm.md) |
+| [C - Triangular Relationship — C_-_Triangular_Relationship.cpp](../solutions/math/number-theory/C_-_Triangular_Relationship.cpp) | cpp | unknown | math/combinatorics, math/number-theory | reviewed | [Closed-form arithmetic and casework](../notes/patterns/closed-form-arithmetic.md), [Modular arithmetic](../notes/patterns/modular-arithmetic.md) |
 | [C Earning on Bets — C_Earning_on_Bets.cpp](../solutions/math/number-theory/C_Earning_on_Bets.cpp) | cpp | unknown | constructive, math/number-theory | reviewed | [GCD and LCM](../notes/patterns/gcd-lcm.md) |
 | [C Equality — C_Equality.cpp](../solutions/math/number-theory/C_Equality.cpp) | cpp | unknown | math/number-theory | reviewed | [Modular arithmetic](../notes/patterns/modular-arithmetic.md) |
 | [C Kaosar loves Polynomials — C_Kaosar_loves_Polynomials.cpp](../solutions/math/number-theory/C_Kaosar_loves_Polynomials.cpp) | cpp | unknown | math/arithmetic, math/number-theory | reviewed | [Modular arithmetic](../notes/patterns/modular-arithmetic.md) |
@@ -1043,6 +1066,7 @@ Categories describe local implementations. Suggested labels are inferred; review
 | [cses exponentiation — cses-exponentiation.cpp](../solutions/math/number-theory/cses-exponentiation.cpp) | cpp | cses | math/number-theory | reviewed | [Modular arithmetic](../notes/patterns/modular-arithmetic.md) |
 | [cses exponentiation2 — cses-exponentiation2.cpp](../solutions/math/number-theory/cses-exponentiation2.cpp) | cpp | cses | math/number-theory | reviewed | [Modular arithmetic](../notes/patterns/modular-arithmetic.md) |
 | [cses sumofdivisors — cses-sumofdivisors.cpp](../solutions/math/number-theory/cses-sumofdivisors.cpp) | cpp | cses | math/number-theory | reviewed | [Contribution technique](../notes/patterns/contribution-technique.md) |
+| [D - Partition — D_-_Partition.cpp](../solutions/math/number-theory/D_-_Partition.cpp) | cpp | unknown | math/number-theory | reviewed | [Divisor enumeration and harmonic multiples](../notes/patterns/divisor-enumeration.md) |
 | [D Dima and Lisa — D_Dima_and_Lisa.cpp](../solutions/math/number-theory/D_Dima_and_Lisa.cpp) | cpp | unknown | constructive, math/number-theory | reviewed | [Primes, sieves, and factorization](../notes/patterns/primes-sieve-and-factorization.md) |
 | [D Divide And Equalize — D_Divide_And_Equalize.cpp](../solutions/math/number-theory/D_Divide_And_Equalize.cpp) | cpp | unknown | math/number-theory | reviewed | [Frequency tables and distinct-value counting](../notes/patterns/frequency-table.md), [Primes, sieves, and factorization](../notes/patterns/primes-sieve-and-factorization.md) |
 | [D Divisble Pairs — D_Divisble_Pairs.cpp](../solutions/math/number-theory/D_Divisble_Pairs.cpp) | cpp | unknown | math/number-theory | reviewed | [Frequency tables and distinct-value counting](../notes/patterns/frequency-table.md), [Modular arithmetic](../notes/patterns/modular-arithmetic.md) |
@@ -1129,6 +1153,8 @@ Categories describe local implementations. Suggested labels are inferred; review
 | [Circular Range Additions — Circular_Range_Additions.cpp](../solutions/prefix-sums/Circular_Range_Additions.cpp) | cpp | codeforces / 728587J | prefix-sums | reviewed | [Prefix sums and difference arrays](../notes/patterns/prefix-sums-and-difference-arrays.md) |
 | [Closest Cities — Closest_Cities.cpp](../solutions/prefix-sums/Closest_Cities.cpp) | cpp | codeforces / 1922C | arrays-and-counting, prefix-sums | reviewed | [Prefix sums and difference arrays](../notes/patterns/prefix-sums-and-difference-arrays.md) |
 | [cses forestqueries — cses-forestqueries.cpp](../solutions/prefix-sums/cses-forestqueries.cpp) | cpp | cses | prefix-sums | reviewed | [Prefix sums and difference arrays](../notes/patterns/prefix-sums-and-difference-arrays.md) |
+| [D - AtCoder Express 2 — D_-_AtCoder_Express_2.cpp](../solutions/prefix-sums/D_-_AtCoder_Express_2.cpp) | cpp | unknown | prefix-sums | reviewed | [Prefix sums and difference arrays](../notes/patterns/prefix-sums-and-difference-arrays.md) |
+| [D - Candy Distribution — D_-_Candy_Distribution.cpp](../solutions/prefix-sums/D_-_Candy_Distribution.cpp) | cpp | unknown | math/number-theory, prefix-sums | reviewed | [Modular arithmetic](../notes/patterns/modular-arithmetic.md), [Prefix sums with a frequency map](../notes/patterns/prefix-sum-frequency-map.md) |
 | [D - Swap and Range Sum — D_Swap_and_Range_Sum.cpp](../solutions/prefix-sums/D_Swap_and_Range_Sum.cpp) | cpp | atcoder / abc442_d | prefix-sums | reviewed | [Prefix sums and difference arrays](../notes/patterns/prefix-sums-and-difference-arrays.md) |
 | [D Snowball — D_Snowball.cpp](../solutions/prefix-sums/D_Snowball.cpp) | cpp | unknown | prefix-sums, sorting-and-searching | reviewed | [Prefix sums and difference arrays](../notes/patterns/prefix-sums-and-difference-arrays.md) |
 | [D. Find the Different Ones! — D_Find_the_Different_Ones.cpp](../solutions/prefix-sums/D_Find_the_Different_Ones.cpp) | cpp | codeforces / 1927D | prefix-sums | reviewed | [Prefix sums and difference arrays](../notes/patterns/prefix-sums-and-difference-arrays.md) |
@@ -1321,6 +1347,7 @@ Categories describe local implementations. Suggested labels are inferred; review
 | [G Gravity Flip — G_Gravity_Flip.cpp](../solutions/sorting-and-searching/G_Gravity_Flip.cpp) | cpp | unknown | sorting-and-searching | reviewed |  |
 | [G. No story, No ACs, Many WAs, just an unsolvable problem — G_No_story_No_ACs_Many_WAs_just_an_unsolvable_problem.cpp](../solutions/sorting-and-searching/G_No_story_No_ACs_Many_WAs_just_an_unsolvable_problem.cpp) | cpp | codeforces / gym-106350-G | greedy, sorting-and-searching, strings | reviewed |  |
 | [hr bigsorting — hr-bigsorting.cpp](../solutions/sorting-and-searching/hr-bigsorting.cpp) | cpp | hackerrank | sorting-and-searching, strings | reviewed |  |
+| [ICPC Team Selection — ICPC_Team_Selection.cpp](../solutions/sorting-and-searching/ICPC_Team_Selection.cpp) | cpp | unknown | greedy, sorting-and-searching | reviewed | [Sort then greedy](../notes/patterns/sort-then-greedy.md) |
 | [kattis helpmewiththegame — kattis-helpmewiththegame.py](../solutions/sorting-and-searching/kattis-helpmewiththegame.py) | python | kattis | simulation, sorting-and-searching, strings | reviewed |  |
 | [kattis lineup — kattis-lineup.cpp](../solutions/sorting-and-searching/kattis-lineup.cpp) | cpp | kattis | sorting-and-searching, strings | reviewed |  |
 | [L Plus One on the Subset — L_Plus_One_on_the_Subset.cpp](../solutions/sorting-and-searching/L_Plus_One_on_the_Subset.cpp) | cpp | unknown | math/arithmetic, sorting-and-searching | reviewed |  |
@@ -1329,6 +1356,7 @@ Categories describe local implementations. Suggested labels are inferred; review
 | [parity sort — parity_sort.py](../solutions/sorting-and-searching/parity_sort.py) | python | unknown | sorting-and-searching | reviewed | [Parity and operation invariants](../notes/patterns/parity-and-invariants.md) |
 | [playing in a casino — playing_in_a_casino.py](../solutions/sorting-and-searching/playing_in_a_casino.py) | python | unknown | math/arithmetic, prefix-sums, sorting-and-searching | reviewed | [Contribution technique](../notes/patterns/contribution-technique.md) |
 | [Room Allocation — Room_Allocation.cpp](../solutions/sorting-and-searching/Room_Allocation.cpp) | cpp | codeforces / 730392O | greedy, sorting-and-searching | reviewed | [Priority-queue greedy](../notes/patterns/priority-queue-greedy.md) |
+| [Square Peg in a Round Hole — Square_Peg_in_a_Round_Hole.cpp](../solutions/sorting-and-searching/Square_Peg_in_a_Round_Hole.cpp) | cpp | unknown | geometry, greedy, sorting-and-searching | reviewed | [Geometry predicates](../notes/patterns/geometry-predicates.md), [Sort then greedy](../notes/patterns/sort-then-greedy.md) |
 | [sum of four values — sum-of-four-values.py](../solutions/sorting-and-searching/sum-of-four-values.py) | python | unknown | meet-in-the-middle, sorting-and-searching | reviewed | [Meet in the middle](../notes/patterns/meet-in-the-middle.md) |
 | [sum of two values — sum_of_two_values.cpp](../solutions/sorting-and-searching/sum_of_two_values.cpp) | cpp | unknown | sorting-and-searching | reviewed | [Frequency tables and distinct-value counting](../notes/patterns/frequency-table.md) |
 | [sum of two values — sum_of_two_values.py](../solutions/sorting-and-searching/sum_of_two_values.py) | python | unknown | sorting-and-searching | reviewed | [Frequency tables and distinct-value counting](../notes/patterns/frequency-table.md) |
@@ -1341,6 +1369,7 @@ Categories describe local implementations. Suggested labels are inferred; review
 
 | Problem / file | Language | Platform / ID | Tags | Classification | Patterns |
 | --- | --- | --- | --- | --- | --- |
+| [A - AB — A_-_AB.cpp](../solutions/strings/A_-_AB.cpp) | cpp | unknown | strings | reviewed |  |
 | [A - ABC -> AC — A_ABC_AC.py](../solutions/strings/A_ABC_AC.py) | python | atcoder / abc427_a | strings | reviewed |  |
 | [A - Phonetic Alphabet — A_-_Phonetic_Alphabet.cpp](../solutions/strings/A_-_Phonetic_Alphabet.cpp) | cpp | unknown | strings | reviewed |  |
 | [A Comparing Strings — A_Comparing_Strings.cpp](../solutions/strings/A_Comparing_Strings.cpp) | cpp | unknown | strings | reviewed |  |
@@ -1354,12 +1383,17 @@ Categories describe local implementations. Suggested labels are inferred; review
 | [A. Vowels — A_Vowels.py](../solutions/strings/A_Vowels.py) | python | codeforces / 104264A | strings | reviewed | [Frequency tables and distinct-value counting](../notes/patterns/frequency-table.md) |
 | [alternating — alternating.cpp](../solutions/strings/alternating.cpp) | cpp | unknown | strings | reviewed |  |
 | [ashar — ashar.cpp](../solutions/strings/ashar.cpp) | cpp | unknown | data-structures/ordered-sets, strings | reviewed | [String matching: naive scans, library find, and KMP](../notes/patterns/string-matching.md) |
+| [B - Abstract — B_-_Abstract.cpp](../solutions/strings/B_-_Abstract.cpp) | cpp | unknown | arrays-and-counting, strings | reviewed | [Frequency tables and distinct-value counting](../notes/patterns/frequency-table.md) |
+| [B - AcCepted — B_-_AcCepted.py](../solutions/strings/B_-_AcCepted.py) | python | unknown | strings | reviewed |  |
 | [B - Locked Rooms — B_Locked_Rooms.py](../solutions/strings/B_Locked_Rooms.py) | python | atcoder / abc423_b | strings | reviewed |  |
+| [B - String Rotation — B_-_String_Rotation.py](../solutions/strings/B_-_String_Rotation.py) | python | unknown | strings | reviewed | [String matching: naive scans, library find, and KMP](../notes/patterns/string-matching.md) |
 | [B 0 F — B_0_F.py](../solutions/strings/B_0_F.py) | python | unknown | math/arithmetic, strings | reviewed | [Digit manipulation](../notes/patterns/digit-manipulation.md) |
 | [B Letter — B_Letter.cpp](../solutions/strings/B_Letter.cpp) | cpp | unknown | strings | reviewed | [Frequency tables and distinct-value counting](../notes/patterns/frequency-table.md) |
 | [B Two Binary Strings — B_Two_Binary_Strings.cpp](../solutions/strings/B_Two_Binary_Strings.cpp) | cpp | unknown | strings | reviewed |  |
 | [B Unary — B_Unary.py](../solutions/strings/B_Unary.py) | python | unknown | math/arithmetic, strings | reviewed | [Digit manipulation](../notes/patterns/digit-manipulation.md) |
 | [B. Erase First or Second Letter — B_Erase_First_or_Second_Letter.cpp](../solutions/strings/B_Erase_First_or_Second_Letter.cpp) | cpp | codeforces / 1917B | math/combinatorics, strings | reviewed | [Contribution technique](../notes/patterns/contribution-technique.md) |
+| [C - String Transformation — C_-_String_Transformation.cpp](../solutions/strings/C_-_String_Transformation.cpp) | cpp | unknown | strings | reviewed |  |
+| [C - To Infinity — C_-_To_Infinity.cpp](../solutions/strings/C_-_To_Infinity.cpp) | cpp | unknown | strings | reviewed |  |
 | [cf chatroom — cf-chatroom.cpp](../solutions/strings/cf-chatroom.cpp) | cpp | codeforces | strings, two-pointers-and-sliding-window | reviewed |  |
 | [cf notquiteapalindromicstring — cf_notquiteapalindromicstring.cpp](../solutions/strings/cf_notquiteapalindromicstring.cpp) | cpp | codeforces | math/arithmetic, strings | reviewed | [Frequency tables and distinct-value counting](../notes/patterns/frequency-table.md), [Palindromes: counts, pairs, and two-ended scans](../notes/patterns/palindromes.md) |
 | [cf numeric strings template  — cf-numeric-strings-template-.cpp](../solutions/strings/cf-numeric-strings-template-.cpp) | cpp | codeforces | strings | reviewed | [Frequency tables and distinct-value counting](../notes/patterns/frequency-table.md) |
@@ -1438,7 +1472,9 @@ Categories describe local implementations. Suggested labels are inferred; review
 | [balanced team — balanced_team.py](../solutions/two-pointers-and-sliding-window/balanced_team.py) | python | unknown | sorting-and-searching, two-pointers-and-sliding-window | reviewed | [Two-pointer window over a monotone condition](../notes/patterns/two-pointer-window.md) |
 | [Black and White Stripe — Black_and_White_Stripe.cpp](../solutions/two-pointers-and-sliding-window/Black_and_White_Stripe.cpp) | cpp | codeforces / 1690D | strings, two-pointers-and-sliding-window | reviewed | [Two-pointer window over a monotone condition](../notes/patterns/two-pointer-window.md) |
 | [black and white stripe — black_and_white_stripe.py](../solutions/two-pointers-and-sliding-window/black_and_white_stripe.py) | python | unknown | strings, two-pointers-and-sliding-window | reviewed | [Two-pointer window over a monotone condition](../notes/patterns/two-pointer-window.md) |
+| [C - Candles — C_-_Candles.cpp](../solutions/two-pointers-and-sliding-window/C_-_Candles.cpp) | cpp | unknown | sorting-and-searching, two-pointers-and-sliding-window | reviewed | [Closed-form arithmetic and casework](../notes/patterns/closed-form-arithmetic.md), [Two-pointer window over a monotone condition](../notes/patterns/two-pointer-window.md) |
 | [C - Mex Min — C_Mex_Min.cpp](../solutions/two-pointers-and-sliding-window/C_Mex_Min.cpp) | cpp | vjudge / contest-688780-C | data-structures/ordered-sets, two-pointers-and-sliding-window | reviewed | [Ordered-set queries](../notes/patterns/ordered-set-queries.md), [Two-pointer window over a monotone condition](../notes/patterns/two-pointer-window.md) |
+| [C - Swap to Gather 2 — C_-_Swap_to_Gather_2.cpp](../solutions/two-pointers-and-sliding-window/C_-_Swap_to_Gather_2.cpp) | cpp | unknown | strings, two-pointers-and-sliding-window | reviewed | [Two-pointer window over a monotone condition](../notes/patterns/two-pointer-window.md) |
 | [C Ancient History Easy — C_Ancient_History_Easy.cpp](../solutions/two-pointers-and-sliding-window/C_Ancient_History_Easy.cpp) | cpp | unknown | sorting-and-searching, two-pointers-and-sliding-window | reviewed | [Two-pointer window over a monotone condition](../notes/patterns/two-pointer-window.md) |
 | [C Grandma Capa Knits A Scarf — C_Grandma_Capa_Knits_A_Scarf.cpp](../solutions/two-pointers-and-sliding-window/C_Grandma_Capa_Knits_A_Scarf.cpp) | cpp | unknown | two-pointers-and-sliding-window | reviewed | [Palindromes: counts, pairs, and two-ended scans](../notes/patterns/palindromes.md), [Two-pointer window over a monotone condition](../notes/patterns/two-pointer-window.md) |
 | [C They Are Everywhere — C_They_Are_Everywhere.cpp](../solutions/two-pointers-and-sliding-window/C_They_Are_Everywhere.cpp) | cpp | unknown | two-pointers-and-sliding-window | reviewed | [Frequency tables and distinct-value counting](../notes/patterns/frequency-table.md), [Two-pointer window over a monotone condition](../notes/patterns/two-pointer-window.md) |

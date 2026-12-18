@@ -1,0 +1,39 @@
+{
+  "name": "C - To Infinity",
+  "group": "AtCoder - AtCoder Beginner Contest 106",
+  "url": "https://atcoder.jp/contests/abc106/tasks/abc106_c",
+  "interactive": false,
+  "memoryLimit": 976,
+  "timeLimit": 2000,
+  "tests": [
+    {
+      "input": "1214\n4\n",
+      "output": "2\n"
+    },
+    {
+      "input": "3\n157\n",
+      "output": "3\n"
+    },
+    {
+      "input": "299792458\n9460730472580800\n",
+      "output": "2\n"
+    }
+  ],
+  "testType": "single",
+  "input": {
+    "type": "stdin"
+  },
+  "output": {
+    "type": "stdout"
+  },
+  "languages": {
+    "java": {
+      "mainClass": "Main",
+      "taskClass": "CToInfinity"
+    }
+  },
+  "batch": {
+    "id": "6b854836-1c3b-41d2-b702-aac158bdd0c8",
+    "size": 1
+  }
+}

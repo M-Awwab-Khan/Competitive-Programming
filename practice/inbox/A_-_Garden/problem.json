@@ -1,0 +1,35 @@
+{
+  "name": "A - Garden",
+  "group": "AtCoder - AtCoder Beginner Contest 106",
+  "url": "https://atcoder.jp/contests/abc106/tasks/abc106_a",
+  "interactive": false,
+  "memoryLimit": 976,
+  "timeLimit": 2000,
+  "tests": [
+    {
+      "input": "2 2\n",
+      "output": "1\n"
+    },
+    {
+      "input": "5 7\n",
+      "output": "24\n"
+    }
+  ],
+  "testType": "single",
+  "input": {
+    "type": "stdin"
+  },
+  "output": {
+    "type": "stdout"
+  },
+  "languages": {
+    "java": {
+      "mainClass": "Main",
+      "taskClass": "AGarden"
+    }
+  },
+  "batch": {
+    "id": "c770fdff-2c8c-49af-b8f8-417369850aca",
+    "size": 1
+  }
+}

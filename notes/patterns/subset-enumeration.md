@@ -62,6 +62,7 @@ Links are generated from catalog associations; classifications do not establish 
 | [apple division (cpp)](../../solutions/brute-force-and-backtracking/apple_division.cpp) | brute-force-and-backtracking | reviewed |
 | [B - B (cpp)](../../solutions/brute-force-and-backtracking/B_B.cpp) | brute-force-and-backtracking | reviewed |
 | [B Shower Line (cpp)](../../solutions/brute-force-and-backtracking/B_Shower_Line.cpp) | brute-force-and-backtracking | reviewed |
+| [C - All Green (cpp)](../../solutions/brute-force-and-backtracking/C_-_All_Green.cpp) | brute-force-and-backtracking | reviewed |
 | [C - Bipartize (cpp)](../../solutions/brute-force-and-backtracking/C_Bipartize.cpp) | brute-force-and-backtracking | reviewed |
 | [C Olympic Haircut (cpp)](../../solutions/brute-force-and-backtracking/C_Olympic_Haircut.cpp) | brute-force-and-backtracking | reviewed |
 | [D. Three Logos (cpp)](../../solutions/brute-force-and-backtracking/D_Three_Logos.cpp) | brute-force-and-backtracking | reviewed |

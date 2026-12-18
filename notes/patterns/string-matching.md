@@ -55,6 +55,7 @@ Links are generated from catalog associations; classifications do not establish 
 | Implementation | Category | Classification |
 | --- | --- | --- |
 | [ashar (cpp)](../../solutions/strings/ashar.cpp) | strings | reviewed |
+| [B - String Rotation (python)](../../solutions/strings/B_-_String_Rotation.py) | strings | reviewed |
 | [hate between strings (cpp)](../../solutions/strings/hate-between-strings.cpp) | strings | reviewed |
 | [kmp (python)](../../solutions/strings/kmp.py) | strings | reviewed |
 

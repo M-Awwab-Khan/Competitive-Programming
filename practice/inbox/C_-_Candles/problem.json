@@ -1,0 +1,43 @@
+{
+  "name": "C - Candles",
+  "group": "AtCoder - AtCoder Beginner Contest 107",
+  "url": "https://atcoder.jp/contests/abc107/tasks/arc101_a",
+  "interactive": false,
+  "memoryLimit": 1024,
+  "timeLimit": 2000,
+  "tests": [
+    {
+      "input": "5 3\n-30 -10 10 20 50\n",
+      "output": "40\n"
+    },
+    {
+      "input": "3 2\n10 20 30\n",
+      "output": "20\n"
+    },
+    {
+      "input": "1 1\n0\n",
+      "output": "0\n"
+    },
+    {
+      "input": "8 5\n-9 -7 -4 -3 1 2 3 4\n",
+      "output": "10\n"
+    }
+  ],
+  "testType": "single",
+  "input": {
+    "type": "stdin"
+  },
+  "output": {
+    "type": "stdout"
+  },
+  "languages": {
+    "java": {
+      "mainClass": "Main",
+      "taskClass": "CCandles"
+    }
+  },
+  "batch": {
+    "id": "bc8eb5b1-657c-4f0c-aa5d-4c47c6876508",
+    "size": 1
+  }
+}
