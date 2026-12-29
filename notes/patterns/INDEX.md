@@ -19,7 +19,7 @@ Recognition clues, invariants, pitfalls, and examples from this repository.
 | [Frequency tables and distinct-value counting](frequency-table.md) | 96 |
 | [Sort then greedy](sort-then-greedy.md) | 85 |
 | [Prefix sums and difference arrays](prefix-sums-and-difference-arrays.md) | 75 |
-| [Parity and operation invariants](parity-and-invariants.md) | 55 |
+| [Parity and operation invariants](parity-and-invariants.md) | 56 |
 | [Constructive answers from small cases](constructive-small-cases.md) | 38 |
 | [Sorted lookup with binary search](sorted-lookup.md) | 40 |
 | [Modular arithmetic](modular-arithmetic.md) | 37 |
@@ -50,7 +50,7 @@ Recognition clues, invariants, pitfalls, and examples from this repository.
 | [Meet in the middle](meet-in-the-middle.md) | 6 |
 | [LIS and subsequence DP](lis-and-sequence-dp.md) | 5 |
 | [Palindromes: counts, pairs, and two-ended scans](palindromes.md) | 6 |
-| [Priority-queue greedy](priority-queue-greedy.md) | 6 |
+| [Priority-queue greedy](priority-queue-greedy.md) | 10 |
 | [Topological order, indegree peeling, and DAG DP](topological-sort.md) | 5 |
 | [Ternary search on a unimodal function](ternary-search.md) | 4 |
 | [Divide and conquer on recursive structure](divide-and-conquer.md) | 4 |

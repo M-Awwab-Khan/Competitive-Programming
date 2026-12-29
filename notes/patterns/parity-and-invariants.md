@@ -25,6 +25,7 @@ Prove two directions: the invariant is necessary (no operation changes it), and 
 | Add or subtract `k` (`C_Make_it_Equal.cpp`, `cf-B_Polo_the_Penguin_and_Matrix.cpp`) | residue class mod `k` | normalise `x mod k` (or `min(r, k - r)`) before comparing |
 | Subtract earlier elements (`G_Difference_Operations.cpp`) | gcd | reachable iff `gcd(all) == a[0]` |
 | Move one unit between adjacent grid cells (`D_-_Make_Them_Even.cpp`) | total sum parity | row-major push oddness right/down, leaving at most the final cell odd |
+| Ants reverse on collision (`Ants.cpp`) | set of positions, ignoring ant identity | treat ants as passing through; answer from each start position's distance to the ends |
 
 Typical parity facts: a sum is odd iff the number of odd terms is odd; `n(n+1)/2` must be even to split `1..n` into equal halves (`two-sets.cpp`); a bishop never changes square colour (`kattis-chess.cpp`); a polynomial's sign at `x` flips with the parity of roots above `x` (`The_Wave.cpp`).
 
@@ -62,6 +63,7 @@ Links are generated from catalog associations; classifications do not establish 
 | [A. Sublime Sequence (cpp)](../../solutions/math/arithmetic/A_Sublime_Sequence.cpp) | math/arithmetic | reviewed |
 | [A. zerorush (cpp)](../../solutions/arrays-and-counting/A_zerorush.cpp) | arrays-and-counting | reviewed |
 | [AA - Robin Hood and the Major Oak (cpp)](../../solutions/math/arithmetic/AA_Robin_Hood_and_the_Major_Oak.cpp) | math/arithmetic | reviewed |
+| [Ants (cpp)](../../solutions/math/arithmetic/Ants.cpp) | math/arithmetic | reviewed |
 | [B Core Programmer 39 s Job (cpp)](../../solutions/math/arithmetic/B_Core_Programmer_39_s_Job.cpp) | math/arithmetic | reviewed |
 | [B Equidistant String (cpp)](../../solutions/constructive/B_Equidistant_String.cpp) | constructive | reviewed |
 | [B Generate Permutation (cpp)](../../solutions/constructive/B_Generate_Permutation.cpp) | constructive | reviewed |

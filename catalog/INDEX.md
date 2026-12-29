@@ -1,6 +1,6 @@
 # Problem index
 
-1293 source files across 37 primary categories.
+1298 source files across 37 primary categories.
 
 Categories describe local implementations. Suggested labels are inferred; reviewed labels are explicit decisions. Neither implies judge acceptance.
 
@@ -14,7 +14,7 @@ Categories describe local implementations. Suggested labels are inferred; review
 | [brute-force-and-backtracking](#brute-force-and-backtracking) | 61 | Enumeration, subset search, and backtracking |
 | [constructive](#constructive) | 57 | Constructing a valid array, permutation, or arrangement |
 | [data-structures/disjoint-set](#data-structuresdisjoint-set) | 14 | Disjoint set union and component merging |
-| [data-structures/heaps](#data-structuresheaps) | 1 | Priority queues and heap based selection |
+| [data-structures/heaps](#data-structuresheaps) | 3 | Priority queues and heap based selection |
 | [data-structures/ordered-sets](#data-structuresordered-sets) | 13 | Ordered sets, multisets, and order statistics |
 | [data-structures/range-queries](#data-structuresrange-queries) | 3 | Segment trees, Fenwick trees, and sparse tables |
 | [data-structures/stacks-and-queues](#data-structuresstacks-and-queues) | 12 | Stacks, deques, and monotonic structures |
@@ -30,9 +30,9 @@ Categories describe local implementations. Suggested labels are inferred; review
 | [graphs/spanning-trees](#graphsspanning-trees) | 6 | Minimum or maximum spanning trees |
 | [graphs/topological-sort](#graphstopological-sort) | 2 | Dependency ordering and DAG algorithms |
 | [graphs/traversal](#graphstraversal) | 15 | Graph search, components, grids, and reachability |
-| [greedy](#greedy) | 163 | Local choices, scheduling, and exchange arguments |
+| [greedy](#greedy) | 165 | Local choices, scheduling, and exchange arguments |
 | [intervals](#intervals) | 11 | Interval overlap, coverage, and endpoint constraints |
-| [math/arithmetic](#matharithmetic) | 131 | Formulas, parity, digit arithmetic, and algebra |
+| [math/arithmetic](#matharithmetic) | 132 | Formulas, parity, digit arithmetic, and algebra |
 | [math/combinatorics](#mathcombinatorics) | 23 | Combinatorial counting, factorials, and binomial coefficients |
 | [math/number-theory](#mathnumber-theory) | 75 | GCD, primes, factorization, divisibility, and modular arithmetic |
 | [meet-in-the-middle](#meet-in-the-middle) | 5 | Enumerate two halves and combine their results |
@@ -416,6 +416,8 @@ Categories describe local implementations. Suggested labels are inferred; review
 
 | Problem / file | Language | Platform / ID | Tags | Classification | Patterns |
 | --- | --- | --- | --- | --- | --- |
+| [Boiling Vegetables — Boiling_Vegetables.cpp](../solutions/data-structures/heaps/Boiling_Vegetables.cpp) | cpp | unknown | data-structures/heaps, greedy | reviewed | [Priority-queue greedy](../notes/patterns/priority-queue-greedy.md) |
+| [Canvas Painting — Canvas_Painting.cpp](../solutions/data-structures/heaps/Canvas_Painting.cpp) | cpp | unknown | data-structures/heaps, greedy | reviewed | [Priority-queue greedy](../notes/patterns/priority-queue-greedy.md) |
 | [knigsoftheforest — knigsoftheforest.cpp](../solutions/data-structures/heaps/knigsoftheforest.cpp) | cpp | kattis / knigsoftheforest | data-structures/heaps, simulation | reviewed | [Priority-queue greedy](../notes/patterns/priority-queue-greedy.md) |
 
 ## data-structures/ordered-sets
@@ -696,6 +698,7 @@ Categories describe local implementations. Suggested labels are inferred; review
 | [Air Conditioned Minions — Air_Conditioned_Minions.cpp](../solutions/greedy/Air_Conditioned_Minions.cpp) | cpp | unknown | greedy, intervals, sorting-and-searching | reviewed | [Interval scheduling and event sweep](../notes/patterns/interval-scheduling-and-sweep.md), [Sort then greedy](../notes/patterns/sort-then-greedy.md) |
 | [apartments — apartments.py](../solutions/greedy/apartments.py) | python | unknown | greedy, sorting-and-searching, two-pointers-and-sliding-window | reviewed | [Sort then greedy](../notes/patterns/sort-then-greedy.md), [Two-pointer window over a monotone condition](../notes/patterns/two-pointer-window.md) |
 | [array coloring — array_coloring.py](../solutions/greedy/array_coloring.py) | python | unknown | greedy, sorting-and-searching | reviewed | [Sort then greedy](../notes/patterns/sort-then-greedy.md) |
+| [Assigning Workstations — Assigning_Workstations.cpp](../solutions/greedy/Assigning_Workstations.cpp) | cpp | unknown | data-structures/ordered-sets, greedy, sorting-and-searching | reviewed | [Priority-queue greedy](../notes/patterns/priority-queue-greedy.md) |
 | [at resale — at-resale.cpp](../solutions/greedy/at-resale.cpp) | cpp | atcoder | greedy | reviewed |  |
 | [B - Boxes and Candies — B_Boxes_and_Candies.cpp](../solutions/greedy/B_Boxes_and_Candies.cpp) | cpp | vjudge / contest-708940-B | greedy | reviewed |  |
 | [B Airport — B_Airport.cpp](../solutions/greedy/B_Airport.cpp) | cpp | unknown | greedy, sorting-and-searching | reviewed | [Priority-queue greedy](../notes/patterns/priority-queue-greedy.md) |
@@ -723,6 +726,7 @@ Categories describe local implementations. Suggested labels are inferred; review
 | [B. Vika and the Bridge — B_Vika_and_the_Bridge.cpp](../solutions/greedy/B_Vika_and_the_Bridge.cpp) | cpp | codeforces / 1848B | arrays-and-counting, greedy | reviewed |  |
 | [Balatro — Balatro.cpp](../solutions/greedy/Balatro.cpp) | cpp | unknown | greedy, sorting-and-searching | reviewed | [Sort then greedy](../notes/patterns/sort-then-greedy.md) |
 | [baloni — baloni.cpp](../solutions/greedy/baloni.cpp) | cpp | unknown | arrays-and-counting, greedy | reviewed | [Frequency tables and distinct-value counting](../notes/patterns/frequency-table.md) |
+| [Bank Queue — Bank_Queue.cpp](../solutions/greedy/Bank_Queue.cpp) | cpp | unknown | data-structures/heaps, greedy, sorting-and-searching | reviewed | [Priority-queue greedy](../notes/patterns/priority-queue-greedy.md) |
 | [bottles and gems — bottles_and_gems.cpp](../solutions/greedy/bottles_and_gems.cpp) | cpp | unknown | greedy, sorting-and-searching | reviewed | [Sort then greedy](../notes/patterns/sort-then-greedy.md) |
 | [Bridge Renovation — Bridge_Renovation.cpp](../solutions/greedy/Bridge_Renovation.cpp) | cpp | unknown | greedy, math/arithmetic | reviewed |  |
 | [C - 2D Plane 2N Points — C_-_2D_Plane_2N_Points.cpp](../solutions/greedy/C_-_2D_Plane_2N_Points.cpp) | cpp | unknown | greedy, sorting-and-searching | reviewed | [Ordered-set queries](../notes/patterns/ordered-set-queries.md), [Sort then greedy](../notes/patterns/sort-then-greedy.md) |
@@ -893,6 +897,7 @@ Categories describe local implementations. Suggested labels are inferred; review
 | [A. Soft Drinking — A_Soft_Drinking.cpp](../solutions/math/arithmetic/A_Soft_Drinking.cpp) | cpp | codeforces / 151A | math/arithmetic | reviewed | [Closed-form arithmetic and casework](../notes/patterns/closed-form-arithmetic.md) |
 | [A. Sublime Sequence — A_Sublime_Sequence.cpp](../solutions/math/arithmetic/A_Sublime_Sequence.cpp) | cpp | codeforces / 2148A | math/arithmetic | reviewed | [Parity and operation invariants](../notes/patterns/parity-and-invariants.md) |
 | [AA - Robin Hood and the Major Oak — AA_Robin_Hood_and_the_Major_Oak.cpp](../solutions/math/arithmetic/AA_Robin_Hood_and_the_Major_Oak.cpp) | cpp | vjudge / contest-688794-AA | math/arithmetic | reviewed | [Closed-form arithmetic and casework](../notes/patterns/closed-form-arithmetic.md), [Parity and operation invariants](../notes/patterns/parity-and-invariants.md) |
+| [Ants — Ants.cpp](../solutions/math/arithmetic/Ants.cpp) | cpp | unknown | math/arithmetic, sorting-and-searching | reviewed | [Parity and operation invariants](../notes/patterns/parity-and-invariants.md) |
 | [atcoder ratinggoal — atcoder-ratinggoal.cpp](../solutions/math/arithmetic/atcoder-ratinggoal.cpp) | cpp | atcoder | math/arithmetic | reviewed | [Closed-form arithmetic and casework](../notes/patterns/closed-form-arithmetic.md) |
 | [automatic answer — automatic_answer.cpp](../solutions/math/arithmetic/automatic_answer.cpp) | cpp | unknown | math/arithmetic | reviewed |  |
 | [B - Cakes and Donuts — B_-_Cakes_and_Donuts-attempt-2.cpp](../solutions/math/arithmetic/B_-_Cakes_and_Donuts-attempt-2.cpp) | cpp | unknown | math/arithmetic | reviewed |  |

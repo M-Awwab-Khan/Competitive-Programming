@@ -1,0 +1,35 @@
+{
+  "name": "Assigning Workstations",
+  "group": "Kattis",
+  "url": "https://open.kattis.com/problems/workstations",
+  "interactive": false,
+  "memoryLimit": 1024,
+  "timeLimit": 4000,
+  "tests": [
+    {
+      "input": "3 5\n1 5\n6 3\n14 6\n",
+      "output": "2\n"
+    },
+    {
+      "input": "5 10\n2 6\n1 2\n17 7\n3 9\n15 6\n",
+      "output": "3\n"
+    }
+  ],
+  "testType": "single",
+  "input": {
+    "type": "stdin"
+  },
+  "output": {
+    "type": "stdout"
+  },
+  "languages": {
+    "java": {
+      "mainClass": "Main",
+      "taskClass": "AssigningWorkstations"
+    }
+  },
+  "batch": {
+    "id": "0fe30b8f-7c31-46ad-82ec-b3988324ca7b",
+    "size": 1
+  }
+}

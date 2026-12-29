@@ -1,0 +1,31 @@
+{
+  "name": "Canvas Painting",
+  "group": "Kattis",
+  "url": "https://open.kattis.com/problems/canvas",
+  "interactive": false,
+  "memoryLimit": 1024,
+  "timeLimit": 2000,
+  "tests": [
+    {
+      "input": "2\n3\n7 4 7\n4\n5 3 7 5\n",
+      "output": "29\n40\n"
+    }
+  ],
+  "testType": "single",
+  "input": {
+    "type": "stdin"
+  },
+  "output": {
+    "type": "stdout"
+  },
+  "languages": {
+    "java": {
+      "mainClass": "Main",
+      "taskClass": "CanvasPainting"
+    }
+  },
+  "batch": {
+    "id": "117663f6-969d-40a9-93b6-4097adceabee",
+    "size": 1
+  }
+}

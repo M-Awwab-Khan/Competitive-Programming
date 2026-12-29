@@ -1,7 +1,7 @@
 {
-  "total_entries": 1293,
+  "total_entries": 1298,
   "roles": {
-    "solution": 1288,
+    "solution": 1293,
     "reference": 1,
     "algorithm": 4
   },
@@ -10,7 +10,7 @@
     "simulation": 84,
     "arrays-and-counting": 92,
     "bit-manipulation": 29,
-    "math/arithmetic": 131,
+    "math/arithmetic": 132,
     "math/combinatorics": 23,
     "binary-search": 83,
     "brute-force-and-backtracking": 61,
@@ -19,7 +19,7 @@
     "two-pointers-and-sliding-window": 62,
     "strings": 64,
     "math/number-theory": 75,
-    "greedy": 163,
+    "greedy": 165,
     "dynamic-programming/knapsack": 19,
     "geometry": 35,
     "dynamic-programming/kadane": 8,
@@ -42,14 +42,14 @@
     "dynamic-programming/intervals": 3,
     "ternary-search": 4,
     "graphs/topological-sort": 2,
-    "data-structures/heaps": 1
+    "data-structures/heaps": 3
   },
   "classifications": {
-    "reviewed": 1281,
+    "reviewed": 1286,
     "needs-review": 12
   },
   "implementations": {
-    "not-verified": 1283,
+    "not-verified": 1288,
     "empty-or-template": 10
   },
   "sources_changed_since_classification": 0

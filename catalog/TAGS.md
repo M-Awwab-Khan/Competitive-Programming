@@ -532,20 +532,24 @@ A source may appear under several tags. Its primary category determines its fold
 
 ## data-structures/heaps
 
-2 files
+5 files
 
+- [Bank Queue (cpp)](../solutions/greedy/Bank_Queue.cpp)
+- [Boiling Vegetables (cpp)](../solutions/data-structures/heaps/Boiling_Vegetables.cpp)
+- [Canvas Painting (cpp)](../solutions/data-structures/heaps/Canvas_Painting.cpp)
 - [cses roomallocation (cpp)](../solutions/greedy/cses-roomallocation.cpp)
 - [knigsoftheforest (cpp)](../solutions/data-structures/heaps/knigsoftheforest.cpp)
 
 ## data-structures/ordered-sets
 
-40 files
+41 files
 
 - [A Diverse Game (cpp)](../solutions/constructive/A_Diverse_Game.cpp)
 - [A The Rizzler (cpp)](../solutions/data-structures/ordered-sets/A_The_Rizzler.cpp)
 - [A1. A Giveaway Problem (Easy Version) (cpp)](../solutions/constructive/A_1_A_Giveaway_Problem_Easy_Version.cpp)
 - [AG - Powers Of Two (cpp)](../solutions/bit-manipulation/AG_Powers_Of_Two.cpp)
 - [ashar (cpp)](../solutions/strings/ashar.cpp)
+- [Assigning Workstations (cpp)](../solutions/greedy/Assigning_Workstations.cpp)
 - [Associative Array (cpp)](../solutions/data-structures/ordered-sets/Associative_Array.cpp)
 - [B - Player Substitution (cpp)](../solutions/data-structures/ordered-sets/B_-_Player_Substitution.cpp)
 - [B - Sliding Window Cost (cpp)](../solutions/data-structures/ordered-sets/B_Sliding_Window_Cost.cpp)
@@ -891,7 +895,7 @@ A source may appear under several tags. Its primary category determines its fold
 
 ## greedy
 
-241 files
+245 files
 
 - [A - A (cpp)](../solutions/two-pointers-and-sliding-window/A_A.cpp)
 - [A - Very Different Array (cpp)](../solutions/greedy/A_Very_Different_Array.cpp)
@@ -930,6 +934,7 @@ A source may appear under several tags. Its primary category determines its fold
 - [Apartments (cpp)](../solutions/two-pointers-and-sliding-window/Apartments.cpp)
 - [array coloring (python)](../solutions/greedy/array_coloring.py)
 - [array division (python)](../solutions/binary-search/array_division.py)
+- [Assigning Workstations (cpp)](../solutions/greedy/Assigning_Workstations.cpp)
 - [at resale (cpp)](../solutions/greedy/at-resale.cpp)
 - [B - Boxes and Candies (cpp)](../solutions/greedy/B_Boxes_and_Candies.cpp)
 - [B - Maximum Median (cpp)](../solutions/binary-search/B_Maximum_Median.cpp)
@@ -966,6 +971,8 @@ A source may appear under several tags. Its primary category determines its fold
 - [B. Vika and the Bridge (cpp)](../solutions/greedy/B_Vika_and_the_Bridge.cpp)
 - [Balatro (cpp)](../solutions/greedy/Balatro.cpp)
 - [baloni (cpp)](../solutions/greedy/baloni.cpp)
+- [Bank Queue (cpp)](../solutions/greedy/Bank_Queue.cpp)
+- [Boiling Vegetables (cpp)](../solutions/data-structures/heaps/Boiling_Vegetables.cpp)
 - [bottles and gems (cpp)](../solutions/greedy/bottles_and_gems.cpp)
 - [Bridge Renovation (cpp)](../solutions/greedy/Bridge_Renovation.cpp)
 - [C - 2D Plane 2N Points (cpp)](../solutions/greedy/C_-_2D_Plane_2N_Points.cpp)
@@ -1000,6 +1007,7 @@ A source may appear under several tags. Its primary category determines its fold
 - [C. Rudolf and the Another Competition (cpp)](../solutions/sorting-and-searching/C_Rudolf_and_the_Another_Competition.cpp)
 - [C. Save the Magazines (cpp)](../solutions/greedy/C_Save_the_Magazines.cpp)
 - [C. Virus (cpp)](../solutions/greedy/C_Virus.cpp)
+- [Canvas Painting (cpp)](../solutions/data-structures/heaps/Canvas_Painting.cpp)
 - [Car Fueling (cpp)](../solutions/greedy/Car_Fueling.cpp)
 - [cf B Appleman and Card Game (cpp)](../solutions/greedy/cf-B_Appleman_and_Card_Game.cpp)
 - [cf clockwork (cpp)](../solutions/greedy/cf-clockwork.cpp)
@@ -1166,7 +1174,7 @@ A source may appear under several tags. Its primary category determines its fold
 
 ## math/arithmetic
 
-221 files
+222 files
 
 - [A - AtCoder Crackers (cpp)](../solutions/math/arithmetic/A_-_AtCoder_Crackers.cpp)
 - [A - Between a and b ... (cpp)](../solutions/math/arithmetic/A_Between_a_and_b.cpp)
@@ -1215,6 +1223,7 @@ A source may appear under several tags. Its primary category determines its fold
 - [AA - Robin Hood and the Major Oak (cpp)](../solutions/math/arithmetic/AA_Robin_Hood_and_the_Major_Oak.cpp)
 - [AB - Klee's SUPER DUPER LARGE Array!!! (cpp)](../solutions/binary-search/AB_Klee_s_SUPER_DUPER_LARGE_Array.cpp)
 - [amalgamated artichokes (cpp)](../solutions/arrays-and-counting/amalgamated_artichokes.cpp)
+- [Ants (cpp)](../solutions/math/arithmetic/Ants.cpp)
 - [atcoder ratinggoal (cpp)](../solutions/math/arithmetic/atcoder-ratinggoal.cpp)
 - [automatic answer (cpp)](../solutions/math/arithmetic/automatic_answer.cpp)
 - [B - Cakes and Donuts (cpp)](../solutions/math/arithmetic/B_-_Cakes_and_Donuts-attempt-2.cpp)
@@ -1804,7 +1813,7 @@ A source may appear under several tags. Its primary category determines its fold
 
 ## sorting-and-searching
 
-233 files
+236 files
 
 - [1 (python)](../solutions/sorting-and-searching/1.py)
 - [11222 Only I did it (python)](../solutions/arrays-and-counting/11222_Only_I_did_it.py)
@@ -1830,10 +1839,12 @@ A source may appear under several tags. Its primary category determines its fold
 - [A. Red Bus (cpp)](../solutions/sorting-and-searching/A_Red_Bus.cpp)
 - [A. Strange Birthday Party (cpp)](../solutions/greedy/A_Strange_Birthday_Party.cpp)
 - [Air Conditioned Minions (cpp)](../solutions/greedy/Air_Conditioned_Minions.cpp)
+- [Ants (cpp)](../solutions/math/arithmetic/Ants.cpp)
 - [apartments (python)](../solutions/greedy/apartments.py)
 - [Apartments (cpp)](../solutions/two-pointers-and-sliding-window/Apartments.cpp)
 - [array coloring (python)](../solutions/greedy/array_coloring.py)
 - [arrays (python)](../solutions/sorting-and-searching/arrays.py)
+- [Assigning Workstations (cpp)](../solutions/greedy/Assigning_Workstations.cpp)
 - [B - ASCII码排序 (cpp)](../solutions/sorting-and-searching/B_ASCII%E7%A0%81%E6%8E%92%E5%BA%8F.cpp)
 - [B - ASCII码排序 (python)](../solutions/sorting-and-searching/B_ASCII%E7%A0%81%E6%8E%92%E5%BA%8F.py)
 - [B - Maximum Median (cpp)](../solutions/binary-search/B_Maximum_Median.cpp)
@@ -1864,6 +1875,7 @@ A source may appear under several tags. Its primary category determines its fold
 - [B. Vanya and Lanterns (cpp)](../solutions/binary-search/B_Vanya_and_Lanterns.cpp)
 - [balanced team (python)](../solutions/two-pointers-and-sliding-window/balanced_team.py)
 - [Balatro (cpp)](../solutions/greedy/Balatro.cpp)
+- [Bank Queue (cpp)](../solutions/greedy/Bank_Queue.cpp)
 - [Binary Search (cpp)](../solutions/binary-search/Binary_Search.cpp)
 - [Birds on a Wire (cpp)](../solutions/math/arithmetic/Birds_on_a_Wire.cpp)
 - [Books on a Shelf (cpp)](../solutions/constructive/Books_on_a_Shelf.cpp)

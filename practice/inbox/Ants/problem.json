@@ -1,0 +1,31 @@
+{
+  "name": "Ants",
+  "group": "Kattis",
+  "url": "https://open.kattis.com/problems/ants",
+  "interactive": false,
+  "memoryLimit": 1024,
+  "timeLimit": 1000,
+  "tests": [
+    {
+      "input": "2\n10 3\n2 6 7\n214 7\n11 12 7 13\n176 23 191\n",
+      "output": "4 8\n38 207\n"
+    }
+  ],
+  "testType": "single",
+  "input": {
+    "type": "stdin"
+  },
+  "output": {
+    "type": "stdout"
+  },
+  "languages": {
+    "java": {
+      "mainClass": "Main",
+      "taskClass": "Ants"
+    }
+  },
+  "batch": {
+    "id": "95fd8c96-edbc-4cf7-826e-58c11ad7119c",
+    "size": 1
+  }
+}

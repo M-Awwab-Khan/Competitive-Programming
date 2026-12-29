@@ -1,0 +1,35 @@
+{
+  "name": "Boiling Vegetables",
+  "group": "Kattis",
+  "url": "https://open.kattis.com/problems/vegetables",
+  "interactive": false,
+  "memoryLimit": 1024,
+  "timeLimit": 1000,
+  "tests": [
+    {
+      "input": "0.99 3\n2000 3000 4000\n",
+      "output": "6\n"
+    },
+    {
+      "input": "0.80 2\n1000 1400\n",
+      "output": "3\n"
+    }
+  ],
+  "testType": "single",
+  "input": {
+    "type": "stdin"
+  },
+  "output": {
+    "type": "stdout"
+  },
+  "languages": {
+    "java": {
+      "mainClass": "Main",
+      "taskClass": "BoilingVegetables"
+    }
+  },
+  "batch": {
+    "id": "438995b5-62b9-4aae-a7d5-992b5ecf66f6",
+    "size": 1
+  }
+}

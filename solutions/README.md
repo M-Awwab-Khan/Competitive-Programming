@@ -10,7 +10,7 @@
 | [brute-force-and-backtracking](brute-force-and-backtracking/) | 61 |
 | [constructive](constructive/) | 57 |
 | [data-structures/disjoint-set](data-structures/disjoint-set/) | 14 |
-| [data-structures/heaps](data-structures/heaps/) | 1 |
+| [data-structures/heaps](data-structures/heaps/) | 3 |
 | [data-structures/ordered-sets](data-structures/ordered-sets/) | 13 |
 | [data-structures/range-queries](data-structures/range-queries/) | 3 |
 | [data-structures/stacks-and-queues](data-structures/stacks-and-queues/) | 12 |
@@ -26,9 +26,9 @@
 | [graphs/spanning-trees](graphs/spanning-trees/) | 6 |
 | [graphs/topological-sort](graphs/topological-sort/) | 2 |
 | [graphs/traversal](graphs/traversal/) | 15 |
-| [greedy](greedy/) | 163 |
+| [greedy](greedy/) | 165 |
 | [intervals](intervals/) | 11 |
-| [math/arithmetic](math/arithmetic/) | 130 |
+| [math/arithmetic](math/arithmetic/) | 131 |
 | [math/combinatorics](math/combinatorics/) | 23 |
 | [math/number-theory](math/number-theory/) | 75 |
 | [meet-in-the-middle](meet-in-the-middle/) | 5 |

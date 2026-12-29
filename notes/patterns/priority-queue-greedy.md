@@ -28,6 +28,8 @@ for (event in time order) {
 | Reuse earliest-free resource | `(departure, room)` min-heap | `cses-roomallocation.cpp` |
 | Split the largest until `k` parts | largest power of two; `multiset` used as a heap | `AG_Powers_Of_Two.cpp` |
 | Take from the largest remaining capacity | max-heap of empty seats | `B_Airport.cpp` (re-sorts instead of using a heap) |
+| Merge the two smallest until one remains (`Canvas_Painting.cpp`) | group size min-heap | Huffman merging: each merge costs the sum of the pair |
+| Unit-time deadlines, maximise value (`Bank_Queue.cpp`) | min-heap of chosen values | process by deadline and evict the smallest when over the slot count |
 
 In `AG_Powers_Of_Two.cpp` the start is the set bits of `n`: the minimum number of powers is `popcount(n)`, the maximum is `n` (all ones), and each split increases the count by exactly one, so every `k` in `[popcount(n), n]` is reachable.
 
@@ -54,7 +56,11 @@ Links are generated from catalog associations; classifications do not establish 
 | Implementation | Category | Classification |
 | --- | --- | --- |
 | [AG - Powers Of Two (cpp)](../../solutions/bit-manipulation/AG_Powers_Of_Two.cpp) | bit-manipulation | reviewed |
+| [Assigning Workstations (cpp)](../../solutions/greedy/Assigning_Workstations.cpp) | greedy | reviewed |
 | [B Airport (cpp)](../../solutions/greedy/B_Airport.cpp) | greedy | reviewed |
+| [Bank Queue (cpp)](../../solutions/greedy/Bank_Queue.cpp) | greedy | reviewed |
+| [Boiling Vegetables (cpp)](../../solutions/data-structures/heaps/Boiling_Vegetables.cpp) | data-structures/heaps | reviewed |
+| [Canvas Painting (cpp)](../../solutions/data-structures/heaps/Canvas_Painting.cpp) | data-structures/heaps | reviewed |
 | [cses roomallocation (cpp)](../../solutions/greedy/cses-roomallocation.cpp) | greedy | reviewed |
 | [knigsoftheforest (cpp)](../../solutions/data-structures/heaps/knigsoftheforest.cpp) | data-structures/heaps | reviewed |
 | [Problem E - Distributing Ballot Boxes (cpp)](../../solutions/greedy/Problem_E_-_Distributing_Ballot_Boxes.cpp) | greedy | reviewed |

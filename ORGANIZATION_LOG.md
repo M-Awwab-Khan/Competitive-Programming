@@ -4,6 +4,34 @@ Repository organization events, newest first. Source code is never copied into t
 
 [Guide](README.md)
 
+## 2026-12-29T02:11:35+00:00 — REVIEW
+
+- solutions/data-structures/heaps/Canvas_Painting.cpp → solutions/data-structures/heaps/Canvas_Painting.cpp: Huffman-style merging: repeatedly pops the two smallest canvas sizes from a min-heap, adds their sum to the cost, and pushes the merged size back.. Category: data-structures/heaps; status: reviewed.
+
+## 2026-12-29T02:11:34+00:00 — REVIEW
+
+- solutions/data-structures/heaps/Boiling_Vegetables.cpp → solutions/data-structures/heaps/Boiling_Vegetables.cpp: Repeatedly cuts the vegetable with the largest current piece a[i]/p[i] from a max-heap while tracking the minimum piece, until smallest/largest exceeds T. Limitation: the loop condition <= T makes another cut when the ratio equals T exactly.. Category: data-structures/heaps; status: reviewed.
+
+## 2026-12-29T02:11:33+00:00 — REVIEW
+
+- solutions/data-structures/ordered-sets/Bank_Queue.cpp → solutions/greedy/Bank_Queue.cpp: Sorts people by leaving time and keeps a multiset min-heap of at most min(T, t+1) cash amounts, evicting the smallest whenever the deadline slots overflow, then sums the survivors.. Category: greedy; status: reviewed.
+
+## 2026-12-29T02:11:32+00:00 — REVIEW
+
+- solutions/data-structures/ordered-sets/Assigning_Workstations.cpp → solutions/greedy/Assigning_Workstations.cpp: Processes arrivals in sorted order against a multiset of departure times, discards workstations with end + m < arrival as locked, and counts a saved unlock when the earliest remaining end is at most the arrival.. Category: greedy; status: reviewed.
+
+## 2026-12-29T02:11:31+00:00 — REVIEW
+
+- solutions/sorting-and-searching/Ants.cpp → solutions/math/arithmetic/Ants.cpp: Treats colliding ants as passing through each other, so the earliest time is the maximum over ants of min(x, l-x) and the latest is the farthest distance from either end among the sorted extreme positions.. Category: math/arithmetic; status: reviewed.
+
+## 2026-12-29T02:11:30+00:00 — INGEST
+
+- practice/inbox/Ants/Ants.cpp → solutions/sorting-and-searching/Ants.cpp: Filed new source; classification remains a suggestion. Category: sorting-and-searching; status: suggested.
+- practice/inbox/Assigning_Workstations/Assigning_Workstations.cpp → solutions/data-structures/ordered-sets/Assigning_Workstations.cpp: Filed new source; classification remains a suggestion. Category: data-structures/ordered-sets; status: suggested.
+- practice/inbox/Bank_Queue/Bank_Queue.cpp → solutions/data-structures/ordered-sets/Bank_Queue.cpp: Filed new source; classification remains a suggestion. Category: data-structures/ordered-sets; status: suggested.
+- practice/inbox/Boiling_Vegetables/Boiling_Vegetables.cpp → solutions/data-structures/heaps/Boiling_Vegetables.cpp: Filed new source; classification remains a suggestion. Category: data-structures/heaps; status: suggested.
+- practice/inbox/Canvas_Painting/Canvas_Painting.cpp → solutions/data-structures/heaps/Canvas_Painting.cpp: Filed new source; classification remains a suggestion. Category: data-structures/heaps; status: suggested.
+
 ## 2026-12-18T12:44:46+00:00 — REVIEW
 
 - solutions/sorting-and-searching/Square_Peg_in_a_Round_Hole.cpp → solutions/sorting-and-searching/Square_Peg_in_a_Round_Hole.cpp: Sorts plots and pointers, matches each round peg to the smallest plot strictly larger than it, then matches each square peg using the squared condition 2*plot^2 > size^2 while skipping used plots.. Category: sorting-and-searching; status: reviewed.
