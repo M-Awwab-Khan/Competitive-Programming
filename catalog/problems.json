@@ -39398,6 +39398,42 @@
       "time_limit_ms": 2000,
       "memory_limit_mb": 1024,
       "interactive": false
+    },
+    {
+      "key": "2e2242fdfb8c4a81",
+      "title": "Postal Delivery",
+      "path": "solutions/greedy/Postal_Delivery.cpp",
+      "original_path": "practice/inbox/Postal_Delivery/Postal_Delivery.cpp",
+      "language": "cpp",
+      "role": "solution",
+      "platform": null,
+      "problem_id": null,
+      "urls": [
+        "https://open.kattis.com/problems/delivery"
+      ],
+      "collections": [
+        "Kattis"
+      ],
+      "implementation_status": "not-verified",
+      "original_sha256": "bf4e68f86835576a036502366b95e9c5dd7e44177012ed85dec09648eabb961f",
+      "category": "greedy",
+      "tags": [
+        "greedy",
+        "sorting-and-searching"
+      ],
+      "classification_confidence": "high",
+      "classification_evidence": "Splits addresses into negative and positive sides, sorts each by distance descending, and fills capacity-k loads farthest first, charging 2*|position| whenever a new load starts and carrying leftover capacity to nearer addresses. Limitation: the inner loop runs once per load, so it is slow when letter counts are far larger than k; ceil division would avoid this.",
+      "classification_status": "reviewed",
+      "classification_locked": true,
+      "classification_sha256": "bf4e68f86835576a036502366b95e9c5dd7e44177012ed85dec09648eabb961f",
+      "observed_sha256": "bf4e68f86835576a036502366b95e9c5dd7e44177012ed85dec09648eabb961f",
+      "review_required": false,
+      "patterns": [
+        "sort-then-greedy"
+      ],
+      "time_limit_ms": 1000,
+      "memory_limit_mb": 1024,
+      "interactive": false
     }
   ]
 }

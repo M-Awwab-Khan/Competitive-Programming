@@ -26,7 +26,7 @@
 | [graphs/spanning-trees](graphs/spanning-trees/) | 6 |
 | [graphs/topological-sort](graphs/topological-sort/) | 2 |
 | [graphs/traversal](graphs/traversal/) | 15 |
-| [greedy](greedy/) | 165 |
+| [greedy](greedy/) | 166 |
 | [intervals](intervals/) | 11 |
 | [math/arithmetic](math/arithmetic/) | 131 |
 | [math/combinatorics](math/combinatorics/) | 23 |

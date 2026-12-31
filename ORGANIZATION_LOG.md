@@ -4,6 +4,14 @@ Repository organization events, newest first. Source code is never copied into t
 
 [Guide](README.md)
 
+## 2026-12-31T10:26:51+00:00 — REVIEW
+
+- solutions/sorting-and-searching/Postal_Delivery.cpp → solutions/greedy/Postal_Delivery.cpp: Splits addresses into negative and positive sides, sorts each by distance descending, and fills capacity-k loads farthest first, charging 2*|position| whenever a new load starts and carrying leftover capacity to nearer addresses. Limitation: the inner loop runs once per load, so it is slow when letter counts are far larger than k; ceil division would avoid this.. Category: greedy; status: reviewed.
+
+## 2026-12-31T10:26:50+00:00 — INGEST
+
+- practice/inbox/Postal_Delivery/Postal_Delivery.cpp → solutions/sorting-and-searching/Postal_Delivery.cpp: Filed new source; classification remains a suggestion. Category: sorting-and-searching; status: suggested.
+
 ## 2026-12-29T02:11:35+00:00 — REVIEW
 
 - solutions/data-structures/heaps/Canvas_Painting.cpp → solutions/data-structures/heaps/Canvas_Painting.cpp: Huffman-style merging: repeatedly pops the two smallest canvas sizes from a min-heap, adds their sum to the cost, and pushes the merged size back.. Category: data-structures/heaps; status: reviewed.

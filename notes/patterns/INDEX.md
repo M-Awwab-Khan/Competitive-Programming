@@ -17,7 +17,7 @@ Recognition clues, invariants, pitfalls, and examples from this repository.
 | [Disjoint set union and its variants](dsu-variants.md) | 14 |
 | [Closed-form arithmetic and casework](closed-form-arithmetic.md) | 138 |
 | [Frequency tables and distinct-value counting](frequency-table.md) | 96 |
-| [Sort then greedy](sort-then-greedy.md) | 85 |
+| [Sort then greedy](sort-then-greedy.md) | 86 |
 | [Prefix sums and difference arrays](prefix-sums-and-difference-arrays.md) | 75 |
 | [Parity and operation invariants](parity-and-invariants.md) | 56 |
 | [Constructive answers from small cases](constructive-small-cases.md) | 38 |

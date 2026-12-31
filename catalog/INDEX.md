@@ -1,6 +1,6 @@
 # Problem index
 
-1298 source files across 37 primary categories.
+1299 source files across 37 primary categories.
 
 Categories describe local implementations. Suggested labels are inferred; reviewed labels are explicit decisions. Neither implies judge acceptance.
 
@@ -30,7 +30,7 @@ Categories describe local implementations. Suggested labels are inferred; review
 | [graphs/spanning-trees](#graphsspanning-trees) | 6 | Minimum or maximum spanning trees |
 | [graphs/topological-sort](#graphstopological-sort) | 2 | Dependency ordering and DAG algorithms |
 | [graphs/traversal](#graphstraversal) | 15 | Graph search, components, grids, and reachability |
-| [greedy](#greedy) | 165 | Local choices, scheduling, and exchange arguments |
+| [greedy](#greedy) | 166 | Local choices, scheduling, and exchange arguments |
 | [intervals](#intervals) | 11 | Interval overlap, coverage, and endpoint constraints |
 | [math/arithmetic](#matharithmetic) | 132 | Formulas, parity, digit arithmetic, and algebra |
 | [math/combinatorics](#mathcombinatorics) | 23 | Combinatorial counting, factorials, and binomial coefficients |
@@ -816,6 +816,7 @@ Categories describe local implementations. Suggested labels are inferred; review
 | [only plusses — only_plusses.py](../solutions/greedy/only_plusses.py) | python | unknown | greedy, math/arithmetic | reviewed |  |
 | [paint numbers — paint_numbers.py](../solutions/greedy/paint_numbers.py) | python | unknown | greedy, sorting-and-searching, two-pointers-and-sliding-window | reviewed | [Sort then greedy](../notes/patterns/sort-then-greedy.md), [Two-pointer window over a monotone condition](../notes/patterns/two-pointer-window.md) |
 | [phoenix and socks — phoenix_and_socks.py](../solutions/greedy/phoenix_and_socks.py) | python | unknown | arrays-and-counting, greedy | reviewed | [Frequency tables and distinct-value counting](../notes/patterns/frequency-table.md) |
+| [Postal Delivery — Postal_Delivery.cpp](../solutions/greedy/Postal_Delivery.cpp) | cpp | unknown | greedy, sorting-and-searching | reviewed | [Sort then greedy](../notes/patterns/sort-then-greedy.md) |
 | [Problem 2. The Great Revegetation — Problem_2_The_Great_Revegetation.cpp](../solutions/greedy/Problem_2_The_Great_Revegetation.cpp) | cpp | usaco / cpid-916 | graphs/traversal, greedy | reviewed |  |
 | [Problem E - Distributing Ballot Boxes — Problem_E_-_Distributing_Ballot_Boxes.cpp](../solutions/greedy/Problem_E_-_Distributing_Ballot_Boxes.cpp) | cpp | unknown | data-structures/ordered-sets, greedy | reviewed | [Priority-queue greedy](../notes/patterns/priority-queue-greedy.md) |
 | [quiz forming teams — quiz_forming_teams.py](../solutions/greedy/quiz_forming_teams.py) | python | unknown | geometry, greedy | reviewed | [Geometry predicates](../notes/patterns/geometry-predicates.md) |

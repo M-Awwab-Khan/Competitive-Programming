@@ -895,7 +895,7 @@ A source may appear under several tags. Its primary category determines its fold
 
 ## greedy
 
-245 files
+246 files
 
 - [A - A (cpp)](../solutions/two-pointers-and-sliding-window/A_A.cpp)
 - [A - Very Different Array (cpp)](../solutions/greedy/A_Very_Different_Array.cpp)
@@ -1107,6 +1107,7 @@ A source may appear under several tags. Its primary category determines its fold
 - [Pair Selection (cpp)](../solutions/binary-search/Pair_Selection.cpp)
 - [Paired Up (cpp)](../solutions/two-pointers-and-sliding-window/Paired_Up.cpp)
 - [phoenix and socks (python)](../solutions/greedy/phoenix_and_socks.py)
+- [Postal Delivery (cpp)](../solutions/greedy/Postal_Delivery.cpp)
 - [Problem 2. The Great Revegetation (cpp)](../solutions/greedy/Problem_2_The_Great_Revegetation.cpp)
 - [Problem E - Distributing Ballot Boxes (cpp)](../solutions/greedy/Problem_E_-_Distributing_Ballot_Boxes.cpp)
 - [Q Food for Animals (cpp)](../solutions/math/arithmetic/Q_Food_for_Animals.cpp)
@@ -1813,7 +1814,7 @@ A source may appear under several tags. Its primary category determines its fold
 
 ## sorting-and-searching
 
-236 files
+237 files
 
 - [1 (python)](../solutions/sorting-and-searching/1.py)
 - [11222 Only I did it (python)](../solutions/arrays-and-counting/11222_Only_I_did_it.py)
@@ -2017,6 +2018,7 @@ A source may appear under several tags. Its primary category determines its fold
 - [Paired Up (cpp)](../solutions/two-pointers-and-sliding-window/Paired_Up.cpp)
 - [parity sort (python)](../solutions/sorting-and-searching/parity_sort.py)
 - [playing in a casino (python)](../solutions/sorting-and-searching/playing_in_a_casino.py)
+- [Postal Delivery (cpp)](../solutions/greedy/Postal_Delivery.cpp)
 - [Problem 1. Field Reduction (cpp)](../solutions/brute-force-and-backtracking/Problem_1_Field_Reduction.cpp)
 - [restaurant customers (cpp)](../solutions/intervals/restaurant_customers.cpp)
 - [Room Allocation (cpp)](../solutions/sorting-and-searching/Room_Allocation.cpp)

@@ -1,7 +1,7 @@
 {
-  "total_entries": 1298,
+  "total_entries": 1299,
   "roles": {
-    "solution": 1293,
+    "solution": 1294,
     "reference": 1,
     "algorithm": 4
   },
@@ -19,7 +19,7 @@
     "two-pointers-and-sliding-window": 62,
     "strings": 64,
     "math/number-theory": 75,
-    "greedy": 165,
+    "greedy": 166,
     "dynamic-programming/knapsack": 19,
     "geometry": 35,
     "dynamic-programming/kadane": 8,
@@ -45,11 +45,11 @@
     "data-structures/heaps": 3
   },
   "classifications": {
-    "reviewed": 1286,
+    "reviewed": 1287,
     "needs-review": 12
   },
   "implementations": {
-    "not-verified": 1288,
+    "not-verified": 1289,
     "empty-or-template": 10
   },
   "sources_changed_since_classification": 0

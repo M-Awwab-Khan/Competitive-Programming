@@ -127,6 +127,7 @@ Links are generated from catalog associations; classifications do not establish 
 | [paint numbers (python)](../../solutions/greedy/paint_numbers.py) | greedy | reviewed |
 | [Pair Selection (cpp)](../../solutions/binary-search/Pair_Selection.cpp) | binary-search | reviewed |
 | [Paired Up (cpp)](../../solutions/two-pointers-and-sliding-window/Paired_Up.cpp) | two-pointers-and-sliding-window | reviewed |
+| [Postal Delivery (cpp)](../../solutions/greedy/Postal_Delivery.cpp) | greedy | reviewed |
 | [sellstocks (python)](../../solutions/greedy/sellstocks.py) | greedy | reviewed |
 | [songs compression (python)](../../solutions/greedy/songs_compression.py) | greedy | reviewed |
 | [Square Peg in a Round Hole (cpp)](../../solutions/sorting-and-searching/Square_Peg_in_a_Round_Hole.cpp) | sorting-and-searching | reviewed |
